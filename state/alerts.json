@@ -32,6 +32,22 @@
     "title:audible removes download option for purchased audiobooks"
    ],
    "strength": 4
+  },
+  {
+   "at": "2026-11-28T20:18:14.162134+00:00",
+   "keys": [
+    "cs.stanford.edu/~knuth/moratorium.html",
+    "title:donald knuth suspends error bounties due to an influx of ai generated reports"
+   ],
+   "strength": 3
+  },
+  {
+   "at": "2026-11-28T20:18:14.162134+00:00",
+   "keys": [
+    "title:silently degrading the model s capabilities is sabotage",
+    "twitter.com/TimSweeneyEpic/status/2126682647862862063"
+   ],
+   "strength": 3
   }
  ],
  "undated": {
