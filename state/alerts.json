@@ -2,14 +2,6 @@
  "sent": [],
  "rejected": [
   {
-   "at": "2026-11-27T23:18:11.312485+00:00",
-   "keys": [
-    "neuralnetworksanddeeplearning.com",
-    "title:michael nielsen took down his book on neural nets"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-11-28T16:18:12.649970+00:00",
    "keys": [
     "title:claude code sabotage preliminary benchmarking",
