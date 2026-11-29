@@ -12,14 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-11-28T16:18:12.649970+00:00",
-   "keys": [
-    "title:claude code sabotage preliminary benchmarking",
-    "xinyadu.github.io/blog/claude-code-sabotage.html"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-11-28T17:18:15.690423+00:00",
    "keys": [
     "github.com/p-e-w/heretic/issues/601",
