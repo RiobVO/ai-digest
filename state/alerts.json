@@ -12,22 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-11-28T17:18:15.690423+00:00",
-   "keys": [
-    "github.com/p-e-w/heretic/issues/601",
-    "title:farewell"
-   ],
-   "strength": 7
-  },
-  {
-   "at": "2026-11-28T17:18:15.690423+00:00",
-   "keys": [
-    "consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-    "title:audible removes download option for purchased audiobooks"
-   ],
-   "strength": 4
-  },
-  {
    "at": "2026-11-28T20:18:14.162134+00:00",
    "keys": [
     "cs.stanford.edu/~knuth/moratorium.html",
@@ -70,10 +54,20 @@
    "strength": 3
   },
   {
-   "at": "2026-11-29T16:18:11.649933+00:00",
+   "at": "2026-11-29T18:18:23.093639+00:00",
    "keys": [
     "title:google account banned due to gemini usage",
     "twitter.com/complex_maths/status/2126864616538165581"
+   ],
+   "strength": 5
+  },
+  {
+   "at": "2026-11-29T18:18:23.093639+00:00",
+   "keys": [
+    "news.google.com/rss/articles/CBMimAFBVV95cUxQOUhKVzlmekh0dWt3VE5SWXM1SWpiRUxvRkJYbEExTkNtSzVTM3BTamFRa0FweERkdC1RdVRXWjhWVTRvTHJaWFh4bmkxTHR0R3k4TlJGcDVNR1FhXzl1MVp3S0xERXNvQnA5a00yek5TYUJiX2ROdGNDRU1jZ3VMRHVkUkNJbnVPeWpkNHJSV3RaNU44LW85MA?oc=5",
+    "news.google.com/rss/articles/CBMiqgFBVV95cUxOdFZYZkhsSk4xRkx1cmZtemxkU0FYTWtURzFjak9yZm15TDM2Xy1abXpTLW51aE1pc01HVUk2b2xncTRmelBQN0dvdzBhYW05WXo5N0RCeUJPUjJYTGVIMm10c2tzMkpxaFd4SGttWWp6MU8yVWNRODQwRm8wS3NRWnBXTGg3X3NhMkdOa2w5RHdkRlZ0ci1kOEpPand0NWVvT3pndXdCQnEtQQ?oc=5",
+    "news.google.com/rss/articles/CBMirgFBVV95cUxQWEhhNGMwQ3JGOHpPQ3hVTWpEb1BUekdIZXZyRlluc3VON19pelF4SGZCYjlHN1dHczZYZVBSMlo2dWY4eENtUzNzdWRURUtzem9WS2w1c3B2RjIxYTRVdXg0SjNWSUR4YTZ6NGJPN2Q1clJkVUJNQWI5YmFFSUdoS1dXb1o0U2FVcE44Wm5SS1cza1pzZkRjM3RTRzl1VVAxYUFDNWJmQTlLRm1DR3c?oc=5",
+    "title:college board says hackers likely used ai to access student accounts"
    ],
    "strength": 3
   }
