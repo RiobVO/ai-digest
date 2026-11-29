@@ -1,5 +1,60 @@
 [
  {
+  "date": "2026-11-29",
+  "headline": "Взломы ВВС и SAP, Claude под подозрением, MCP в Workspace",
+  "page": "2026-11-29.html",
+  "entries": [
+   {
+    "id": "20261129-0",
+    "title": "Хакеры взломали Cloud One — облачную платформу ВВС США",
+    "section": "security",
+    "source": "habr_infosec",
+    "url": "https://habr.com/ru/articles/1113478/?utm_campaign=1113478&utm_source=habrahabr&utm_medium=rss",
+    "story": "s414"
+   },
+   {
+    "id": "20261129-1",
+    "title": "SAP расследует взлом: через токены сотрудников правили код на GitHub",
+    "section": "security",
+    "source": "habr_infosec",
+    "url": "https://habr.com/ru/articles/1113518/?utm_campaign=1113518&utm_source=habrahabr&utm_medium=rss",
+    "story": "s415"
+   },
+   {
+    "id": "20261129-2",
+    "title": "Anthropic: Claude не саботирует работу, это перестраховка",
+    "section": "model",
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "story": "s416"
+   },
+   {
+    "id": "20261129-3",
+    "title": "С февраля ИИ-агенты смогут ходить в Workspace только через MCP-серверы",
+    "section": "product",
+    "source": "techmeme",
+    "url": "https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps",
+    "story": "s418"
+   },
+   {
+    "id": "20261129-4",
+    "title": "GGUF-модели с вредоносом на Hugging Face добрались до 2400 жертв",
+    "section": "security",
+    "source": "hn",
+    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "story": "s419"
+   },
+   {
+    "id": "20261129-5",
+    "title": "Аккаунт Claude Code отключили без нарушений, подписка за $200 пропала",
+    "section": "business",
+    "source": "habr_infosec",
+    "url": "https://habr.com/ru/articles/1113634/?utm_campaign=1113634&utm_source=habrahabr&utm_medium=rss",
+    "story": "s420"
+   }
+  ]
+ },
+ {
   "date": "2026-11-28",
   "headline": "Взломы ВВС США и SAP, атаки ИИ-агентов в Швейцарии",
   "page": "2026-11-28.html",
