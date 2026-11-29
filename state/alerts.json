@@ -1,5 +1,15 @@
 {
- "sent": [],
+ "sent": [
+  {
+   "at": "2026-11-29T09:18:12.063327+00:00",
+   "day": "2026-11-29",
+   "title": "Microsoft Entra Connect Health: дыру уже используют в атаках",
+   "keys": [
+    "news.google.com/rss/articles/CBMiygFBVV95cUxONlBxYmZTZVJ0akxnYnBENE9vT25rYUJZTlJFWjljcTlaMmU5ZDU3VGtldmNTeUlZWjRFZmZOQ1VweWpDUlJsOHZiVm9YWHlnMndsbkNkR1lGdS16OWJnaGxVbW53WWZKSUFweWdwTVJ3eF9DXzVNaTBycms3SDJrdWdoaVVWSHhRY0xXQTA2VXd5Q3U0WnMwSHJJRE94Tm9hRHNRN1dGTmdOdmZ5OWcyTEJHM2ZraVB1c1JLNzJaUVFUckp1aUFzbGt3?oc=5",
+    "title:week in review exploited microsoft entra connect health flaw gl inet cloud compromised"
+   ]
+  }
+ ],
  "rejected": [
   {
    "at": "2026-11-28T16:18:12.649970+00:00",
