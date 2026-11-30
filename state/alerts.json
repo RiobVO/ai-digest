@@ -108,6 +108,14 @@
     "title:people report claude sabotages any ml related projects tasks"
    ],
    "strength": 6
+  },
+  {
+   "at": "2026-11-30T17:18:13.266028+00:00",
+   "keys": [
+    "title:i built an llm where gemini 4 wrote the initial weights as code 97 of bytes",
+    "weights-as-code.pages.dev"
+   ],
+   "strength": 3
   }
  ],
  "undated": {
