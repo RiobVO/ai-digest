@@ -110,6 +110,22 @@
     "title:introducing mistral multimodal embed"
    ],
    "strength": 1
+  },
+  {
+   "at": "2026-11-30T15:18:12.471969+00:00",
+   "keys": [
+    "news.google.com/rss/articles/CBMilAFBVV95cUxQTG1kbFlpSGhfZ2hGajhxNHVJQ0NweWcwM0ljNzRHWVdHUlZDbUlBTXd2Q2Y0ZmVkMm5PeUhKeVRXTUFlUnVnaW9WNUYzWHYtY2RwNHA1Zi14bmgwdHMxTVhSV0Voei1ieVUzMlZnSHU3NHl1NmtyNlNGcnpZOVktLTl6UjU0aUZRT0pjY1ZManRERWdQ?oc=5",
+    "title:at aws re invent crowdstrike connects build to runtime to secure the cloud ai runs on"
+   ],
+   "strength": 1
+  },
+  {
+   "at": "2026-11-30T15:18:12.471969+00:00",
+   "keys": [
+    "blog.google/products-and-platforms/products/search/search-services-history-controls",
+    "title:we re rolling out a new model training control for search services history"
+   ],
+   "strength": 1
   }
  ],
  "undated": {
