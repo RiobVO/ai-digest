@@ -1,5 +1,60 @@
 [
  {
+  "date": "2026-11-30",
+  "headline": "Слухи о взломе шифрования через ИИ и новые взломы",
+  "page": "2026-11-30.html",
+  "entries": [
+   {
+    "id": "20261130-0",
+    "title": "21 криптограф создали группу проверки из-за слухов о прорыве ИИ во взломе шифров",
+    "section": "model",
+    "source": "techmeme",
+    "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
+    "story": "s421"
+   },
+   {
+    "id": "20261130-1",
+    "title": "Взломщики пробрались в облачную систему ВВС США, но критичные части целы",
+    "section": "security",
+    "source": "securityweek",
+    "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+    "story": "s414"
+   },
+   {
+    "id": "20261130-2",
+    "title": "Независимая проверка на 295 сессиях не нашла саботажа Claude в коде",
+    "section": "model",
+    "source": "the_decoder",
+    "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+    "story": "s416"
+   },
+   {
+    "id": "20261130-3",
+    "title": "Хакеры, похоже, с помощью ИИ получили доступ к аккаунтам учеников College Board",
+    "section": "security",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "url": "https://abcnews.com/US/college-board-investigating-ai-cyberattack-exposed-user-data/story?id=138522837",
+    "story": "s422"
+   },
+   {
+    "id": "20261130-4",
+    "title": "Утечка данных 3,74 млн клиентов New Balance Japan через подрядчика",
+    "section": "security",
+    "source": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+    "story": "s423"
+   },
+   {
+    "id": "20261130-5",
+    "title": "Google заблокировал аккаунт, и спор идёт, из-за Gemini ли бан",
+    "section": "product",
+    "source": "hn",
+    "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+    "story": "s424"
+   }
+  ]
+ },
+ {
   "date": "2026-11-29",
   "headline": "Взломы ВВС и SAP, Claude под подозрением, MCP в Workspace",
   "page": "2026-11-29.html",
