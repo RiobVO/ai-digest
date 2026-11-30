@@ -12,24 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-11-29T15:18:14.652374+00:00",
-   "keys": [
-    "github.com/google-antigravity/antigravity-cli/issues/1890",
-    "title:google antigravity acp using custom agent consumes 4x quota per token"
-   ],
-   "strength": 3
-  },
-  {
-   "at": "2026-11-29T16:18:11.649933+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMiqgFBVV95cUxOZW1jWnBBc0F5S2xGaEZ1eERjV1FvUGtaYnpJSlRXSVRfRXMtTlRHOFJnVDVfZjNyVXI3ZXlXV0dUVjVUTFByLWZxbllfSVF4bm9JLWNNMXAxYXFSOU5PTDFETi14WXVfM2M2Yk5nN1UtOHZHTzdxTXdneGIzczg4REZkSVJ0NEQwNEdjeEczc0FuVzdyazdEMkFPb094VkJGX25NZWs1QXQ2Zw?oc=5",
-    "news.google.com/rss/articles/CBMiqwFBVV95cUxQVkVuX0g0WHFqVE1XNGtXSWZ5d0g3U0pvNi1xZE90VmlIRjJaY3dXX29HX3ZUamppM250Rlg1U2pqNGlOb3NoelUxcXNXM0lkUGRDN0FTZERFTkZYU3N1RGlWamZ0MzRDY0RocGo3SXozd2hMU3dpZ2RaRUFBT3pGNXhLVXR3UWZ1RVhFcXVNT09jTTZhelJENkY5bmJLclAtRVhLR1l4Rzg2VW8?oc=5",
-    "news.google.com/rss/articles/CBMirAFBVV95cUxQckhqUkdnOUQxTnByZDR3bDRqVUlYbmQza0lPeXFMMmkzNmRrR3NHZ0RORXJLVEJoY1QxUWV3a0xTRTloMlJ4NWRwR1ZGTWtMMWRxSTRzTFpnLU1zU0FOMUlIOXVfSF9DMGhXaVRnSXFWaTlObnlwZ2h6cVphajhvZEJVaks2OHB6alJHRURqOHFqdE5RSkFkNFBaUFlFRzRaZFpISE56Q0dYY0pq?oc=5",
-    "title:the real threat of ai isn t the apocalypse it s lack of accountability"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-11-29T18:18:23.093639+00:00",
    "keys": [
     "title:google account banned due to gemini usage",
@@ -98,14 +80,6 @@
   {
    "at": "2026-11-30T14:18:14.209336+00:00",
    "keys": [
-    "reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
-    "title:people report claude sabotages any ml related projects tasks"
-   ],
-   "strength": 3
-  },
-  {
-   "at": "2026-11-30T14:18:14.209336+00:00",
-   "keys": [
     "mistral.ai/news/mistral-multimodal-embed",
     "title:introducing mistral multimodal embed"
    ],
@@ -126,6 +100,14 @@
     "title:we re rolling out a new model training control for search services history"
    ],
    "strength": 1
+  },
+  {
+   "at": "2026-11-30T16:18:17.968492+00:00",
+   "keys": [
+    "reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
+    "title:people report claude sabotages any ml related projects tasks"
+   ],
+   "strength": 6
   }
  ],
  "undated": {
