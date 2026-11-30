@@ -116,6 +116,14 @@
     "weights-as-code.pages.dev"
    ],
    "strength": 3
+  },
+  {
+   "at": "2026-11-30T18:18:15.706047+00:00",
+   "keys": [
+    "github.com/QuixiAI/nvdriver",
+    "title:nvdriver is a clean room open source rust linux kernel driver for nvidia gpus"
+   ],
+   "strength": 4
   }
  ],
  "undated": {
