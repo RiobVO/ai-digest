@@ -104,6 +104,32 @@
     "title:nvdriver is a clean room open source rust linux kernel driver for nvidia gpus"
    ],
    "strength": 4
+  },
+  {
+   "at": "2026-11-30T21:18:10.550688+00:00",
+   "keys": [
+    "news.google.com/rss/articles/CBMigwFBVV95cUxObEhXU0xtYXBLWWdOLVlSbjVLdDFMNGljNDNISVhtNlhNcHhqRXVQa2Rpd1oyUmlpVG5HY1hyOWVleDdoZlMxdnlObFRfMjZvLTFSMERaOU96UVdiNVpycmhuOVlXRnBwbnQxajNvanlTUGZ4VkNaZFBBbUxPY1JYUnR3UQ?oc=5",
+    "news.google.com/rss/articles/CBMikwFBVV95cUxOSVNrMVNDdkIwVGRfcENTNElDMi1IMllEd0VldlppcVZaSEgtODdycFRBUW53WWFtNW5vQ3RhR25CcHFqY2UxT1dEaTNhVHdHT0VLZDhQVk1fM0JLXy1KamIxTW0wVGFEVVNIWVVhSDhyVElidlZVYm84WjZ6TzdISDV3cm9lc0lweUdwcG5vNV93S3c?oc=5",
+    "news.google.com/rss/articles/CBMizwFBVV95cUxPUFdLU0NKWkxyODI0SnBUWDUwRkktWEwzTFNXNWV5TmZqd21UTGpHN0llTUVOT1dRbk5FT3hmR2c4ZUxyTThhUkJ5cWVQYTQ4aXJJc1hxVkdVek1PcG9TSFF0ajQ4YVg5d004MTVLa1RVdFNOYjVmekQ4d3AtTXpIdjhNMHNUMXZCbF94MG1tdFh0S0wyX0ZULVhKamZ5SzJxME1Fb1VCOGszc1M0ZFF1ZnFsSWVGbXdhc0o4MFV0OWJPSXR0cWNEQ1JJdnl2UFE?oc=5",
+    "title:anthropic is pausing the release of advanced ai models to improve safety"
+   ],
+   "strength": 3
+  },
+  {
+   "at": "2026-11-30T21:18:10.550688+00:00",
+   "keys": [
+    "title:cryptanalytic result from anthropic paper title leaked",
+    "twitter.com/justalexoki/status/2127397764250456277"
+   ],
+   "strength": 3
+  },
+  {
+   "at": "2026-11-30T21:18:10.550688+00:00",
+   "keys": [
+    "blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+    "title:how agents are reshaping software engineering"
+   ],
+   "strength": 1
   }
  ],
  "undated": {
