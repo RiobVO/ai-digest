@@ -12,14 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-11-29T14:18:12.623354+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMijwJBVV95cUxNYm01Y0tVYURHWG9NY1A0bnFsNEMtQVoxV01hcHhrV0pFd2o0N1dKWHBFVF8ycmVMTHRxY2dtUWhmY251ZnlCMjZKSW9DT2VlbTRlbXhNcU5RaGc3aWVKS1BQSjRTQlh1WVd1Z0FyVmlOQWxWOGdTUWxZVkdVcldWNFdaN2tRVjg4WGd6bmZfejJ6dVVtSndyaDlUS3Vld2Q4OXRYNEpqRG9lUnNHVlhXUmpaRVVEZVZzNG9CbTFjSWlGSWZYcmNmYjlES3M3UVAwOHVDanA5c1B1anA1RWxqeTFUSlA4ejJZa293ZnNZWFJhUjk1dEpTaTk0T3RFTWIyay14NkJQR0xqRmxIWWhr?oc=5",
-    "title:ai agents give every hacker nation state capabilities and leave companies choosing between break or breach crowdstrike ceo george kurtz tells all in"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-11-29T15:18:14.652374+00:00",
    "keys": [
     "github.com/google-antigravity/antigravity-cli/issues/1890",
@@ -102,6 +94,22 @@
     "title:wall st futures rise as ai trade steadies after volatile run"
    ],
    "strength": 3
+  },
+  {
+   "at": "2026-11-30T14:18:14.209336+00:00",
+   "keys": [
+    "reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
+    "title:people report claude sabotages any ml related projects tasks"
+   ],
+   "strength": 3
+  },
+  {
+   "at": "2026-11-30T14:18:14.209336+00:00",
+   "keys": [
+    "mistral.ai/news/mistral-multimodal-embed",
+    "title:introducing mistral multimodal embed"
+   ],
+   "strength": 1
   }
  ],
  "undated": {
