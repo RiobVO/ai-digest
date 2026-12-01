@@ -192,6 +192,14 @@
     "title:microsoft rolls out entra id mfa checks to block automated fraud"
    ],
    "strength": 1
+  },
+  {
+   "at": "2026-12-01T14:18:12.490075+00:00",
+   "keys": [
+    "hetzner.com/ai/inference-api",
+    "title:hetzner inference api"
+   ],
+   "strength": 3
   }
  ],
  "undated": {
