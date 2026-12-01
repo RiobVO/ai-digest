@@ -12,14 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-11-30T18:18:15.706047+00:00",
-   "keys": [
-    "github.com/QuixiAI/nvdriver",
-    "title:nvdriver is a clean room open source rust linux kernel driver for nvidia gpus"
-   ],
-   "strength": 4
-  },
-  {
    "at": "2026-11-30T21:18:10.550688+00:00",
    "keys": [
     "news.google.com/rss/articles/CBMigwFBVV95cUxObEhXU0xtYXBLWWdOLVlSbjVLdDFMNGljNDNISVhtNlhNcHhqRXVQa2Rpd1oyUmlpVG5HY1hyOWVleDdoZlMxdnlObFRfMjZvLTFSMERaOU96UVdiNVpycmhuOVlXRnBwbnQxajNvanlTUGZ4VkNaZFBBbUxPY1JYUnR3UQ?oc=5",
