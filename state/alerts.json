@@ -12,30 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-11-30T14:18:14.209336+00:00",
-   "keys": [
-    "mistral.ai/news/mistral-multimodal-embed",
-    "title:introducing mistral multimodal embed"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-11-30T15:18:12.471969+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMilAFBVV95cUxQTG1kbFlpSGhfZ2hGajhxNHVJQ0NweWcwM0ljNzRHWVdHUlZDbUlBTXd2Q2Y0ZmVkMm5PeUhKeVRXTUFlUnVnaW9WNUYzWHYtY2RwNHA1Zi14bmgwdHMxTVhSV0Voei1ieVUzMlZnSHU3NHl1NmtyNlNGcnpZOVktLTl6UjU0aUZRT0pjY1ZManRERWdQ?oc=5",
-    "title:at aws re invent crowdstrike connects build to runtime to secure the cloud ai runs on"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-11-30T15:18:12.471969+00:00",
-   "keys": [
-    "blog.google/products-and-platforms/products/search/search-services-history-controls",
-    "title:we re rolling out a new model training control for search services history"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-11-30T16:18:17.968492+00:00",
    "keys": [
     "reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
@@ -200,6 +176,14 @@
     "title:hetzner inference api"
    ],
    "strength": 3
+  },
+  {
+   "at": "2026-12-01T15:18:13.851949+00:00",
+   "keys": [
+    "mistral.ai/news/voxtral-transcribe-3-tech-deep-dive",
+    "title:voxtral transcribe 3 under the hood"
+   ],
+   "strength": 1
   }
  ],
  "undated": {
