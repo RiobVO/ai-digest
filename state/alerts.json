@@ -12,14 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-11-30T17:18:13.266028+00:00",
-   "keys": [
-    "title:i built an llm where gemini 4 wrote the initial weights as code 97 of bytes",
-    "weights-as-code.pages.dev"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-11-30T18:18:15.706047+00:00",
    "keys": [
     "github.com/QuixiAI/nvdriver",
@@ -214,6 +206,14 @@
    "keys": [
     "deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
     "title:accurate scientific data curation and citation verification with google antigravity"
+   ],
+   "strength": 1
+  },
+  {
+   "at": "2026-12-01T18:18:10.757138+00:00",
+   "keys": [
+    "blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
+    "title:nvidia and aws bring vera rubin to general availability on amazon ec2 advancing agentic and physical ai"
    ],
    "strength": 1
   }
