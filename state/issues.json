@@ -1,5 +1,78 @@
 [
  {
+  "date": "2026-12-01",
+  "headline": "Anthropic в криптографии и ИИ-взломы госструктур",
+  "page": "2026-12-01.html",
+  "entries": [
+   {
+    "id": "20261201-0",
+    "title": "Anthropic опубликовала работы: брешь в постквантовых стандартах, но только в теории",
+    "section": "model",
+    "source": "techmeme",
+    "url": "https://x.com/anthropicai/status/2127538548119339339",
+    "story": "s421"
+   },
+   {
+    "id": "20261201-1",
+    "title": "Anthropic притормозила новую модель и просит закон о праве блокировать релизы",
+    "section": "business",
+    "source": "the_decoder",
+    "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+    "story": "s425"
+   },
+   {
+    "id": "20261201-2",
+    "title": "Взлом Минтруда и пенсий Британии помогли ИИ-инструменты, говорит премьер",
+    "section": "security",
+    "source": "securityweek",
+    "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+    "story": "s426"
+   },
+   {
+    "id": "20261201-3",
+    "title": "College Board подтвердил взлом: утекли имена и почты учеников SAT и AP",
+    "section": "security",
+    "source": "the_record",
+    "url": "https://therecord.media/cyberattack-college-board-ai",
+    "story": "s422"
+   },
+   {
+    "id": "20261201-4",
+    "title": "Nvidia создаёт три новые роли по контролю экспорта, Хуанг едет в Конгресс",
+    "section": "business",
+    "source": "techmeme",
+    "url": "https://www.axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop",
+    "story": "s406"
+   },
+   {
+    "id": "20261201-5",
+    "title": "Адреса управляющих серверов PolinRider прячут в блокчейне Ethereum",
+    "section": "security",
+    "source": "xakep",
+    "url": "https://xakep.ru/2026/11/30/polinrider/",
+    "story": "s413"
+   },
+   {
+    "id": "20261201-6",
+    "title": "Положи REVIEW.md в корень репозитория — /code-review будет проверять код по твоим правилам",
+    "section": "tips",
+    "source": "gh_claude_code",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+    "story": "",
+    "summary": "В корне репозитория, в основной ветке (default branch), создай файл REVIEW.md и запиши в него, на что смотреть при ревью. Потом запусти /code-review — он подхватит файл сам.",
+    "why": "Локальные ревью теперь следуют правилам из REVIEW.md в корне ветки по умолчанию.",
+    "copy": "",
+    "copy_untrusted": false,
+    "topic": "claude_code",
+    "steps": [
+     "В основной ветке (default branch) репозитория создать в корне файл REVIEW.md.",
+     "Записать в REVIEW.md, на что смотреть при ревью.",
+     "Запустить /code-review, он подхватит файл сам."
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-11-30",
   "headline": "Слухи о взломе шифрования через ИИ и новые взломы",
   "page": "2026-11-30.html",
