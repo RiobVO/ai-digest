@@ -112,6 +112,14 @@
     "title:how agents are reshaping software engineering"
    ],
    "strength": 1
+  },
+  {
+   "at": "2026-12-01T02:18:14.100511+00:00",
+   "keys": [
+    "cirg.org/statements/1",
+    "title:the cryptography incident review group cirg says anthropic s attack on nist pqc standards needs far more computation than prior ones but urges alternatives cryptography incident review group"
+   ],
+   "strength": 3
   }
  ],
  "undated": {
