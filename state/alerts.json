@@ -224,12 +224,20 @@
    "strength": 1
   },
   {
-   "at": "2026-12-02T01:18:12.361993+00:00",
+   "at": "2026-12-02T02:18:12.143877+00:00",
+   "keys": [
+    "blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
+    "title:nvidia s rev lebaredian america s factory comeback pairs humans with machines"
+   ],
+   "strength": 1
+  },
+  {
+   "at": "2026-12-02T02:18:12.143877+00:00",
    "keys": [
     "cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
     "title:warren buffett has died"
    ],
-   "strength": 8
+   "strength": 11
   }
  ],
  "undated": {
