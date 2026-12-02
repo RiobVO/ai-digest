@@ -214,6 +214,22 @@
     "title:nvidia s ian buck america s si infrastructure is being built at home and headed to orbit"
    ],
    "strength": 1
+  },
+  {
+   "at": "2026-12-02T00:18:14.950888+00:00",
+   "keys": [
+    "cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+    "title:warren buffett has died"
+   ],
+   "strength": 5
+  },
+  {
+   "at": "2026-12-02T00:18:14.950888+00:00",
+   "keys": [
+    "blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models",
+    "title:nvidia s kari briski open models are driving a fundamental shift in developing and building software"
+   ],
+   "strength": 1
   }
  ],
  "undated": {
