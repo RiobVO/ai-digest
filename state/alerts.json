@@ -12,14 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-01T02:18:14.100511+00:00",
-   "keys": [
-    "cirg.org/statements/1",
-    "title:the cryptography incident review group cirg says anthropic s attack on nist pqc standards needs far more computation than prior ones but urges alternatives cryptography incident review group"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-01T03:18:12.710007+00:00",
    "keys": [
     "news.google.com/rss/articles/CBMiggFBVV95cUxNQWZ2LVcyb0FBUEItTkRoVE5PbGpFa3FsX1I0VWMyZlRLV3hNUXRUb1A5LWtxNU1sNVVIU2xpc3ptcFVWdkpVdDNwTmdLbWdOTkthUmU3YkU0aDl4aDdReUhvZklySjd1V2NyMUFoelhVSnl4MHAtbHIxeWpzeUhWXzBB?oc=5",
