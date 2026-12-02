@@ -2,46 +2,6 @@
  "sent": [],
  "rejected": [
   {
-   "at": "2026-12-01T17:18:12.879699+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMinAFBVV95cUxNU0xYbUYtdEFvWUhhTnJlSTlYdk5DOTRzcHU0N1FvNzRlbUhTanlEWFF5UGtES183QmdFaGY1N29lRDlNSktVUmh2dE1UcUxZY2dUMV9raEpyZVI1S2p2a0tCYlY3bV9hQ0dDQzk3QWt5Q2JJVzA2RWlJMUxFdXQzdThEeGNfblo2cmZtRjFNTS03R0h5TVhmWnh2b1Y?oc=5",
-    "title:crowdstrike and aws expand security pact as ai adoption grows"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-01T17:18:12.879699+00:00",
-   "keys": [
-    "openai.com/index/openai-aws-reinvent-2026",
-    "title:openai and aws expand partnership at re invent"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-01T17:18:12.879699+00:00",
-   "keys": [
-    "deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
-    "title:cellgemma predicting cell responses to help accelerate cancer research"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-01T17:18:12.879699+00:00",
-   "keys": [
-    "deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
-    "title:accurate scientific data curation and citation verification with google antigravity"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-01T18:18:10.757138+00:00",
-   "keys": [
-    "blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
-    "title:nvidia and aws bring vera rubin to general availability on amazon ec2 advancing agentic and physical ai"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-01T20:18:12.160212+00:00",
    "keys": [
     "title:anthropic suspended us in the busiest week of the year",
@@ -124,26 +84,26 @@
   {
    "at": "2026-12-02T16:18:13.095348+00:00",
    "keys": [
-    "honest-broker.com/p/dont-trust-people-who-talk-like-this",
-    "title:don t trust people who talk like this"
-   ],
-   "strength": 4
-  },
-  {
-   "at": "2026-12-02T16:18:13.095348+00:00",
-   "keys": [
     "eugenrochko.com/robots",
     "title:objections to ai"
    ],
    "strength": 3
   },
   {
-   "at": "2026-12-02T17:18:11.157004+00:00",
+   "at": "2026-12-02T18:18:14.693143+00:00",
    "keys": [
     "nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation",
     "title:nsa advises immediate transition to post quantum cryptography"
    ],
-   "strength": 4
+   "strength": 6
+  },
+  {
+   "at": "2026-12-02T18:18:14.693143+00:00",
+   "keys": [
+    "honest-broker.com/p/dont-trust-people-who-talk-like-this",
+    "title:don t trust people who talk like this"
+   ],
+   "strength": 6
   }
  ],
  "undated": {
