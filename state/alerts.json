@@ -2,14 +2,6 @@
  "sent": [],
  "rejected": [
   {
-   "at": "2026-12-01T12:18:10.978215+00:00",
-   "keys": [
-    "bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud",
-    "title:microsoft rolls out entra id mfa checks to block automated fraud"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-01T14:18:12.490075+00:00",
    "keys": [
     "hetzner.com/ai/inference-api",
