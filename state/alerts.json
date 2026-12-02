@@ -2,14 +2,6 @@
  "sent": [],
  "rejected": [
   {
-   "at": "2026-12-01T22:18:24.716250+00:00",
-   "keys": [
-    "aboutamazon.com/amazon-ergo",
-    "title:amazon ergo a fast cost effective open weights model"
-   ],
-   "strength": 6
-  },
-  {
    "at": "2026-12-01T23:18:13.153331+00:00",
    "keys": [
     "blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security",
@@ -114,6 +106,14 @@
     "title:nsa advises immediate transition to post quantum cryptography"
    ],
    "strength": 12
+  },
+  {
+   "at": "2026-12-02T22:18:25.055749+00:00",
+   "keys": [
+    "blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26",
+    "title:what matters is doing it us department of energy s darío gil and nvidia s ian buck on genesis mission s first year"
+   ],
+   "strength": 1
   }
  ],
  "undated": {
