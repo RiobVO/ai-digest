@@ -2,46 +2,6 @@
  "sent": [],
  "rejected": [
   {
-   "at": "2026-12-01T10:18:11.829446+00:00",
-   "keys": [
-    "blogs.nvidia.com/blog/wireless-networks-physical-ai",
-    "title:nvidia advances wireless networks as platforms for physical ai"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-01T10:18:11.829446+00:00",
-   "keys": [
-    "blogs.nvidia.com/blog/geonemo-open-toolkit",
-    "title:nvidia geonemo helps developers build agents to speed geospatial intelligence from earth to orbit"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-01T10:18:11.829446+00:00",
-   "keys": [
-    "blogs.nvidia.com/blog/genesis-mission-fusion-research",
-    "title:nvidia expands its genesis mission work with new fusion technology to advance discovery of new energy sources"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-01T10:18:11.829446+00:00",
-   "keys": [
-    "blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research",
-    "title:patients move closer to better treatments as nvidia and healthcare leaders speed research"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-01T10:18:11.829446+00:00",
-   "keys": [
-    "blogs.nvidia.com/blog/america-safer-robots-grow-build-produce",
-    "title:from factory floors to farm fields robots take on the heavy lifting with nvidia technologies"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-01T11:18:14.019791+00:00",
    "keys": [
     "blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers",
