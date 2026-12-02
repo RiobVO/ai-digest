@@ -2,14 +2,6 @@
  "sent": [],
  "rejected": [
   {
-   "at": "2026-12-01T14:18:12.490075+00:00",
-   "keys": [
-    "hetzner.com/ai/inference-api",
-    "title:hetzner inference api"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-01T15:18:13.851949+00:00",
    "keys": [
     "mistral.ai/news/voxtral-transcribe-3-tech-deep-dive",
@@ -120,6 +112,30 @@
     "title:warren buffett has died"
    ],
    "strength": 13
+  },
+  {
+   "at": "2026-12-02T14:18:16.297638+00:00",
+   "keys": [
+    "deepmind.google/models/gemma/cellgemma",
+    "title:cellgemma model built to help accelerate discovery of new cancer therapies"
+   ],
+   "strength": 3
+  },
+  {
+   "at": "2026-12-02T14:18:16.297638+00:00",
+   "keys": [
+    "mistral.ai/news/keyrings-textorca-watermark",
+    "title:keyrings and textorca a diversity preserving distortion free watermark and a stronger detector served under speculative decoding"
+   ],
+   "strength": 1
+  },
+  {
+   "at": "2026-12-02T14:18:16.297638+00:00",
+   "keys": [
+    "mistral.ai/news/content-authenticity",
+    "title:content authenticity and detection tools for generative ai transparency"
+   ],
+   "strength": 1
   }
  ],
  "undated": {
