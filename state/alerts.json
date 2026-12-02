@@ -92,18 +92,28 @@
   {
    "at": "2026-12-02T18:18:14.693143+00:00",
    "keys": [
-    "nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation",
-    "title:nsa advises immediate transition to post quantum cryptography"
-   ],
-   "strength": 6
-  },
-  {
-   "at": "2026-12-02T18:18:14.693143+00:00",
-   "keys": [
     "honest-broker.com/p/dont-trust-people-who-talk-like-this",
     "title:don t trust people who talk like this"
    ],
    "strength": 6
+  },
+  {
+   "at": "2026-12-02T19:18:16.981952+00:00",
+   "keys": [
+    "nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation",
+    "title:nsa advises immediate transition to post quantum cryptography"
+   ],
+   "strength": 8
+  },
+  {
+   "at": "2026-12-02T19:18:16.981952+00:00",
+   "keys": [
+    "news.google.com/rss/articles/CBMiUkFVX3lxTE13a0Y3dVRGZlVRUlcxOWJIS01zRjNTamRnVU9WS1BLc1JEbnVkZTM1V1Y4T0pTaC1vMWJKeURKZVppV2VLNF9fRXluY3dwNkR1aHc?oc=5",
+    "news.google.com/rss/articles/CBMihgFBVV95cUxOblcwMmhNNzlSOElzQ2FHbk9oYzhWYkstSnEwTll4Wnc4a1dkMnUyRkhDd0lWS3VSOHBWWThJRkJQbnIxa3ZUQzFpV2kycUVJUTNDMGJqZFFsSW0tOWpzcDhmaUlKcWFkNmdJUDNCeE8yc21fZndwNmZIdC1LLWxSa2NSRS1pZw?oc=5",
+    "news.google.com/rss/articles/CBMimgFBVV95cUxQYVFwNnFoVFlINGFmWklOVVpiX3I2SURSRUtMWTVyUTQtQ3UyZTdvUXU5eGVzNVlBbzRLQ2VXQnFnSGR2YTl6QmZMX3FCZ2VxM1E1U08weEJDSHR4TGhlN0RCN2x0RExQLWZ5dm11WlpuTFBITm85cU41RXBqRnJWRnlzQjU2WHJuSVJKZGF0U0VYbDdkdldzOTBn?oc=5",
+    "title:google faces lawsuit from parents over ai in schools"
+   ],
+   "strength": 3
   }
  ],
  "undated": {
