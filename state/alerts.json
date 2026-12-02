@@ -2,14 +2,6 @@
  "sent": [],
  "rejected": [
   {
-   "at": "2026-12-01T16:18:14.020991+00:00",
-   "keys": [
-    "adventofcode.com/2026",
-    "title:advent of code 2026"
-   ],
-   "strength": 13
-  },
-  {
    "at": "2026-12-01T17:18:12.879699+00:00",
    "keys": [
     "news.google.com/rss/articles/CBMinAFBVV95cUxNU0xYbUYtdEFvWUhhTnJlSTlYdk5DOTRzcHU0N1FvNzRlbUhTanlEWFF5UGtES183QmdFaGY1N29lRDlNSktVUmh2dE1UcUxZY2dUMV9raEpyZVI1S2p2a0tCYlY3bV9hQ0dDQzk3QWt5Q2JJVzA2RWlJMUxFdXQzdThEeGNfblo2cmZtRjFNTS03R0h5TVhmWnh2b1Y?oc=5",
@@ -144,6 +136,14 @@
     "title:objections to ai"
    ],
    "strength": 3
+  },
+  {
+   "at": "2026-12-02T17:18:11.157004+00:00",
+   "keys": [
+    "nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation",
+    "title:nsa advises immediate transition to post quantum cryptography"
+   ],
+   "strength": 4
   }
  ],
  "undated": {
