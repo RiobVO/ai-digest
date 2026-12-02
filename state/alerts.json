@@ -102,18 +102,18 @@
   {
    "at": "2026-12-02T20:18:24.967770+00:00",
    "keys": [
-    "nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation",
-    "title:nsa advises immediate transition to post quantum cryptography"
-   ],
-   "strength": 10
-  },
-  {
-   "at": "2026-12-02T20:18:24.967770+00:00",
-   "keys": [
     "openai.com/index/the-demand-for-frontier-intelligence",
     "title:the demand for frontier intelligence"
    ],
    "strength": 1
+  },
+  {
+   "at": "2026-12-02T21:18:15.339812+00:00",
+   "keys": [
+    "nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation",
+    "title:nsa advises immediate transition to post quantum cryptography"
+   ],
+   "strength": 12
   }
  ],
  "undated": {
