@@ -2,14 +2,6 @@
  "sent": [],
  "rejected": [
   {
-   "at": "2026-12-01T15:18:13.851949+00:00",
-   "keys": [
-    "mistral.ai/news/voxtral-transcribe-3-tech-deep-dive",
-    "title:voxtral transcribe 3 under the hood"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-01T16:18:14.020991+00:00",
    "keys": [
     "adventofcode.com/2026",
