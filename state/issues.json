@@ -1,5 +1,77 @@
 [
  {
+  "date": "2026-12-02",
+  "headline": "Anthropic, Хуанг в Конгрессе, ИИ-атаки на госсистемы",
+  "page": "2026-12-02.html",
+  "entries": [
+   {
+    "id": "20261202-0",
+    "title": "Anthropic нашла квантовый способ быстрее ломать ML-KEM и ML-DSA, пока только в теории",
+    "section": "model",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+    "story": "s421"
+   },
+   {
+    "id": "20261202-1",
+    "title": "Хуанга в Конгрессе обвинили в «намеренной слепоте» к рискам для нацбезопасности",
+    "section": "business",
+    "source": "techmeme",
+    "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+    "story": "s406"
+   },
+   {
+    "id": "20261202-2",
+    "title": "Anthropic отложила предобучение новой модели минимум на шесть недель",
+    "section": "model",
+    "source": "xakep",
+    "url": "https://xakep.ru/2026/12/01/ai-model-training/",
+    "story": "s425"
+   },
+   {
+    "id": "20261202-3",
+    "title": "Из канадской системы экспортных разрешений украли 125 тыс. файлов — взлом с ИИ",
+    "section": "security",
+    "source": "techmeme",
+    "url": "https://nationalpost.com/news/canadian-politics/hackers-stole-at-least-125000-files-from-sensitive-government-military-export-system/",
+    "story": "s426"
+   },
+   {
+    "id": "20261202-4",
+    "title": "В Docker Sandboxes нашли дыру: обновление чужого набора для агента крало API-ключи",
+    "section": "security",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+    "story": "s427"
+   },
+   {
+    "id": "20261202-5",
+    "title": "OpenAI не может закрыть раунд: инвесторы торгуются из-за оценки",
+    "section": "business",
+    "source": "the_decoder",
+    "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+    "story": "s428"
+   },
+   {
+    "id": "20261202-6",
+    "title": "Положи REVIEW.md в папку проекта — /code-review будет учитывать твои правила",
+    "section": "tips",
+    "source": "gh_claude_code",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+    "story": "",
+    "summary": "1. Создай файл REVIEW.md в папке проекта или в родительской папке, где лежит репозиторий. Внеси в него свои правила ревью. 3. В Claude Code запусти команду /code-review на локальные изменения: файл подхватится сам.",
+    "why": "Локальный /code-review теперь читает файлы REVIEW.md из папок выше закоммиченного изменения, а не только из текущей.",
+    "copy": "/code-review",
+    "copy_untrusted": false,
+    "topic": "claude_code",
+    "steps": [
+     "Локальный /code-review теперь следует за файлами REVIEW.md в папках выше закоммиченного изменения.",
+     "Это изменение вошло в релиз v2.1.334, который вышел 1 декабря."
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-01",
   "headline": "Anthropic в криптографии и ИИ-взломы госструктур",
   "page": "2026-12-01.html",
