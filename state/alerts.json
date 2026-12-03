@@ -12,14 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-02T18:18:14.693143+00:00",
-   "keys": [
-    "honest-broker.com/p/dont-trust-people-who-talk-like-this",
-    "title:don t trust people who talk like this"
-   ],
-   "strength": 6
-  },
-  {
    "at": "2026-12-02T19:18:16.981952+00:00",
    "keys": [
     "news.google.com/rss/articles/CBMiUkFVX3lxTE13a0Y3dVRGZlVRUlcxOWJIS01zRjNTamRnVU9WS1BLc1JEbnVkZTM1V1Y4T0pTaC1vMWJKeURKZVppV2VLNF9fRXluY3dwNkR1aHc?oc=5",
@@ -156,6 +148,14 @@
    "keys": [
     "blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare",
     "title:nvidia s rory kelleher in healthcare ai agents head to the bedside and the bench"
+   ],
+   "strength": 1
+  },
+  {
+   "at": "2026-12-03T18:18:28.255962+00:00",
+   "keys": [
+    "blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum",
+    "title:nvidia s sam stanwyck super intelligence simulation and error correction breakthroughs accelerate the quantum timeline"
    ],
    "strength": 1
   }
