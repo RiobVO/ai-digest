@@ -92,14 +92,6 @@
    "strength": 4
   },
   {
-   "at": "2026-12-03T00:18:14.216239+00:00",
-   "keys": [
-    "lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-    "title:post quantum wireguard wireguard v2 ongoing ai discoveries and so forth"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-03T01:18:13.305699+00:00",
    "keys": [
     "dwarkesh.com/p/no-internal-external-gap",
@@ -114,6 +106,14 @@
     "title:how leave a nest s cio caught an outdated slide with his dot"
    ],
    "strength": 1
+  },
+  {
+   "at": "2026-12-03T03:18:11.086005+00:00",
+   "keys": [
+    "lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+    "title:post quantum wireguard wireguard v2 ongoing ai discoveries and so forth"
+   ],
+   "strength": 5
   }
  ],
  "undated": {
