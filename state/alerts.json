@@ -1,5 +1,15 @@
 {
- "sent": [],
+ "sent": [
+  {
+   "at": "2026-12-03T14:18:11.929440+00:00",
+   "day": "2026-12-03",
+   "title": "Хакеры через фишинг кода входа завели в Entra ID сотни левых устройств",
+   "keys": [
+    "bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants",
+    "title:device code phishing campaign plants rogue devices in 305 entra tenants"
+   ]
+  }
+ ],
  "rejected": [
   {
    "at": "2026-12-02T14:18:16.297638+00:00",
@@ -122,6 +132,22 @@
     "title:anatomy of an ai kill chain"
    ],
    "strength": 3
+  },
+  {
+   "at": "2026-12-03T14:18:11.929440+00:00",
+   "keys": [
+    "science.org/content/blog-post/stop-it-just-stop-it",
+    "title:stop it just stop it"
+   ],
+   "strength": 4
+  },
+  {
+   "at": "2026-12-03T14:18:11.929440+00:00",
+   "keys": [
+    "mistral.ai/news/mistral-crash-dynamics",
+    "title:introducing mistral crash dynamics"
+   ],
+   "strength": 1
   }
  ],
  "undated": {
