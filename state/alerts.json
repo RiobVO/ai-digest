@@ -12,22 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-02T22:18:25.055749+00:00",
-   "keys": [
-    "blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26",
-    "title:what matters is doing it us department of energy s darío gil and nvidia s ian buck on genesis mission s first year"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-02T23:18:10.371862+00:00",
-   "keys": [
-    "title:what to make of the nsa advisory",
-    "words.filippo.io/nsa-advisory"
-   ],
-   "strength": 4
-  },
-  {
    "at": "2026-12-03T01:18:13.305699+00:00",
    "keys": [
     "dwarkesh.com/p/no-internal-external-gap",
@@ -202,6 +186,14 @@
    "keys": [
     "blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
     "title:the latest ai news we announced in november 2026"
+   ],
+   "strength": 1
+  },
+  {
+   "at": "2026-12-03T23:18:28.343886+00:00",
+   "keys": [
+    "news.google.com/rss/articles/CBMi0gFBVV95cUxOdHd5Q1E1Q0xrbEJJbjVWSW9xNFFPUWY0ODdnYTJmZXc4X3p4RjRvdThYUnZNZVliaDZhdmxEVW5hSWM3NjMwLWlGMXNsRFgtWnk0UWs1TGtKVC1ERU4tRFZ3Z2kzS1lpMzRtalNCU0xWRnU2R25lX1FwZE14Y1A2R01GRG5KVjJFTnFnVldwMGkwVGozLWFPSkZQcTNvZUkxTVlUNEFCWXd0N3hwUnhlN1NHLUJXcThnNW0wRC0xa3JkOEVOVlJyeFliN3pHeFByWWc?oc=5",
+    "title:crowdstrike ibd stock of the day girds for ai hacker battle"
    ],
    "strength": 1
   }
