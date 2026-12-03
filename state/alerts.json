@@ -12,16 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-02T19:18:16.981952+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMiUkFVX3lxTE13a0Y3dVRGZlVRUlcxOWJIS01zRjNTamRnVU9WS1BLc1JEbnVkZTM1V1Y4T0pTaC1vMWJKeURKZVppV2VLNF9fRXluY3dwNkR1aHc?oc=5",
-    "news.google.com/rss/articles/CBMihgFBVV95cUxOblcwMmhNNzlSOElzQ2FHbk9oYzhWYkstSnEwTll4Wnc4a1dkMnUyRkhDd0lWS3VSOHBWWThJRkJQbnIxa3ZUQzFpV2kycUVJUTNDMGJqZFFsSW0tOWpzcDhmaUlKcWFkNmdJUDNCeE8yc21fZndwNmZIdC1LLWxSa2NSRS1pZw?oc=5",
-    "news.google.com/rss/articles/CBMimgFBVV95cUxQYVFwNnFoVFlINGFmWklOVVpiX3I2SURSRUtMWTVyUTQtQ3UyZTdvUXU5eGVzNVlBbzRLQ2VXQnFnSGR2YTl6QmZMX3FCZ2VxM1E1U08weEJDSHR4TGhlN0RCN2x0RExQLWZ5dm11WlpuTFBITm85cU41RXBqRnJWRnlzQjU2WHJuSVJKZGF0U0VYbDdkdldzOTBn?oc=5",
-    "title:google faces lawsuit from parents over ai in schools"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-02T20:18:24.967770+00:00",
    "keys": [
     "openai.com/index/the-demand-for-frontier-intelligence",
@@ -182,6 +172,22 @@
     "title:3 gemini holiday trends and prompts to try"
    ],
    "strength": 1
+  },
+  {
+   "at": "2026-12-03T20:18:11.420862+00:00",
+   "keys": [
+    "openeurollm.eu/blog/prelude-announcement",
+    "title:prelude 9b open european model"
+   ],
+   "strength": 4
+  },
+  {
+   "at": "2026-12-03T20:18:11.420862+00:00",
+   "keys": [
+    "sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+    "title:how far behind are open weight models"
+   ],
+   "strength": 3
   }
  ],
  "undated": {
