@@ -2,14 +2,6 @@
  "sent": [],
  "rejected": [
   {
-   "at": "2026-12-02T04:18:09.419795+00:00",
-   "keys": [
-    "cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-    "title:warren buffett has died"
-   ],
-   "strength": 13
-  },
-  {
    "at": "2026-12-02T14:18:16.297638+00:00",
    "keys": [
     "deepmind.google/models/gemma/cellgemma",
@@ -114,6 +106,14 @@
     "title:post quantum wireguard wireguard v2 ongoing ai discoveries and so forth"
    ],
    "strength": 5
+  },
+  {
+   "at": "2026-12-03T04:18:10.946796+00:00",
+   "keys": [
+    "anthropic.com/news/joint-statement-post-quantum-cryptography",
+    "title:joint statement on transition to post quantum cryptography"
+   ],
+   "strength": 1
   }
  ],
  "undated": {
@@ -150,7 +150,8 @@
   "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions": "2026-10-28T20:18:07.269753+00:00",
   "https://www.anthropic.com/news/roadshow-launch": "2026-11-10T12:18:07.677763+00:00",
   "https://www.anthropic.com/news/anthropic-prices-initial-public-offering": "2026-11-19T00:18:12.862202+00:00",
-  "https://www.anthropic.com/news/ipo-close": "2026-11-20T13:18:15.121083+00:00"
+  "https://www.anthropic.com/news/ipo-close": "2026-11-20T13:18:15.121083+00:00",
+  "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": "2026-12-03T04:18:10.946796+00:00"
  },
  "primed": true
 }
