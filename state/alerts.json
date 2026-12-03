@@ -2,14 +2,6 @@
  "sent": [],
  "rejected": [
   {
-   "at": "2026-12-02T00:18:14.950888+00:00",
-   "keys": [
-    "blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models",
-    "title:nvidia s kari briski open models are driving a fundamental shift in developing and building software"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-02T02:18:12.143877+00:00",
    "keys": [
     "blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
@@ -108,20 +100,28 @@
    "strength": 4
   },
   {
-   "at": "2026-12-02T23:18:10.371862+00:00",
-   "keys": [
-    "dwarkesh.com/p/no-internal-external-gap",
-    "title:anthropic and openai should release their secret internal models"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-03T00:18:14.216239+00:00",
    "keys": [
     "lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
     "title:post quantum wireguard wireguard v2 ongoing ai discoveries and so forth"
    ],
    "strength": 3
+  },
+  {
+   "at": "2026-12-03T01:18:13.305699+00:00",
+   "keys": [
+    "dwarkesh.com/p/no-internal-external-gap",
+    "title:ai labs should be required to publicly deploy models for 90 days before using them for rsi a model too dangerous for the public is too dangerous for rsi dwarkesh patel dwarkesh podcast"
+   ],
+   "strength": 5
+  },
+  {
+   "at": "2026-12-03T01:18:13.305699+00:00",
+   "keys": [
+    "openai.com/business/customer-stories/leave-a-nest",
+    "title:how leave a nest s cio caught an outdated slide with his dot"
+   ],
+   "strength": 1
   }
  ],
  "undated": {
