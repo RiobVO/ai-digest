@@ -12,22 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-02T20:18:24.967770+00:00",
-   "keys": [
-    "openai.com/index/the-demand-for-frontier-intelligence",
-    "title:the demand for frontier intelligence"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-02T21:18:15.339812+00:00",
-   "keys": [
-    "nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation",
-    "title:nsa advises immediate transition to post quantum cryptography"
-   ],
-   "strength": 12
-  },
-  {
    "at": "2026-12-02T22:18:25.055749+00:00",
    "keys": [
     "blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26",
@@ -186,6 +170,22 @@
    "keys": [
     "sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
     "title:how far behind are open weight models"
+   ],
+   "strength": 3
+  },
+  {
+   "at": "2026-12-03T21:18:16.178880+00:00",
+   "keys": [
+    "superlogical.com/updates/rex-available-to-everyone",
+    "title:rex is now available to everyone"
+   ],
+   "strength": 4
+  },
+  {
+   "at": "2026-12-03T21:18:16.178880+00:00",
+   "keys": [
+    "github.com/MiniMax-AI/MiniMax-M4",
+    "title:minimax m4 an open weight natively multimodal mixture of experts moe model"
    ],
    "strength": 3
   }
