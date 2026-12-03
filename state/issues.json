@@ -1,5 +1,77 @@
 [
  {
+  "date": "2026-12-03",
+  "headline": "Хуанг и чипы в Китай, ИИ-взлом провайдера, шифрование",
+  "page": "2026-12-03.html",
+  "entries": [
+   {
+    "id": "20261203-0",
+    "title": "ИИ-инструмент за 13 минут взломал три сервера интернет-провайдера",
+    "section": "security",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+    "story": "s380"
+   },
+   {
+    "id": "20261203-1",
+    "title": "Хуанг признал: чипы Nvidia попадали в Китай, хотя раньше отрицал",
+    "section": "business",
+    "source": "scmp_tech",
+    "url": "https://www.scmp.com/plus/tech/tech-war/article/3376578/nvidias-huang-denies-sharing-chip-secrets-marathon-testimony",
+    "story": "s406"
+   },
+   {
+    "id": "20261203-2",
+    "title": "АНБ: находки ИИ-компаний бьют по шифрам, переходить на постквантовые пора быстрее",
+    "section": "security",
+    "source": "the_record",
+    "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+    "story": "s421"
+   },
+   {
+    "id": "20261203-3",
+    "title": "WhatsApp отключает старые iPhone: обнови iOS, иначе не войдёшь",
+    "section": "security",
+    "source": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+    "story": "s429"
+   },
+   {
+    "id": "20261203-4",
+    "title": "Claude теперь можно поставить в собственный дата-центр через AWS",
+    "section": "product",
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+    "story": "s430"
+   },
+   {
+    "id": "20261203-5",
+    "title": "Dots от OpenAI теперь в ChatGPT Plus за $20, раньше от $100",
+    "section": "business",
+    "source": "openai",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "story": "s431"
+   },
+   {
+    "id": "20261203-6",
+    "title": "Claude Code: одной командой добавить удалённый MCP-сервер как коннектор claude.ai",
+    "section": "tips",
+    "source": "gh_claude_code",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+    "story": "",
+    "summary": "В терминале запусти команду claude mcp add --web. После этого сервер виден в claude.ai как коннектор. Работает на платных тарифах.",
+    "why": "Сервер появляется в claude.ai сразу из терминала, без ручной настройки в веб-интерфейсе; нужен платный тариф.",
+    "copy": "claude mcp add --web",
+    "copy_untrusted": false,
+    "topic": "claude_code",
+    "steps": [
+     "Открой терминал и запусти команду claude mcp add --web.",
+     "Открой claude.ai и проверь, что сервер виден там как коннектор."
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-02",
   "headline": "Anthropic, Хуанг в Конгрессе, ИИ-атаки на госсистемы",
   "page": "2026-12-02.html",
