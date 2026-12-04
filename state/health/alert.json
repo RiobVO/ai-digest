@@ -712,5 +712,6 @@
 {"at": "2026-12-04T18:18:25Z", "kind": "alert", "outcome": "ok", "calls": [{"at": "2026-12-04T18:18:23Z", "call": "triage", "asked": "gemini-3.5-flash-lite", "served": "gemini-3.5-flash-lite", "status": 200, "seconds": 2.0, "thinking": 0, "error": ""}], "failed": {}, "sources": {}, "events": {}},
 {"at": "2026-12-04T19:19:05Z", "kind": "alert", "outcome": "ok", "calls": [{"at": "2026-12-04T19:18:24Z", "call": "triage", "asked": "gemini-3.5-flash-lite", "served": "", "status": 503, "seconds": 0.9, "thinking": 0, "error": ""}, {"at": "2026-12-04T19:18:25Z", "call": "triage", "asked": "gemini-3.5-flash", "served": "gemini-3.6-flash", "status": 200, "seconds": 39.7, "thinking": 242, "error": ""}], "failed": {}, "sources": {}, "events": {}},
 {"at": "2026-12-04T20:18:26Z", "kind": "alert", "outcome": "ok", "calls": [{"at": "2026-12-04T20:18:25Z", "call": "triage", "asked": "gemini-3.5-flash-lite", "served": "gemini-3.5-flash-lite", "status": 200, "seconds": 0.8, "thinking": 0, "error": ""}], "failed": {}, "sources": {}, "events": {}},
-{"at": "2026-12-04T21:18:22Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}}
+{"at": "2026-12-04T21:18:22Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
+{"at": "2026-12-04T22:18:18Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}}
 ]
