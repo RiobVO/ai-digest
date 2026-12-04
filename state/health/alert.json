@@ -712,5 +712,6 @@
 {"at": "2026-12-04T11:18:21Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
 {"at": "2026-12-04T12:18:19Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
 {"at": "2026-12-04T13:18:18Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
-{"at": "2026-12-04T14:18:57Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {"ars_ai": "ReadTimeout", "the_register": "ValueError"}, "sources": {}, "events": {}}
+{"at": "2026-12-04T14:18:57Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {"ars_ai": "ReadTimeout", "the_register": "ValueError"}, "sources": {}, "events": {}},
+{"at": "2026-12-04T15:19:24Z", "kind": "alert", "outcome": "ok", "calls": [{"at": "2026-12-04T15:18:22Z", "call": "triage", "asked": "gemini-3.5-flash-lite", "served": "", "status": 503, "seconds": 5.6, "thinking": 0, "error": ""}, {"at": "2026-12-04T15:18:27Z", "call": "triage", "asked": "gemini-3.5-flash", "served": "gemini-3.6-flash", "status": 200, "seconds": 57.1, "thinking": 647, "error": ""}], "failed": {}, "sources": {}, "events": {}}
 ]
