@@ -12,14 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-03T04:18:10.946796+00:00",
-   "keys": [
-    "anthropic.com/news/joint-statement-post-quantum-cryptography",
-    "title:joint statement on transition to post quantum cryptography"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-03T13:18:08.767804+00:00",
    "keys": [
     "ai-killchain.airwars.org",
