@@ -12,14 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-03T20:18:11.420862+00:00",
-   "keys": [
-    "sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-    "title:how far behind are open weight models"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-03T21:18:16.178880+00:00",
    "keys": [
     "superlogical.com/updates/rex-available-to-everyone",
@@ -184,20 +176,20 @@
    "strength": 4
   },
   {
-   "at": "2026-12-04T18:18:12.028818+00:00",
-   "keys": [
-    "an.dywa.ng/ecc.html",
-    "title:did ai rediscover a cryptographic attack nsa had known since 2015"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-04T19:18:13.451310+00:00",
    "keys": [
     "bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
     "title:richest 0 01 of americans now hold their largest share of wealth in us history"
    ],
    "strength": 4
+  },
+  {
+   "at": "2026-12-04T20:18:14.072091+00:00",
+   "keys": [
+    "an.dywa.ng/ecc.html",
+    "title:did ai rediscover a cryptographic attack nsa had known since 2015"
+   ],
+   "strength": 5
   }
  ],
  "undated": {
