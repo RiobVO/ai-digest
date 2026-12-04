@@ -12,14 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-03T03:18:11.086005+00:00",
-   "keys": [
-    "lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-    "title:post quantum wireguard wireguard v2 ongoing ai discoveries and so forth"
-   ],
-   "strength": 5
-  },
-  {
    "at": "2026-12-03T04:18:10.946796+00:00",
    "keys": [
     "anthropic.com/news/joint-statement-post-quantum-cryptography",
