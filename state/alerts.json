@@ -12,38 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-03T18:18:28.255962+00:00",
-   "keys": [
-    "blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum",
-    "title:nvidia s sam stanwyck super intelligence simulation and error correction breakthroughs accelerate the quantum timeline"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-03T19:18:12.968449+00:00",
-   "keys": [
-    "grilled.media/feed-a-bee",
-    "title:bayer s feed a bee campaign was used to fight bee protections"
-   ],
-   "strength": 4
-  },
-  {
-   "at": "2026-12-03T19:18:12.968449+00:00",
-   "keys": [
-    "blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
-    "title:introducing mid conversation instructions in the gemini api"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-03T19:18:12.968449+00:00",
-   "keys": [
-    "blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
-    "title:3 gemini holiday trends and prompts to try"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-03T20:18:11.420862+00:00",
    "keys": [
     "sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
@@ -222,6 +190,14 @@
     "title:did ai rediscover a cryptographic attack nsa had known since 2015"
    ],
    "strength": 3
+  },
+  {
+   "at": "2026-12-04T19:18:13.451310+00:00",
+   "keys": [
+    "bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+    "title:richest 0 01 of americans now hold their largest share of wealth in us history"
+   ],
+   "strength": 4
   }
  ],
  "undated": {
