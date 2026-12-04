@@ -12,14 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-03T13:18:08.767804+00:00",
-   "keys": [
-    "ai-killchain.airwars.org",
-    "title:anatomy of an ai kill chain"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-03T14:18:11.929440+00:00",
    "keys": [
     "mistral.ai/news/mistral-crash-dynamics",
