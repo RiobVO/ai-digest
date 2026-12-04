@@ -1,5 +1,76 @@
 [
  {
+  "date": "2026-12-04",
+  "headline": "ИИ бьёт по шифрованию, Хуанг в Сенате, ИИ-атаки",
+  "page": "2026-12-04.html",
+  "entries": [
+   {
+    "id": "20261204-0",
+    "title": "АНБ и восемь IT-компаний просят срочно перейти на постквантовое шифрование из-за ИИ",
+    "section": "business",
+    "source": "openai",
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "story": "s421"
+   },
+   {
+    "id": "20261204-1",
+    "title": "Хуанг на слушаниях в Сенате признал, что чипы Nvidia контрабандой попадали в Китай",
+    "section": "business",
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+    "story": "s406"
+   },
+   {
+    "id": "20261204-2",
+    "title": "DoorDash: хакеры с помощью ИИ-инструментов достали адреса и контакты клиентов",
+    "section": "security",
+    "source": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+    "story": "s380"
+   },
+   {
+    "id": "20261204-3",
+    "title": "Фейковые MCP-серверы с GitHub крадут крипту у тех, кто подключил их к Claude или Cursor",
+    "section": "security",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+    "story": "s432"
+   },
+   {
+    "id": "20261204-4",
+    "title": "В Microsoft 365 Copilot нашли ReLeak: выкачать внутренние письма можно без клика",
+    "section": "security",
+    "source": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+    "story": "s433"
+   },
+   {
+    "id": "20261204-5",
+    "title": "Британский AISI: модели всё труднее мониторить, Mythos 5.2 чует тесты в 96% случаев",
+    "section": "model",
+    "source": "the_decoder",
+    "url": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
+    "story": "s434"
+   },
+   {
+    "id": "20261204-6",
+    "title": "Задай BASH_DEFAULT_BACKGROUND_TIMEOUT_MS: фоновые команды в Agent SDK получат лимит длиннее",
+    "section": "tips",
+    "source": "gh_claude_code",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+    "story": "",
+    "summary": "В окружении процесса, где запускаешь Agent SDK или облачную сессию, задай переменную BASH_DEFAULT_BACKGROUND_TIMEOUT_MS со значением в миллисекундах. Обычные команды переднего плана останутся с прежними таймаутами.",
+    "why": "Фоновые shell-команды в Agent SDK и облачных сессиях получают более длинный дефолтный лимит, а таймауты переднего плана не меняются.",
+    "copy": "BASH_DEFAULT_BACKGROUND_TIMEOUT_MS",
+    "copy_untrusted": false,
+    "topic": "claude_code",
+    "steps": [
+     "Задай переменную BASH_DEFAULT_BACKGROUND_TIMEOUT_MS в окружении процесса, где запускаешь Agent SDK или облачную сессию, и укажи значение в миллисекундах."
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-03",
   "headline": "Хуанг и чипы в Китай, ИИ-взлом провайдера, шифрование",
   "page": "2026-12-03.html",
