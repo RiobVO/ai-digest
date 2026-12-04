@@ -12,56 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-03T15:18:16.737903+00:00",
-   "keys": [
-    "openai.com/business/customer-stories/intuit",
-    "title:intuit and openai build nightfalcon to secure complex workflows"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-03T16:18:09.739509+00:00",
-   "keys": [
-    "bloomberg.com/news/videos/2026-12-03/quantum-stocks-encryption-concern-salesforce-falls-video",
-    "title:quantum stocks soar on encryption concerns salesforce falls on outlook stock movers"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-03T16:18:09.739509+00:00",
-   "keys": [
-    "science.org/content/blog-post/stop-it-just-stop-it",
-    "title:i wish we d stop talking about how we re going to cure cancer"
-   ],
-   "strength": 9
-  },
-  {
-   "at": "2026-12-03T16:18:09.739509+00:00",
-   "keys": [
-    "blog.cloudflare.com/project-quantum-leap",
-    "title:cloudflare will be fully post quantum in 2027"
-   ],
-   "strength": 4
-  },
-  {
-   "at": "2026-12-03T16:18:09.739509+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMiggFBVV95cUxNNXRjNjZzZ2VKYXZvLVpER0d6dDcxQmR1OE0yMEM3bmVualdJSW1PdnBNejJ0WTBmelE5ZUZ4SVZQRm5SUks3ckhyTmwxVUlycFZmV0ttRWdzZURrbGV1bjN2alc0dmFBSno0VEpsNHpSSE9ZT2ZjY1VNbWUzajl6aURn?oc=5",
-    "news.google.com/rss/articles/CBMiggFBVV95cUxNSWFPZTE5RVJoLUJ2YjU0eEVRMWgxQ3VKTkljaTdzMVdCb29UYWFqVFNzc0hOMnhxSE9jV0luN1NJeFRaZ2g0azhYM013VmpyN1NianFkQkIzMVRjSE1vbTNJY2pETHV6NFZGSWZJdlA0enItU1ZkN004emJpQ0tMQU5R?oc=5",
-    "news.google.com/rss/articles/CBMigwFBVV95cUxOMElHXzZUY080N0dLRU5vT2lFV2QwUTUwMmZqVkFTbTBIVEJWeEdnRDhCRHRSaGd4QmtyY1p1MGdKV3JqWko4aG9zcFNhMEtQaFozWW1NV0t4MWxUZnhOU0I3ZXpBOWNodnBYbXE2Zld0R0NrTjZ2ajc0Y19tTV9hWmoxdw?oc=5",
-    "title:how to use ai for holiday shopping and avoid bad links"
-   ],
-   "strength": 3
-  },
-  {
-   "at": "2026-12-03T16:18:09.739509+00:00",
-   "keys": [
-    "blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare",
-    "title:nvidia s rory kelleher in healthcare ai agents head to the bedside and the bench"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-03T18:18:28.255962+00:00",
    "keys": [
     "blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum",
@@ -228,6 +178,24 @@
     "news.google.com/rss/articles/CBMiekFVX3lxTE1iR1U5M2pGa0RnNnhhZkN6clN5aUVmVXJEZTFxOVJ2cTc4YnN3cXBCRVBkTUVhZE16R3F4dVFTM09TeXNPaGNWZmV0dGRWNHh0YTl0Z3ZIb3ZGUE1CTHhKVHlPTnpTVlNKUGI4TzIyeUlzWVZCRWlwMDJR?oc=5",
     "news.google.com/rss/articles/CBMigAJBVV95cUxPNU05RmFBMUVXYVhhUnBVS0pzTGRCUUhzMldTWnRzLW9WM1JMV1ZyN2xtZWw5eU1OUVc4OVJfcElkX3U4UXJsV3VTYk0zY2p4ZnY0VXJkWFkwVEM1ZDZudzRlQ2xnV3htVlJNQzcxeG0wcXN1V1h0V1NwdndLdFE5dzMtSktmVV9iR1pKQ3BOMmk2aTZRRkxtV3ludHliaXJ2WkgzWHlCbWkyNUdWTGdrUDZ2emFQSFBVakIwaEVHRGpvZGluNWkxV2hHQWpmWDVVUmo4eGttTElmdmM4Mkw1V2xrWFRmWkozTlRtZFVoZUsxYUY0VDhmMXQ1WjdfMHgx?oc=5",
     "title:nvidia and other ai stocks drag down wall street even as most us stocks rise"
+   ],
+   "strength": 3
+  },
+  {
+   "at": "2026-12-04T16:18:18.540025+00:00",
+   "keys": [
+    "news.google.com/rss/articles/CBMimwFBVV95cUxOTGRrRGZHa2RFR0R1bHlPSHJ4OENkY2tLbGZSLXI5cVgycV9VY2lISmxqQ0VuNkRpankxM0YydUx1RURfYzIwTWptS0N0Qmp0ZHBiUXZDR1FlV3htZ1V3U2p6NFdSSXNOclZqbV81dGFyQVJ2M1MzRTJvRlhmOXgxZU84QUFCazlLekhISzU1bzBaeTRtM1FCRmNibw?oc=5",
+    "news.google.com/rss/articles/CBMiqwFBVV95cUxOQzVFN1REZUpvR1lKY1ZVc0s0Ukw4Wk1Mc3AzemVmUE1rT3lNWGFYZ3gwWW42VXhWQ3RzSWp6VUswUnJuVm13b1hHdnk2a0dTTTdaQ18yNDI1YkF5clFxczNHdGRPY0s2TG5lX05MN2hHNHpxZnZ3Q0lSQW4yblgyWWxEY3FVU0NPTi0zMHRld3BwUW1YcUtUMFMyTW5UMmdENGVnczdpUFRLczQ?oc=5",
+    "news.google.com/rss/articles/CBMizgFBVV95cUxOcTJQbXh1eW5EU0xZRjl4cFNxVWplWDhvdlNmNEJWQTM0alo0aGkwcEFwWkJGaE1HTXVVeUxrRldhUEcwWkFGeC10SzVaY3pvR0ZpWXNfcElqUkJ1YmhtU25pUnNyWERxLU93VUpnR0VWb2NSYmNpQmxpQ003Q0hpdjQ0dkJxR01FTGtoWmdJUGM0ZGFpV3FzakY5Q0I5eE9JdXdPRjRFYUpMc0hXWl9ucGJ5bUtaT1oyMzVVVG12cWNNaVI0UFoyeldydE4wZw?oc=5",
+    "title:taiwan semiconductor vs asml the ai revolution is big enough for both here s the better buy"
+   ],
+   "strength": 3
+  },
+  {
+   "at": "2026-12-04T16:18:18.540025+00:00",
+   "keys": [
+    "reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
+    "title:google sent me to collections gcp s 20 min ai alert fired 10h late 76k bill"
    ],
    "strength": 3
   }
