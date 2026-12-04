@@ -12,14 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-03T14:18:11.929440+00:00",
-   "keys": [
-    "mistral.ai/news/mistral-crash-dynamics",
-    "title:introducing mistral crash dynamics"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-03T15:18:16.737903+00:00",
    "keys": [
     "openai.com/business/customer-stories/intuit",
