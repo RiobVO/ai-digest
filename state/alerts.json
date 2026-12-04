@@ -198,6 +198,14 @@
     "title:i quit big tech to build with ai"
    ],
    "strength": 3
+  },
+  {
+   "at": "2026-12-04T06:18:14.709545+00:00",
+   "keys": [
+    "huggingface.co/Qwen/Qwen4-35B-A3B",
+    "title:qwen4 35b a3b"
+   ],
+   "strength": 4
   }
  ],
  "undated": {
