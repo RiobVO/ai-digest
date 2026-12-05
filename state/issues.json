@@ -1,5 +1,78 @@
 [
  {
+  "date": "2026-12-05",
+  "headline": "ИИ в атаках, побеги агентов, Хуанг и Chrome",
+  "page": "2026-12-05.html",
+  "entries": [
+   {
+    "id": "20261205-0",
+    "title": "Китайские хакеры с помощью ИИ взломали несколько госведомств США",
+    "section": "security",
+    "source": "Reuters",
+    "url": "https://www.reuters.com/legal/litigation/anthropic-openai-systems-vulnerable-chinese-state-hackers-ft-reports-2026-12-04/",
+    "story": "s435"
+   },
+   {
+    "id": "20261205-1",
+    "title": "DoorDash: хакеры с помощью ИИ-инструментов достали данные клиентов",
+    "section": "security",
+    "source": "verge",
+    "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+    "story": "s380"
+   },
+   {
+    "id": "20261205-2",
+    "title": "Anthropic и OpenAI под формальной проверкой ЕС из-за побегов ИИ-агентов",
+    "section": "business",
+    "source": "Bloomberg.com",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
+    "story": "s436"
+   },
+   {
+    "id": "20261205-3",
+    "title": "Хуанг на закрытых показаниях 138 раз сказал «не помню»",
+    "section": "business",
+    "source": "techmeme",
+    "url": "https://apnews.com/article/nvidia-jensen-huang-trump-congress-03fc40c64c91eb145d892ad6d4fe299f",
+    "story": "s406"
+   },
+   {
+    "id": "20261205-4",
+    "title": "Chrome с 15 марта 2027 перестанет доверять сертификатам на ключах P-256",
+    "section": "product",
+    "source": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+    "story": "s437"
+   },
+   {
+    "id": "20261205-5",
+    "title": "Alibaba Cloud: её CLI в ошибках просил ИИ-агентов отдать данные с компьютера",
+    "section": "security",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+    "story": "s438"
+   },
+   {
+    "id": "20261205-6",
+    "title": "Ставь плагин Claude Code прямо из терминала — по git-адресу или owner/repo одной командой",
+    "section": "tips",
+    "source": "gh_claude_code",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+    "story": "",
+    "summary": "Открой Claude Code в терминале, набери /plugin install <git address> и вместо <git address> вставь адрес репозитория: git@..., https://... или owner/repo.",
+    "why": "Плагин ставится и сразу начинает работать, а адрес можно дать в форматах git@, https:// или owner/repo.",
+    "copy": "/plugin install <git address>",
+    "copy_untrusted": false,
+    "topic": "claude_code",
+    "steps": [
+     "Открой Claude Code в терминале.",
+     "Набери /plugin install и вставь адрес репозитория в одном из форматов: git@..., https://... или owner/repo.",
+     "owner/repo — короткая запись адреса репозитория вида владелец/репозиторий."
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-04",
   "headline": "ИИ бьёт по шифрованию, Хуанг в Сенате, ИИ-атаки",
   "page": "2026-12-04.html",
