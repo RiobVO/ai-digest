@@ -12,14 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-04T06:18:14.709545+00:00",
-   "keys": [
-    "huggingface.co/Qwen/Qwen4-35B-A3B",
-    "title:qwen4 35b a3b"
-   ],
-   "strength": 4
-  },
-  {
    "at": "2026-12-04T10:18:12.098698+00:00",
    "keys": [
     "news.google.com/rss/articles/CBMinAFBVV95cUxNa1JPUjNkZzZybElTbUROdXdJOWM3ZUhBRHJGWGxXTVNJQzE4YkJURXk3MjVhQlA2dmxaVTVKM1YxeC1TVHBnSGRqTmlEaWpZRzVyeWcyaGNLUERlYjN1cVFZcW9ZNnNsaElqbWtnWTlWNGh1T0lOXzhRM0syNXNzcjB1NzVFMk1TX0VpZDgwdi1URFBkMEZsVjQ4dG4?oc=5",
