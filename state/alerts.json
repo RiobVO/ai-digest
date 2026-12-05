@@ -23,14 +23,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-04T17:18:12.763706+00:00",
-   "keys": [
-    "openai.com/index/expanding-ai-access-california-government",
-    "title:expanding ai access for california s public servants"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-04T18:18:12.028818+00:00",
    "keys": [
     "melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit",
@@ -89,6 +81,14 @@
     "tornikeo.com/your-attention-costs-100k"
    ],
    "strength": 6
+  },
+  {
+   "at": "2026-12-05T18:18:11.532665+00:00",
+   "keys": [
+    "anthropic.com/news/joint-statement-cryptography",
+    "title:we re publishing a joint statement with openai on recent advances in cryptography including weaknesses our researchers separately found while testing unreleased models and why we support the us government s call to move quickly to post quantum standards"
+   ],
+   "strength": 2
   }
  ],
  "undated": {
@@ -126,7 +126,8 @@
   "https://www.anthropic.com/news/roadshow-launch": "2026-11-10T12:18:07.677763+00:00",
   "https://www.anthropic.com/news/anthropic-prices-initial-public-offering": "2026-11-19T00:18:12.862202+00:00",
   "https://www.anthropic.com/news/ipo-close": "2026-11-20T13:18:15.121083+00:00",
-  "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": "2026-12-03T04:18:10.946796+00:00"
+  "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": "2026-12-03T04:18:10.946796+00:00",
+  "https://www.anthropic.com/news/joint-statement-cryptography": "2026-12-05T18:18:11.532665+00:00"
  },
  "primed": true
 }
