@@ -23,14 +23,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-04T18:18:12.028818+00:00",
-   "keys": [
-    "melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit",
-    "title:us banks are sharing social security numbers with advertising giants reddit x"
-   ],
-   "strength": 4
-  },
-  {
    "at": "2026-12-04T19:18:13.451310+00:00",
    "keys": [
     "bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
@@ -83,12 +75,12 @@
    "strength": 6
   },
   {
-   "at": "2026-12-05T18:18:11.532665+00:00",
+   "at": "2026-12-05T19:18:09.775625+00:00",
    "keys": [
     "anthropic.com/news/joint-statement-cryptography",
     "title:we re publishing a joint statement with openai on recent advances in cryptography including weaknesses our researchers separately found while testing unreleased models and why we support the us government s call to move quickly to post quantum standards"
    ],
-   "strength": 2
+   "strength": 4
   }
  ],
  "undated": {
