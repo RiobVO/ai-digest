@@ -23,14 +23,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-04T20:18:14.072091+00:00",
-   "keys": [
-    "an.dywa.ng/ecc.html",
-    "title:did ai rediscover a cryptographic attack nsa had known since 2015"
-   ],
-   "strength": 5
-  },
-  {
    "at": "2026-12-05T04:18:11.529029+00:00",
    "keys": [
     "echo.ls/dots-cwc",
@@ -67,20 +59,20 @@
    "strength": 6
   },
   {
-   "at": "2026-12-05T19:18:09.775625+00:00",
-   "keys": [
-    "anthropic.com/news/joint-statement-cryptography",
-    "title:we re publishing a joint statement with openai on recent advances in cryptography including weaknesses our researchers separately found while testing unreleased models and why we support the us government s call to move quickly to post quantum standards"
-   ],
-   "strength": 4
-  },
-  {
    "at": "2026-12-05T20:18:12.372594+00:00",
    "keys": [
     "news.google.com/rss/articles/CBMingFBVV95cUxPY0w2Z0lDRWZwZTVER0NEUVVGc0RFU2MtSlQ2SFZaTmxjcmU1X2VlZm9neVd1bkQ1SzEtQWVDeXA3XzU2ZEV3ZW5JVmI5QUtEeS0taFJyY0JBb1VYM3dSbEtvX0x2Q0RDdU0zaW40eTBBcGJpWXV1akdyeDEwQV9IMlM3NjZlNGI1Wlh2SkxzVE5HeGFFZXk1dlRycG14QQ?oc=5",
     "title:crowdstrike crwd lands federal ai security role after endpoint leader recognition"
    ],
    "strength": 1
+  },
+  {
+   "at": "2026-12-05T21:18:10.971369+00:00",
+   "keys": [
+    "anthropic.com/news/joint-statement-cryptography",
+    "title:we re publishing a joint statement with openai on recent advances in cryptography including weaknesses our researchers separately found while testing unreleased models and why we support the us government s call to move quickly to post quantum standards"
+   ],
+   "strength": 6
   }
  ],
  "undated": {
