@@ -126,6 +126,14 @@
     "title:did ai rediscover a cryptographic attack nsa had known since 2015"
    ],
    "strength": 5
+  },
+  {
+   "at": "2026-12-05T04:18:11.529029+00:00",
+   "keys": [
+    "echo.ls/dots-cwc",
+    "title:my openai dot made a discovery without me asking"
+   ],
+   "strength": 3
   }
  ],
  "undated": {
