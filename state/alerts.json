@@ -14,34 +14,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-05T23:18:11.519780+00:00",
-   "keys": [
-    "anthropic.com/news/joint-statement-cryptography",
-    "title:we re publishing a joint statement with openai on recent advances in cryptography including weaknesses our researchers separately found while testing unreleased models and why we support the us government s call to move quickly to post quantum standards"
-   ],
-   "strength": 8
-  },
-  {
-   "at": "2026-12-05T23:18:11.519780+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMidkFVX3lxTE5oRVMxRWpENHRnRVZWdHhURThSREJwRFIzZWpQTjJ4WHRZT1dYODE5SWRaVjZYdmx4NW94T1NZdG9FT1Zac2M3MWI0VFJFWk5GVE5NSjFwUDFxMTkxQUFKc2JFcXB0TFU1YkY5Smc2TG54MWdkTFE?oc=5",
-    "news.google.com/rss/articles/CBMihAFBVV95cUxNVkxvZTI3MExocmFaaHZta2ppUVJ2WlFyd25Lc2tRRGhTSGtyanVCXzg2a09XTU1CRjVNakRtQ1FQN0poQ2xfaE12TWxTX3FDUVptcnk0b0hJa3lzbTNXbHc1LTNqeE5wSzJwcWRJanpncWdqM0hNU3cwQmlreEpsWG1heFE?oc=5",
-    "news.google.com/rss/articles/CBMimAFBVV95cUxNNzB1MTJKa1BPSnhQV0Y5ZDczTjdidW85aHE1RlpuLUY0T3Z6bWZwX181bTRLcUtNMHZHZU4yQW1SOG92RXZSNnlxcXd5dWRrRDlJS0JVNnR1d0NzajBXTUt0WjQwYktNdUhpdmpVLXp2MEh0M0JuY0tlM3dZY0xSbmtnVWNkUkZoUHhoWGUwRTN0aGhmd2o2Vw?oc=5",
-    "title:better ai stock anthropic vs nvidia"
-   ],
-   "strength": 3
-  },
-  {
-   "at": "2026-12-05T23:18:11.519780+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMi2AFBVV95cUxNUDdfWjhJbk1wLWRRd0hRQ1A5aWlVX3AyUVVMVVRUTkg3MU9qUWgwTWRKaXE4TFZ4THhCczNzVzd0cXVwdzdrWWpLek8xbFVxMGtjR0hGMUc4eWZjUXY5S3c4MkVieW5BREVQSFRmcG53SUJLRnlLbnJUaEZqVkhMTDNzX2Q2QXVTdzljeGF6ZjJRX2c0LWJTQ1Izb0VtRWQ0MFlqYTVMREdxY09OX2N0ek1Pb0hocnAxODJLVDY1UnBaZVluckZiNGZ6aWtvMnNvbHd5NWZLWWQ?oc=5",
-    "news.google.com/rss/articles/CBMijwJBVV95cUxQU0o0R0pTRHBzRzZORWJ6dHE3UDVWNWdKaEgtbFlLS1JsLWxPd1Bsc3Y1dzZWSDdSQ0N6ZHBkckNOV1NxQm1KYnhSbjlyQUZ4WkpTZHJBWm9FTGRBZmIxbTNZYzZ6by1pdW56Y3dOS0VYUzZqUkxGVHpMejg0R2txd2pPTWFNWUd1OWhkd213bUZfVWltUkcweks5TDQwOGVzV3lraFUyV21WZndfRndsejdtYUt6ZkNmNEsxSXItSXNPZzAxNS1JYUtUOHVyYXFqWlo5QUdfcVRlUnlaNndOQzdSTVA4Uy11VjJWUm05eGR5aEVYRFpVanR3Z01YaFpjNGRxZFAwNFlaREZaWUFv?oc=5",
-    "news.google.com/rss/articles/CBMiwAFBVV95cUxObXd2QTdqblIzMTJUckZGY3V4YnY1UnFMUXBUWHJWbTZpcGR4dGhseG43SEVFRXhyVkxKSG5TS1pWeVdSX3RDc2JYNTRGS1d4WXRLS1dfWl9fbzRUbElUWmdSb0JxZGUwZHBhejdyNU1oeHlRSTlWLUlZUUliWVIzeVJ1ZlMtVE9pcUlHeDQ2OVF5LTFicHR6YkVMdS01bVExVVBJOEIxVWRTeTJKcGd1NVJVT3RUNDA1aDczRjhoZ1o?oc=5",
-    "title:ai models from anthropic and openai found weaknesses in some of the ways data is protected online"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-06T06:18:10.841897+00:00",
    "keys": [
     "news.google.com/rss/articles/CBMimAFBVV95cUxNWWE4RkVWbWptNEpmZTZHQ3ZvbjduQ3lHSDM5YW1uRGtWLVhmSkVxdWFJTjRZOER5NWpXWnVyOXNEdl9MWGdETGM4NV9OT1c5V0UxNEt3WEFWa045S2x6aWxwVzlheVVlZHdkOWdSSG0wV0tCb0xIRHlhYnBRV0RnYjRfcXFyWkN5M0lYUk9kVWZCc1EwMGZySQ?oc=5",
