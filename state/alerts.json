@@ -14,14 +14,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-05T20:18:12.372594+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMingFBVV95cUxPY0w2Z0lDRWZwZTVER0NEUVVGc0RFU2MtSlQ2SFZaTmxjcmU1X2VlZm9neVd1bkQ1SzEtQWVDeXA3XzU2ZEV3ZW5JVmI5QUtEeS0taFJyY0JBb1VYM3dSbEtvX0x2Q0RDdU0zaW40eTBBcGJpWXV1akdyeDEwQV9IMlM3NjZlNGI1Wlh2SkxzVE5HeGFFZXk1dlRycG14QQ?oc=5",
-    "title:crowdstrike crwd lands federal ai security role after endpoint leader recognition"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-05T23:18:11.519780+00:00",
    "keys": [
     "anthropic.com/news/joint-statement-cryptography",
@@ -106,6 +98,16 @@
     "news.google.com/rss/articles/CBMilwFBVV95cUxOanpWSnpKYmg3SlpKbzE5S0I5V2o0dlk0NVBaUHVFMFZNd2lSeG0zbkpKWXhnaUpiM0FKQTFJY3JjTHVQNmFBX3FTYWtwOF9fbmRBbzFWeEZFYzhNdVhDWWxRaXY4YXhIVHRibnBISFJEQUI3Q2Rvcl8tbXBDeTNDbTBXSVIxN1lhNmtuMDJqX0FzNjdjQTg0?oc=5",
     "news.google.com/rss/articles/CBMitgFBVV95cUxNZERzNXpFZ3YyTzhBelRBTUk4OC1USl9CbWFWSmotSmRoMDZJT3JIeGR1SjdsaFdpNkhJcmxZa1Y2a0pxeGc4YzRyS3hKdDZJUVVpUjRBYmRBdm4yYTJiVEZHZC1KR1RIdURxallVamVqWUlNdTcyMTgxNmd6eks3TEFCQnVrSEhtWUFGR2xhUXU0MkdITUR3eU1KejBhSXRoVDhrbVVieWsxRVZoYjFCWEM2b0NwZw?oc=5",
     "title:anthropic at 121 or nvidia at 139 which ai stock would i buy first"
+   ],
+   "strength": 3
+  },
+  {
+   "at": "2026-12-06T20:18:13.481763+00:00",
+   "keys": [
+    "news.google.com/rss/articles/CBMipwFBVV95cUxQZHc5SDhBWEZZcVhGTjFNQzBhd3ZFRThxaG1NcEc4NHFXYUVEMGNqa18za3hHMDM2TXhPVHNTajF2V0tpQWFBUUZvQllrdUhRVjRfTlI2UkllSHE4TG1UYWktcGZfVG5YQkZjQ1ZWam9JeTZyRjROS1JDOTVpRnRzNkVvcHJyekdLaU84YWNGeTFqYWNqV0xJYndrUVpsdDEzY1VEeFdFUQ?oc=5",
+    "news.google.com/rss/articles/CBMitAFBVV95cUxNZDNiMFFudTJYNWh4SGtOQ3FNRmlOYnk4OG9QcnhnY1d5cC1KZDVWT2ZOUzRrc3Fxc1R4S05IR3FvQlNiSnYyNUJlZG9WZHZLTmR2OEVBUE5rSGZoVXlqX2pDU1pNS1RxLVVTZFpHbm1YVVlLdF9nbGVXZlpqXzhrQml4RG80dWJIa0xrWkZ2di1ZVERHcDdCNXczYWRuZVUzSUp5VjVBS1BnUGZTT3FkODlJOEw?oc=5",
+    "news.google.com/rss/articles/CBMitgFBVV95cUxQZXdFSnhNNDJZN0wtREZYN3UwTnB0dDBnWVNVem1jYWJBT2Z2dUV1Q0hBVmNVQWpJZ2Q5OHBvTFpqV2lZUTQ2b29rR19kOGhzQjBETDJlYzFCdTdCRWV2YXdqVVJRTTlRQTBEeTZrSUNkcnVRTDc2Yzk0MFFNSHVGQVdZY2RPRmNEMGJ0TEt5bFJRaWlXZzdUMG9hS2VDY2F6cUhzd3ZaNzllRHRNb3lJeGZDa1d4QQ?oc=5",
+    "title:artificial intelligence stocks are crashing what should investors do now"
    ],
    "strength": 3
   }
