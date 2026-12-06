@@ -78,14 +78,6 @@
   {
    "at": "2026-12-06T18:18:13.591977+00:00",
    "keys": [
-    "hy.tencent.ai/research/hymath?langVersion=en",
-    "title:tencent solves 65 unsolved math problems with open weight models and traces"
-   ],
-   "strength": 4
-  },
-  {
-   "at": "2026-12-06T18:18:13.591977+00:00",
-   "keys": [
     "gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
     "title:llm ui smells and how to avoid them"
    ],
@@ -108,6 +100,24 @@
     "news.google.com/rss/articles/CBMitAFBVV95cUxNZDNiMFFudTJYNWh4SGtOQ3FNRmlOYnk4OG9QcnhnY1d5cC1KZDVWT2ZOUzRrc3Fxc1R4S05IR3FvQlNiSnYyNUJlZG9WZHZLTmR2OEVBUE5rSGZoVXlqX2pDU1pNS1RxLVVTZFpHbm1YVVlLdF9nbGVXZlpqXzhrQml4RG80dWJIa0xrWkZ2di1ZVERHcDdCNXczYWRuZVUzSUp5VjVBS1BnUGZTT3FkODlJOEw?oc=5",
     "news.google.com/rss/articles/CBMitgFBVV95cUxQZXdFSnhNNDJZN0wtREZYN3UwTnB0dDBnWVNVem1jYWJBT2Z2dUV1Q0hBVmNVQWpJZ2Q5OHBvTFpqV2lZUTQ2b29rR19kOGhzQjBETDJlYzFCdTdCRWV2YXdqVVJRTTlRQTBEeTZrSUNkcnVRTDc2Yzk0MFFNSHVGQVdZY2RPRmNEMGJ0TEt5bFJRaWlXZzdUMG9hS2VDY2F6cUhzd3ZaNzllRHRNb3lJeGZDa1d4QQ?oc=5",
     "title:artificial intelligence stocks are crashing what should investors do now"
+   ],
+   "strength": 3
+  },
+  {
+   "at": "2026-12-06T21:18:16.616293+00:00",
+   "keys": [
+    "hy.tencent.ai/research/hymath?langVersion=en",
+    "title:making open source models reliable research assistants for mathematicians"
+   ],
+   "strength": 6
+  },
+  {
+   "at": "2026-12-06T21:18:16.616293+00:00",
+   "keys": [
+    "news.google.com/rss/articles/CBMilAFBVV95cUxPbzJHVmNqelJYSmpFV1o0VVExSnJmVW11dXdNaC0yQXpMQnUtNEcwYjRSZEhjbi1QMENUM2lZendsNklMMmIzd0luanFkby1fVkRLaDBZOWk0MjRBWUN3Q1U4WEdtcWVTVE1YYjMzdHVpRVFjT2hvb2JuZWtpbDZwZE42Qkx4b2xDVzIzY1lQWHNBenF5?oc=5",
+    "news.google.com/rss/articles/CBMiogFBVV95cUxPejFrcmlDQzdleEhpNGhyNjV1RU00OFh6UzBPZXJ5Mi1jLTRXd3BCSUJ6dFRCb1BmY3FjN1l4XzQxc0xxZUMzSW0xWDBTdXVTbFkwaFJTVUJMam13YTRLRVVDM1hFTmI2RWhfNTdtc3FwVUJmV29paWk1NnU3bGVvUHRwcm5maVl5QjZETmJZb1VyN2V6T3F5azROdmhLOWRSaWc?oc=5",
+    "news.google.com/rss/articles/CBMivgFBVV95cUxPTFNZRTNoY0RTa3hsQjNxbWFrY2x6WUdfNWt4aTRGYXFTUDJyVG8wdXlKSWloRzFVSGVPS1ZNVk84RkZWemdDRHl4SU41M243bGlsaFZHZE9mcWplSldldkFsUm9McVBob3FoM0FJVjE5aXRzWkItaXFkb0hoQ2hEMUdGalJoQUgzTS11bWpfcmZDR21HdXp4UVJES1MwQk5oblBJdFdXbGN2ZlZ0MVdoYlRXbFJBTkI5TlBGcW5R?oc=5",
+    "title:this semiconductor stock is a silent ai winner that s crushing the s p 500"
    ],
    "strength": 3
   }
