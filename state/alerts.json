@@ -1,15 +1,6 @@
 {
  "sent": [
   {
-   "at": "2026-12-03T14:18:11.929440+00:00",
-   "day": "2026-12-03",
-   "title": "Хакеры через фишинг кода входа завели в Entra ID сотни левых устройств",
-   "keys": [
-    "bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants",
-    "title:device code phishing campaign plants rogue devices in 305 entra tenants"
-   ]
-  },
-  {
    "at": "2026-12-05T16:18:11.435394+00:00",
    "day": "2026-12-05",
    "title": "Amazon выпустила мощную ИИ-модель, которая целиком работает на её собственных чипах",
@@ -22,26 +13,6 @@
   }
  ],
  "rejected": [
-  {
-   "at": "2026-12-05T13:18:11.341506+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMi0AFBVV95cUxOU3pxZDgtWkhXT24zR3dmdFFFNDQ0T1RLUEVpMmpGOE1DeDlFRS1lODRjMnNLdjVGVHpJM2ZCcGFTTWoxQjVqNE1tOVFZS1h3SGlJcjhJSFlITDFOMnZMOTNZLXNqTjZFZm9NSVdpODZHMjNGbjlQaU42ZDlpUzNyOThjUGlYa2hiS0xRNjU5TklvZFlYaFV0dWFMZ3hmNHIyN2JNeEdKV3FuNk40U0R6QkVIamlpZDYyamY0RmxiX0RtU0FGTGlRZWl0V19TeDha?oc=5",
-    "news.google.com/rss/articles/CBMikwFBVV95cUxNZ2p4VGZaM0dTNjNpNTZlcDkzZnkwOG4tWmdSc2pFOHQyOTZ0WllVaHlkMF9LektQYmVWcVNZZ1pUNGZPTGw5LWhGUTdocXI1aW95MzZ3QkkwQ3RXZ0JTWG5nNGVCOFJOUXJJYVlJamNGOWRfaVBHcjBPaDZ5NHBEY3lmNFpORlRHRl83bThFblZsdE0?oc=5",
-    "news.google.com/rss/articles/CBMisgFBVV95cUxPcTd4VkktVG5STGI3VlBCTkRzNVpXRWFKeEU1czR1Q2M5VERoNG0xUzdSd1J4NFloN1Nkb3JRNlR0NGEyV0pDX3F1aXZuLTd1NlR0OVVyekNlUUFNdjVfdFBzWVFuQmZacGdnMmdaUTNpQ013WWF5NGtkdmY4OTJ3UndLUmhVTkxxNWNaaVMyS2ZSWUFKb3BNQVVvM1dQMGpTMV9XNmFSUVR1azllQUs0N3VR?oc=5",
-    "title:got 10 000 2 unstoppable growth stocks building the artificial intelligence ai memory supercycle"
-   ],
-   "strength": 3
-  },
-  {
-   "at": "2026-12-05T14:18:09.685415+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMi0gFBVV95cUxNc2I2M3RVQVY4SUNXV2gyeS1EcUllVGpxd1M0d3c5R1oxRW13eFBMWEt5ci1jb2w1T1pjb1NWWEkzVVRjUEo4MGlGZFBZUXM4OWdUZ1ZmaTlDU2VsWjBBRGllajZ3dml3d1JTVTJHR3E1akZfNElFTkFvZlhIRzBBOFJydGtkbVdFaDhUekQ1ZFpwYVZDSHRlMFYzNXVHRjA4dnVCZDdiMEE1UXBFZUszVS1qNVo4ZGdYVnpxRngzUTFPdnlNQlM3eEpmNkxzZ3B2RWc?oc=5",
-    "news.google.com/rss/articles/CBMi1AFBVV95cUxPbzMxT21CX04yaDJiUFB6Q1I1anFZMi1xcHFsZmF6OFE5dUgxN0xpM2h0R1RBdmcwSE9GWV96MXljUmNDV1oyaVViYlJTUV83YTBTaGhJanY1Z2hOQkdzWW50WmdTR2UtZTUtbmsyY0VKcFlKbjdhSEtMWkNHNHZ3Z0U4V2JVUk5EbDFidTBQaks0YWI4RXc2d2JHbjl2a3RrSHNFeE16SFc0aGFCSXI4QjhUZW1NMlprZXYycEc4bWVqYjVOQy14T3g2ZUFnLUVOdnZQZQ?oc=5",
-    "news.google.com/rss/articles/CBMiqgFBVV95cUxNdUxqMDVQdGxLbnhoQlI5YXU5NUM3OWtWQV9JN2dyLVo4dFZEQXlFS251OGpBYl9FQWRkckRBaUFvcFoyTEduQ2ZVcVFPSFJybl9BbjhlbDVJWmVjWFhnOUlvNjV6Y2VvVElCTGlrcTRaX2ZBRjRTZ2Eta1Rxd0hVWXJ4Ukg0TV9FRUNRTEJWV2R2OGEzSXpSSnk4Ri1rck5UUGcxNGhmWHdQQQ?oc=5",
-    "title:a zimbabwean writer won a prestigious literary award then came the ai allegations"
-   ],
-   "strength": 3
-  },
   {
    "at": "2026-12-05T16:18:11.435394+00:00",
    "keys": [
