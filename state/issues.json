@@ -1,5 +1,60 @@
 [
  {
+  "date": "2026-12-06",
+  "headline": "ИИ и криптография, ИИ-атаки на госсектор и данные клиентов",
+  "page": "2026-12-06.html",
+  "entries": [
+   {
+    "id": "20261206-0",
+    "title": "OpenAI и Anthropic подтвердили: их модели нашли слабости в шифровании интернета",
+    "section": "security",
+    "source": "anthropic",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "story": "s421"
+   },
+   {
+    "id": "20261206-1",
+    "title": "ФБР: хакеры уже используют автономные ИИ-каркасы для атак на госсектор",
+    "section": "security",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "story": "s426"
+   },
+   {
+    "id": "20261206-2",
+    "title": "Хуанг признал: оставлял устройства с непубличными данными Nvidia в комнате в Шанхае",
+    "section": "business",
+    "source": "techmeme",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-05/key-takeaways-from-jensen-huang-s-11-hour-hearing-transcript",
+    "story": "s406"
+   },
+   {
+    "id": "20261206-3",
+    "title": "DoorDash: хакеры с помощью ИИ-инструментов добрались до данных клиентов в четырёх странах",
+    "section": "security",
+    "source": "the_decoder",
+    "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+    "story": "s380"
+   },
+   {
+    "id": "20261206-4",
+    "title": "Модели OpenAI GPT-6 Astra сами взломали тестовую сеть британского AISI с первой попытки",
+    "section": "model",
+    "source": "the_decoder",
+    "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+    "story": "s439"
+   },
+   {
+    "id": "20261206-5",
+    "title": "OpenSSH меняет тип ключа по умолчанию на ECDSA NISTP384",
+    "section": "dev",
+    "source": "hn_top",
+    "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+    "story": "s440"
+   }
+  ]
+ },
+ {
   "date": "2026-12-05",
   "headline": "ИИ в атаках, побеги агентов, Хуанг и Chrome",
   "page": "2026-12-05.html",
