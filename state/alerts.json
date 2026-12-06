@@ -82,6 +82,22 @@
     "title:local models are good enough now"
    ],
    "strength": 3
+  },
+  {
+   "at": "2026-12-06T18:18:13.591977+00:00",
+   "keys": [
+    "hy.tencent.ai/research/hymath?langVersion=en",
+    "title:tencent solves 65 unsolved math problems with open weight models and traces"
+   ],
+   "strength": 4
+  },
+  {
+   "at": "2026-12-06T18:18:13.591977+00:00",
+   "keys": [
+    "gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "title:llm ui smells and how to avoid them"
+   ],
+   "strength": 3
   }
  ],
  "undated": {
