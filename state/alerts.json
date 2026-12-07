@@ -14,16 +14,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-06T19:18:10.072055+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMilwFBVV95cUxNRmR2SURiYkdzaG9fYkMzcmRmdEJkQ1Z0TlNfY21SWVlWbXdHVjB2d1Y0cFhFbld5Y3dJQk9XaTVmeWFnT2dCaGk2N3BiU0VRVGN3Q0YxYlJfanRadUtBSjQyaXdfTGVrNldDOTJEbG1OeHNXc05VeXhEa25jMVVabVp0a09BZ3pTUERnY0RMRHZ6VHQtRG1N?oc=5",
-    "news.google.com/rss/articles/CBMilwFBVV95cUxOanpWSnpKYmg3SlpKbzE5S0I5V2o0dlk0NVBaUHVFMFZNd2lSeG0zbkpKWXhnaUpiM0FKQTFJY3JjTHVQNmFBX3FTYWtwOF9fbmRBbzFWeEZFYzhNdVhDWWxRaXY4YXhIVHRibnBISFJEQUI3Q2Rvcl8tbXBDeTNDbTBXSVIxN1lhNmtuMDJqX0FzNjdjQTg0?oc=5",
-    "news.google.com/rss/articles/CBMitgFBVV95cUxNZERzNXpFZ3YyTzhBelRBTUk4OC1USl9CbWFWSmotSmRoMDZJT3JIeGR1SjdsaFdpNkhJcmxZa1Y2a0pxeGc4YzRyS3hKdDZJUVVpUjRBYmRBdm4yYTJiVEZHZC1KR1RIdURxallVamVqWUlNdTcyMTgxNmd6eks3TEFCQnVrSEhtWUFGR2xhUXU0MkdITUR3eU1KejBhSXRoVDhrbVVieWsxRVZoYjFCWEM2b0NwZw?oc=5",
-    "title:anthropic at 121 or nvidia at 139 which ai stock would i buy first"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-06T20:18:13.481763+00:00",
    "keys": [
     "news.google.com/rss/articles/CBMipwFBVV95cUxQZHc5SDhBWEZZcVhGTjFNQzBhd3ZFRThxaG1NcEc4NHFXYUVEMGNqa18za3hHMDM2TXhPVHNTajF2V0tpQWFBUUZvQllrdUhRVjRfTlI2UkllSHE4TG1UYWktcGZfVG5YQkZjQ1ZWam9JeTZyRjROS1JDOTVpRnRzNkVvcHJyekdLaU84YWNGeTFqYWNqV0xJYndrUVpsdDEzY1VEeFdFUQ?oc=5",
@@ -92,18 +82,34 @@
   {
    "at": "2026-12-07T17:18:13.203210+00:00",
    "keys": [
-    "materia-ui.com",
-    "title:materia ui a final fantasy vii ui component library"
-   ],
-   "strength": 4
-  },
-  {
-   "at": "2026-12-07T17:18:13.203210+00:00",
-   "keys": [
     "teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017",
     "title:rce exploit in teamviewer"
    ],
    "strength": 4
+  },
+  {
+   "at": "2026-12-07T20:18:12.289656+00:00",
+   "keys": [
+    "materia-ui.com",
+    "title:materia ui a final fantasy vii ui component library"
+   ],
+   "strength": 6
+  },
+  {
+   "at": "2026-12-07T20:18:12.289656+00:00",
+   "keys": [
+    "blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+    "title:join google and kaggle s new ai evaluation intensive"
+   ],
+   "strength": 1
+  },
+  {
+   "at": "2026-12-07T20:18:12.289656+00:00",
+   "keys": [
+    "thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+    "title:ai assisted hacker breaches apereo cas servers steals about 9 000 mfa secrets"
+   ],
+   "strength": 1
   }
  ],
  "undated": {

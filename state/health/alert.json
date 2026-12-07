@@ -1,6 +1,4 @@
 [
-{"at": "2026-11-07T19:18:16Z", "kind": "alert", "slot": "", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
-{"at": "2026-11-07T20:18:18Z", "kind": "alert", "slot": "", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
 {"at": "2026-11-07T21:18:47Z", "kind": "alert", "slot": "", "outcome": "ok", "calls": [], "failed": {"verge": "ConnectTimeout"}, "sources": {}, "events": {}},
 {"at": "2026-11-07T22:18:16Z", "kind": "alert", "slot": "", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
 {"at": "2026-11-07T23:18:20Z", "kind": "alert", "slot": "", "outcome": "ok", "calls": [{"at": "2026-11-07T23:18:19Z", "call": "triage", "asked": "gemini-3.5-flash-lite", "served": "gemini-3.5-flash-lite", "status": 200, "seconds": 0.7, "thinking": 0, "error": ""}], "failed": {}, "sources": {}, "events": {}},
@@ -714,5 +712,6 @@
 {"at": "2026-12-07T15:18:24Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
 {"at": "2026-12-07T16:18:19Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
 {"at": "2026-12-07T17:18:26Z", "kind": "alert", "outcome": "ok", "calls": [{"at": "2026-12-07T17:18:24Z", "call": "triage", "asked": "gemini-3.5-flash-lite", "served": "gemini-3.5-flash-lite", "status": 200, "seconds": 1.2, "thinking": 0, "error": ""}], "failed": {}, "sources": {}, "events": {}},
-{"at": "2026-12-07T18:18:23Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}}
+{"at": "2026-12-07T18:18:23Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
+{"at": "2026-12-07T20:18:29Z", "kind": "alert", "outcome": "ok", "calls": [{"at": "2026-12-07T20:18:22Z", "call": "triage", "asked": "gemini-3.5-flash-lite", "served": "gemini-3.5-flash-lite", "status": 200, "seconds": 1.0, "thinking": 0, "error": ""}, {"at": "2026-12-07T20:18:23Z", "call": "alert", "asked": "claude-haiku-5-5", "served": "claude-haiku-5-5", "status": 200, "seconds": 6.4, "thinking": 0, "error": ""}], "failed": {}, "sources": {}, "events": {}}
 ]
