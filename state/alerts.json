@@ -14,24 +14,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-06T21:18:16.616293+00:00",
-   "keys": [
-    "hy.tencent.ai/research/hymath?langVersion=en",
-    "title:making open source models reliable research assistants for mathematicians"
-   ],
-   "strength": 6
-  },
-  {
-   "at": "2026-12-06T21:18:16.616293+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMilAFBVV95cUxPbzJHVmNqelJYSmpFV1o0VVExSnJmVW11dXdNaC0yQXpMQnUtNEcwYjRSZEhjbi1QMENUM2lZendsNklMMmIzd0luanFkby1fVkRLaDBZOWk0MjRBWUN3Q1U4WEdtcWVTVE1YYjMzdHVpRVFjT2hvb2JuZWtpbDZwZE42Qkx4b2xDVzIzY1lQWHNBenF5?oc=5",
-    "news.google.com/rss/articles/CBMiogFBVV95cUxPejFrcmlDQzdleEhpNGhyNjV1RU00OFh6UzBPZXJ5Mi1jLTRXd3BCSUJ6dFRCb1BmY3FjN1l4XzQxc0xxZUMzSW0xWDBTdXVTbFkwaFJTVUJMam13YTRLRVVDM1hFTmI2RWhfNTdtc3FwVUJmV29paWk1NnU3bGVvUHRwcm5maVl5QjZETmJZb1VyN2V6T3F5azROdmhLOWRSaWc?oc=5",
-    "news.google.com/rss/articles/CBMivgFBVV95cUxPTFNZRTNoY0RTa3hsQjNxbWFrY2x6WUdfNWt4aTRGYXFTUDJyVG8wdXlKSWloRzFVSGVPS1ZNVk84RkZWemdDRHl4SU41M243bGlsaFZHZE9mcWplSldldkFsUm9McVBob3FoM0FJVjE5aXRzWkItaXFkb0hoQ2hEMUdGalJoQUgzTS11bWpfcmZDR21HdXp4UVJES1MwQk5oblBJdFdXbGN2ZlZ0MVdoYlRXbFJBTkI5TlBGcW5R?oc=5",
-    "title:this semiconductor stock is a silent ai winner that s crushing the s p 500"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-07T01:18:11.844196+00:00",
    "keys": [
     "newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -98,6 +80,22 @@
    "keys": [
     "thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
     "title:ai assisted hacker breaches apereo cas servers steals about 9 000 mfa secrets"
+   ],
+   "strength": 1
+  },
+  {
+   "at": "2026-12-07T22:18:16.314793+00:00",
+   "keys": [
+    "news.ycombinator.com/item?id=50798828",
+    "title:thank you hn six years of mathematics"
+   ],
+   "strength": 4
+  },
+  {
+   "at": "2026-12-07T22:18:16.314793+00:00",
+   "keys": [
+    "blogs.nvidia.com/blog/neurips-open-models-research",
+    "title:nvidia open models invite researchers to break ground across fields"
    ],
    "strength": 1
   }
