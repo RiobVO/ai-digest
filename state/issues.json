@@ -1,5 +1,60 @@
 [
  {
+  "date": "2026-12-07",
+  "headline": "ИИ и криптография, доказательство Пуанкаре, кибератаки",
+  "page": "2026-12-07.html",
+  "entries": [
+   {
+    "id": "20261207-0",
+    "title": "АНБ рассматривает ограничения на ИИ-криптографию и просит лаборатории притормозить",
+    "section": "business",
+    "source": "techmeme",
+    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+    "story": "s421"
+   },
+   {
+    "id": "20261207-1",
+    "title": "OpenAI заявила, что опровергла гипотезу Пуанкаре в 4D, у Anthropic похожие результаты",
+    "section": "model",
+    "source": "techmeme",
+    "url": "https://www.nature.com/articles/d41586-026-03994-0",
+    "story": "s441"
+   },
+   {
+    "id": "20261207-2",
+    "title": "ФБР: хакеры используют ИИ, чтобы автоматизировать атаки на госсектор и бизнес",
+    "section": "security",
+    "source": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+    "story": "s426"
+   },
+   {
+    "id": "20261207-3",
+    "title": "Минюст США: доказательств преступления у Nvidia и Хуанга нет",
+    "section": "business",
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+    "story": "s406"
+   },
+   {
+    "id": "20261207-4",
+    "title": "LG Energy остановила выпуск батарей на всех заводах после кибератаки",
+    "section": "security",
+    "source": "bloomberg_tech",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/lg-energy-halts-all-global-output-after-cyberattack-shares-drop",
+    "story": "s442"
+   },
+   {
+    "id": "20261207-5",
+    "title": "Claude тратит твои токены на подготовку баг-репортов для Anthropic",
+    "section": "dev",
+    "source": "hn",
+    "url": "https://twitter.com/game00dev/status/2129709935953076495",
+    "story": "s443"
+   }
+  ]
+ },
+ {
   "date": "2026-12-06",
   "headline": "ИИ и криптография, ИИ-атаки на госсектор и данные клиентов",
   "page": "2026-12-06.html",
