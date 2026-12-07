@@ -14,14 +14,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-06T17:18:11.684214+00:00",
-   "keys": [
-    "potluria.com/blog/local-models-are-good-enough-now",
-    "title:local models are good enough now"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-06T18:18:13.591977+00:00",
    "keys": [
     "gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
@@ -104,6 +96,22 @@
     "title:a california lawmaker wants to stop ai from being used to write the state s laws"
    ],
    "strength": 3
+  },
+  {
+   "at": "2026-12-07T17:18:13.203210+00:00",
+   "keys": [
+    "materia-ui.com",
+    "title:materia ui a final fantasy vii ui component library"
+   ],
+   "strength": 4
+  },
+  {
+   "at": "2026-12-07T17:18:13.203210+00:00",
+   "keys": [
+    "teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017",
+    "title:rce exploit in teamviewer"
+   ],
+   "strength": 4
   }
  ],
  "undated": {
