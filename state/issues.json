@@ -1,5 +1,77 @@
 [
  {
+  "date": "2026-12-08",
+  "headline": "ИИ и криптография, утечка DoorDash, zero-day в Exchange",
+  "page": "2026-12-08.html",
+  "entries": [
+   {
+    "id": "20261208-0",
+    "title": "Anthropic и OpenAI нашли слабость в криптографии, Chrome уходит с P-256",
+    "section": "model",
+    "source": "the_decoder",
+    "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
+    "story": "s421"
+   },
+   {
+    "id": "20261208-1",
+    "title": "HIBP получил 274 млн почт из взлома DoorDash",
+    "section": "security",
+    "source": "techmeme",
+    "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+    "story": "s380"
+   },
+   {
+    "id": "20261208-2",
+    "title": "Microsoft: zero-day в Exchange уже эксплуатируют, заплатки пока нет",
+    "section": "security",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+    "story": "s444"
+   },
+   {
+    "id": "20261208-3",
+    "title": "Взлом GitHub HashiCorp: ключи для публикации софта могли утечь",
+    "section": "security",
+    "source": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+    "story": "s445"
+   },
+   {
+    "id": "20261208-4",
+    "title": "Google удваивает цены на API Gemini для кода",
+    "section": "business",
+    "source": "the_register",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
+    "story": "s446"
+   },
+   {
+    "id": "20261208-5",
+    "title": "Anthropic-исследователь заявил, что с Claude доказал гипотезу abc",
+    "section": "model",
+    "source": "techmeme",
+    "url": "https://x.com/__alpoge__",
+    "story": "s447"
+   },
+   {
+    "id": "20261208-6",
+    "title": "Поставь CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 — диалог «чужой аккаунт» перестанет мешать",
+    "section": "tips",
+    "source": "gh_claude_code",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+    "story": "",
+    "summary": "Задай переменную CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 в окружении, из которого запускаешь claude, — диалог отключится.",
+    "why": "Диалог «This session belongs to another account» больше не будет выскакивать, пока переменная задана.",
+    "copy": "CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1",
+    "copy_untrusted": false,
+    "topic": "claude_code",
+    "steps": [
+     "Задай переменную CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 в окружении, из которого запускаешь claude.",
+     "Или выбери вариант «don't ask again» в диалоге «This session belongs to another account»."
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-07",
   "headline": "ИИ и криптография, доказательство Пуанкаре, кибератаки",
   "page": "2026-12-07.html",
