@@ -2,14 +2,6 @@
  "sent": [],
  "rejected": [
   {
-   "at": "2026-12-07T17:18:13.203210+00:00",
-   "keys": [
-    "teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017",
-    "title:rce exploit in teamviewer"
-   ],
-   "strength": 4
-  },
-  {
    "at": "2026-12-07T20:18:12.289656+00:00",
    "keys": [
     "materia-ui.com",
