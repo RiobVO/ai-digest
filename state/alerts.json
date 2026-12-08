@@ -118,6 +118,14 @@
     "title:microsoft president warns ai is slipping beyond our control"
    ],
    "strength": 3
+  },
+  {
+   "at": "2026-12-08T15:18:13.367738+00:00",
+   "keys": [
+    "discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+    "title:hashicorp has been breached"
+   ],
+   "strength": 4
   }
  ],
  "undated": {
