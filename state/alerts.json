@@ -2,30 +2,6 @@
  "sent": [],
  "rejected": [
   {
-   "at": "2026-12-07T22:18:16.314793+00:00",
-   "keys": [
-    "news.ycombinator.com/item?id=50798828",
-    "title:thank you hn six years of mathematics"
-   ],
-   "strength": 4
-  },
-  {
-   "at": "2026-12-07T22:18:16.314793+00:00",
-   "keys": [
-    "blogs.nvidia.com/blog/neurips-open-models-research",
-    "title:nvidia open models invite researchers to break ground across fields"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-07T23:18:12.030470+00:00",
-   "keys": [
-    "blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains",
-    "title:american manufacturing needs you nvidia s suppliers say"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-08T00:18:12.412721+00:00",
    "keys": [
     "news.google.com/rss/articles/CBMihAFBVV95cUxNdkh1ZkVGMmk1bmJ2QjZRbm4tQ1l4SWVDd05vdVp6emVqaVRHTE0yalV3WWJLWVRzZGpCN3dudEdZZnJFeU8zME9vTlFjMFNCdThidUtlS25SZE8welpkX3hWZ2xoX2l3MTNvQzNjSGlSTmxPMlZFYTJtT2JITzlGX2dqVHo?oc=5",
