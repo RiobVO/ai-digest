@@ -2,30 +2,6 @@
  "sent": [],
  "rejected": [
   {
-   "at": "2026-12-07T20:18:12.289656+00:00",
-   "keys": [
-    "materia-ui.com",
-    "title:materia ui a final fantasy vii ui component library"
-   ],
-   "strength": 6
-  },
-  {
-   "at": "2026-12-07T20:18:12.289656+00:00",
-   "keys": [
-    "blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
-    "title:join google and kaggle s new ai evaluation intensive"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-07T20:18:12.289656+00:00",
-   "keys": [
-    "thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-    "title:ai assisted hacker breaches apereo cas servers steals about 9 000 mfa secrets"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-07T22:18:16.314793+00:00",
    "keys": [
     "news.ycombinator.com/item?id=50798828",
@@ -170,6 +146,22 @@
     "title:ask hn i m burned out"
    ],
    "strength": 4
+  },
+  {
+   "at": "2026-12-08T21:18:22.818672+00:00",
+   "keys": [
+    "thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+    "title:the eu is sneaking chat control through the backdoor"
+   ],
+   "strength": 4
+  },
+  {
+   "at": "2026-12-08T21:18:22.818672+00:00",
+   "keys": [
+    "openai.com/index/vulnerability-response-with-ai",
+    "title:scaling a coordinated response to critical vulnerabilities"
+   ],
+   "strength": 1
   }
  ],
  "undated": {
