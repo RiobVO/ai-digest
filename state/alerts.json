@@ -2,20 +2,6 @@
  "sent": [],
  "rejected": [
   {
-   "at": "2026-12-08T05:18:20.407999+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMijwFBVV95cUxOTWdoTDlBQjhkZlVfYUx1dnl3MDR6SVVBeDlsRTFCeDdSanZMNGJWeE5sNjNldDRNeDBJaHJ3Rm1sOXVWYjUxMWZFYjVRRlJLQ0pfNkpjYTY0MExZTEVreEFQSVRxSXVrVXBmQ2sxUTNNdWNORS0yX1FtNTJRTERtVTNOUEdWY1RZR2t3cExmVQ?oc=5",
-    "news.google.com/rss/articles/CBMijwFBVV95cUxPSFpzNHkyWjdpaHQxa3RBWVFNN2MzQmFNWlp2U3NzeElnTFp3d05nbXM1bDVvSFJMcENQMGNGTW56TGh3eW5wRGo2YVQ0UkxKTS1wWE1sWG85eC10bEpEWnVUSGwzd3QxMklYQ3NwTWUyaGRVSmpnYXJ2VjExZkpTcndRU0ZuckZsVVl4Ujgwbw?oc=5",
-    "news.google.com/rss/articles/CBMijwFBVV95cUxQX29wN1ZHMmVNSkpTaGNCNFdYUlQ5bml1MkhNUEh5QkJudVl5a3hFVDhuWTNIczRINFppeE1UQTh5bnJKNWhpcUN1Q2FQVVZ4VUxvekZuUVE0eWVUVGstbDdaeUFPRjZReWtJcWZPOVRQSkdpUVBLUGJSQ1pKRV8waEQtZHNsOVI2S0d2ejlJUQ?oc=5",
-    "news.google.com/rss/articles/CBMikAFBVV95cUxOaFduakxXc2xtYWVERWRiWEtWdVp0am5Ya2dEVE5WUjAxNzVKNmdtbm1VbWQwQ3ZGUXlSdHR6SkY1WHdseEkwem53Mlpkc1IwTVBQNXR1NkQ4SkFRRWtfalVZZUswVmFWQnRNNGhLbU1WNElvMEJ4aUoxNlp3dUItRkhqdXcwcEVNWXRWMTBoQUc?oc=5",
-    "news.google.com/rss/articles/CBMikAFBVV95cUxQbWM3ZVFYVzdHOGNVOXRBNFV5dGNBR3hQU3JvRVlBcmdQQjJTUWtSd2hTakpDV2NnRlpyQnVpd3hCbzhBZUlLVmdGVEF4aUF5Tk9WVE5RTlJsMEc3UE5xZjJEVTZfRHkwWXl4WWRxRXlkOEZCSkxZX2NRMVJ1V0JtSHpGb1hyYmhhci16Q213MVI?oc=5",
-    "news.google.com/rss/articles/CBMikwFBVV95cUxNaDdrUWlmZnlpT1NVWnEyZGxxUGNtellXNXdiM19RTTlaNV90VVdmM0VmME9JZ3hqYnhCTmh2U2RMMFpIaTNPejhnRHZfaXB0UVQ0NmwtVVJManUwYlJxQXk5VGM2ZlMxa04tc3g4UGZPSmdqc2VNbnUtUFBIWGVUTDJ3WVZfX24tNG8xWEtBVHZhQTQ?oc=5",
-    "news.google.com/rss/articles/CBMilAFBVV95cUxOcWJfRUwtX1p3LVpDdm5RVGEyUXdFd0xsY0Nlamt2V2lBX2lsY1c5WWVjdUppbEdwRk1Pa2hyb3F5M3NoOFJ3bnBZVTNYMFhhNWtEZHJETUMzMWtidElRRXN3OUpMZ0hZek9mQ212ZHBramRHbWF0WWVuanBnRjlyaWlTM3ROb1EwVFNuaEdrV3FaZVRT?oc=5",
-    "title:tupelo middle school hosts robotics competition"
-   ],
-   "strength": 7
-  },
-  {
    "at": "2026-12-08T12:18:17.490564+00:00",
    "keys": [
     "news.ycombinator.com/item?id=50805617",
