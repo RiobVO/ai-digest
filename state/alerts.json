@@ -2,46 +2,6 @@
  "sent": [],
  "rejected": [
   {
-   "at": "2026-12-08T17:18:11.095004+00:00",
-   "keys": [
-    "discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-    "title:security update regarding hashicorp ci systems"
-   ],
-   "strength": 6
-  },
-  {
-   "at": "2026-12-08T17:18:11.095004+00:00",
-   "keys": [
-    "deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
-    "title:nano banana 3 brings precise creative control to your images"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-08T17:18:11.095004+00:00",
-   "keys": [
-    "blog.google/products-and-platforms/products/search/nano-banana-3-search",
-    "title:create and edit images in search with nano banana 3 our best image model yet"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-08T17:18:11.095004+00:00",
-   "keys": [
-    "blog.google/products/marketingplatform/analytics/end-of-year-analytics",
-    "title:see what worked in 2026 before you plan 2027 with ask advisor in google analytics"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-08T17:18:11.095004+00:00",
-   "keys": [
-    "blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity",
-    "title:perplexity computer runs on nvidia accelerated computing speeding productivity at nvidia"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-08T20:18:10.510294+00:00",
    "keys": [
     "blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
@@ -106,12 +66,12 @@
    "strength": 1
   },
   {
-   "at": "2026-12-09T17:18:10.531654+00:00",
+   "at": "2026-12-09T18:18:15.859189+00:00",
    "keys": [
     "news.ycombinator.com/item?id=50822944",
     "title:why are we taking ai executives seriously"
    ],
-   "strength": 4
+   "strength": 6
   }
  ],
  "undated": {
