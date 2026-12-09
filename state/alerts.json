@@ -2,22 +2,6 @@
  "sent": [],
  "rejected": [
   {
-   "at": "2026-12-08T21:18:22.818672+00:00",
-   "keys": [
-    "thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-    "title:the eu is sneaking chat control through the backdoor"
-   ],
-   "strength": 4
-  },
-  {
-   "at": "2026-12-08T21:18:22.818672+00:00",
-   "keys": [
-    "openai.com/index/vulnerability-response-with-ai",
-    "title:scaling a coordinated response to critical vulnerabilities"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-09T16:18:12.477147+00:00",
    "keys": [
     "openai.com/index/mazda-openai-automotive-design-astra",
@@ -48,6 +32,22 @@
     "weightspacelabs.ai/theta"
    ],
    "strength": 3
+  },
+  {
+   "at": "2026-12-09T21:18:28.508206+00:00",
+   "keys": [
+    "title:solitaire shows ads on windows 11 charges 19 99 a year to remove them",
+    "windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back"
+   ],
+   "strength": 4
+  },
+  {
+   "at": "2026-12-09T21:18:28.508206+00:00",
+   "keys": [
+    "openai.com/index/violence-interventions-in-chatgpt",
+    "title:openai and moonshot partner to introduce earlier interventions to help prevent violence related harm"
+   ],
+   "strength": 1
   }
  ],
  "undated": {
