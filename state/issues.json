@@ -1,5 +1,68 @@
 [
  {
+  "date": "2026-12-09",
+  "headline": "Exchange без заплатки, HashiCorp под взломом, Anthropic и шифры",
+  "page": "2026-12-09.html",
+  "entries": [
+   {
+    "id": "20261209-0",
+    "title": "CISA дала госведомствам США до четверга на защиту от Exchange-дыры",
+    "section": "security",
+    "source": "krebs",
+    "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+    "story": "s444"
+   },
+   {
+    "id": "20261209-1",
+    "title": "Anthropic запретила Claude придумывать способы ломать криптографию",
+    "section": "business",
+    "source": "simon_willison",
+    "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+    "story": "s421"
+   },
+   {
+    "id": "20261209-2",
+    "title": "HashiCorp остановила релизы после атаки через свои CI-боты",
+    "section": "security",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+    "story": "s445"
+   },
+   {
+    "id": "20261209-3",
+    "title": "У DoorDash утекли данные пользователей: взлом сделали с ИИ-инструментами",
+    "section": "security",
+    "source": "xakep",
+    "url": "https://xakep.ru/2026/12/08/doordash-leak/",
+    "story": "s380"
+   },
+   {
+    "id": "20261209-4",
+    "title": "Google выкатила Nano Banana 3: картинки со слоями и прозрачным фоном",
+    "section": "product",
+    "source": "google_ai",
+    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "story": "s448"
+   },
+   {
+    "id": "20261209-5",
+    "title": "Alpöge заявил о доказательствах гипотез ABC, Vojta и других",
+    "section": "model",
+    "source": "hn_top",
+    "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+    "story": "s447"
+   },
+   {
+    "id": "20261209-6",
+    "title": "Что такое «software factory» и почему термин опять в моде",
+    "section": "voices",
+    "source": "pragmatic_engineer",
+    "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+    "story": ""
+   }
+  ]
+ },
+ {
   "date": "2026-12-08",
   "headline": "ИИ и криптография, утечка DoorDash, zero-day в Exchange",
   "page": "2026-12-08.html",
