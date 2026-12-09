@@ -2,16 +2,6 @@
  "sent": [],
  "rejected": [
   {
-   "at": "2026-12-08T14:18:11.697499+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMiTEFVX3lxTE9fY05hYkZDQ3BKcVBsVjdtVU8zdTNfWjBhQmMwYk9fOU9JTEhNZERva0xybWxrRG14Tk9hNk5FeWVBWDhmRHFTaUQ1Vlc?oc=5",
-    "news.google.com/rss/articles/CBMimAFBVV95cUxQUFdsVU1FMjZ5Q01hUERqTEh4eXJXanNPSTZ2U1JYSF9vbUFWM3MtUFliNERiZ0s3VEFINFhxdjhabjdwQ2Y3UHB3cG0teGw5ZTViclZtQXRRX2V0MlpKVC1nek9xWVZFcUQ3V1hhdFJpdkhTZEpnU19xR0hpTjNOQ2Q4WFRRcm5tMmF5Rm1XUnVaYmVmdWphWtIBngFBVV95cUxQeEtGbTFzY0dZbEZDSmNua0JVUjQ0NlowdWNzbjhUcnJoSHVPSlJWcXdkZVotZWJPVmRFWFBOSlJpRlVScGoxbGRVMlZhVjlOQVR6RjhOVHBRTU40bzliQVZaazlWTW5YM3R5YWw4NldYN19fWF9KUnQ1dnBaenJHMFdGU1FhMmR0UC15U0hfUGNOX3duS1hYX3pvYVBpdw?oc=5",
-    "news.google.com/rss/articles/CBMiowFBVV95cUxNRU1EUnFxNXBTZGFBNEtITzhuWlJtbmRhekpFOHNfZWljRkcycXZEMnlCbXBzVWFtOFF3X0ppZGFDWGk1ei1iQnRDZ19pQS1xOFVuM2Q5Q3doYnFrd01rUEt2RjVmMTFoWXdhWUVNRjJ5Mnp4SElPakVZUTF0d201V0tyWlRELVQzU1FWQ3FOS2NYOUstWmptZ1c3QmxxOGtUTHhN?oc=5",
-    "title:microsoft president warns ai is slipping beyond our control"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-08T17:18:11.095004+00:00",
    "keys": [
     "discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
