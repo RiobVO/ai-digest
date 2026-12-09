@@ -2,22 +2,6 @@
  "sent": [],
  "rejected": [
   {
-   "at": "2026-12-08T12:18:17.490564+00:00",
-   "keys": [
-    "news.ycombinator.com/item?id=50805617",
-    "title:ten years ago i asked hn for help"
-   ],
-   "strength": 5
-  },
-  {
-   "at": "2026-12-08T12:18:17.490564+00:00",
-   "keys": [
-    "securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026",
-    "title:cybersecurity m a roundup 31 deals announced in november 2026"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-08T14:18:11.697499+00:00",
    "keys": [
     "news.google.com/rss/articles/CBMiTEFVX3lxTE9fY05hYkZDQ3BKcVBsVjdtVU8zdTNfWjBhQmMwYk9fOU9JTEhNZERva0xybWxrRG14Tk9hNk5FeWVBWDhmRHFTaUQ1Vlc?oc=5",
