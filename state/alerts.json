@@ -1,19 +1,21 @@
 {
- "sent": [],
+ "sent": [
+  {
+   "at": "2026-12-09T22:18:13.200835+00:00",
+   "day": "2026-12-10",
+   "title": "ИИ нашёл слабости в шифровании интернета, NSA советует срочно менять криптографию",
+   "keys": [
+    "soghoian.net/blog/internet-needs-new-locks",
+    "title:the internet needs new locks don t let nsa pick them"
+   ]
+  }
+ ],
  "rejected": [
   {
    "at": "2026-12-09T16:18:12.477147+00:00",
    "keys": [
     "openai.com/index/mazda-openai-automotive-design-astra",
     "title:how mazda and openai are rethinking automotive design with astra"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-09T16:18:12.477147+00:00",
-   "keys": [
-    "blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
-    "title:we re co designing an ai research assistant for policymakers"
    ],
    "strength": 1
   },
@@ -46,6 +48,14 @@
    "keys": [
     "openai.com/index/violence-interventions-in-chatgpt",
     "title:openai and moonshot partner to introduce earlier interventions to help prevent violence related harm"
+   ],
+   "strength": 1
+  },
+  {
+   "at": "2026-12-09T22:18:13.200835+00:00",
+   "keys": [
+    "blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+    "title:we re co designing an ai research assistant for policymakers"
    ],
    "strength": 1
   }
