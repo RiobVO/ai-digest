@@ -21,30 +21,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-09T21:18:28.508206+00:00",
-   "keys": [
-    "title:solitaire shows ads on windows 11 charges 19 99 a year to remove them",
-    "windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back"
-   ],
-   "strength": 4
-  },
-  {
-   "at": "2026-12-09T21:18:28.508206+00:00",
-   "keys": [
-    "openai.com/index/violence-interventions-in-chatgpt",
-    "title:openai and moonshot partner to introduce earlier interventions to help prevent violence related harm"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-09T22:18:13.200835+00:00",
-   "keys": [
-    "blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
-    "title:we re co designing an ai research assistant for policymakers"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-09T23:18:09.974203+00:00",
    "keys": [
     "title:anthropic ceo approved torrenting pirated books for ai training",
@@ -199,6 +175,22 @@
    "keys": [
     "blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
     "title:into the omniverse how developers turn ideas into simulations with frontier ai agents"
+   ],
+   "strength": 1
+  },
+  {
+   "at": "2026-12-10T22:18:19.050237+00:00",
+   "keys": [
+    "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
+    "title:google launches gemini transcribe 1 and transcribe live 1 using a new naming system for gemini audio with higher accuracy and support for 1 000 custom terms google"
+   ],
+   "strength": 3
+  },
+  {
+   "at": "2026-12-10T22:18:19.050237+00:00",
+   "keys": [
+    "news.google.com/rss/articles/CBMiugFBVV95cUxNTmlVakoybk9wdlU4bGZyWV9rZzRzRno1eDNJbmY1eFNaSVRleFlFbTB2YVFsMUI1SVRGbjFaMXBIbW42MENJNWNKM2xoc0ZTRzNic1VwbnNZcmt6UUFLN2hkVGthYkxhTUFIenUxYktjUUhaWjUwXzNIZlVMQ1BYaGJRTUtDaEtfaFZCXzFCSGtOR0pVLXFRaV9hcVhYTlZ2djJpRjBuR2xrOEJfWjlPUWljNEFodEh5bGc?oc=5",
+    "title:chinese hackers use ai to target 290 organizations in sweeping global campaign crowdstrike says"
    ],
    "strength": 1
   }
