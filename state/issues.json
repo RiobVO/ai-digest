@@ -1,5 +1,93 @@
 [
  {
+  "date": "2026-12-10",
+  "headline": "Дыра в IIS, Exchange под атакой и ИИ-взломы госпорталов",
+  "page": "2026-12-10.html",
+  "entries": [
+   {
+    "id": "20261210-0",
+    "title": "В IIS нашли дыру, которую можно взломать одним HTTP-запросом без пароля",
+    "section": "security",
+    "source": "unit42",
+    "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+    "story": "s449"
+   },
+   {
+    "id": "20261210-1",
+    "title": "Хакеры эксплуатируют новую дыру в Exchange: читают почту через OWA, патча пока нет",
+    "section": "security",
+    "source": "xakep",
+    "url": "https://xakep.ru/2026/12/09/exchange-0-day/",
+    "story": "s444"
+   },
+   {
+    "id": "20261210-2",
+    "title": "ИИ-атаки ударили по порталам пособий в 17 штатах США, семь штатов их отключили",
+    "section": "security",
+    "source": "techmeme",
+    "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
+    "story": "s426"
+   },
+   {
+    "id": "20261210-3",
+    "title": "Anthropic запретила Claude придумывать способы ломать широко используемую криптографию",
+    "section": "business",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+    "story": "s421"
+   },
+   {
+    "id": "20261210-4",
+    "title": "Nvidia раскрыла проверки SEC, Минюста и Минторга США и возможные штрафы",
+    "section": "business",
+    "source": "techmeme",
+    "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+    "story": "s406"
+   },
+   {
+    "id": "20261210-5",
+    "title": "Google выкатила Gemini-агента для работы по всему миру и помощников Minis",
+    "section": "product",
+    "source": "verge",
+    "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+    "story": "s450"
+   },
+   {
+    "id": "20261210-6",
+    "title": "Разреши песочнице Claude Code один SSH- или облачный логин, а не все сразу",
+    "section": "tips",
+    "source": "gh_claude_code",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+    "story": "",
+    "summary": "Открой settings.json и впиши ключ sandbox.filesystem.allowRead с путём только к тому логину, который нужен; остальные сохранённые логины останутся закрытыми.",
+    "why": "Песочница теперь по умолчанию не читает сохранённые SSH- и облачные логины, а нужный можно открыть точечно, не снимая защиту целиком.",
+    "copy": "sandbox.filesystem.allowRead",
+    "copy_untrusted": false,
+    "topic": "claude_code",
+    "steps": [
+     "Открой settings.json.",
+     "Впиши ключ sandbox.filesystem.allowRead с путём только к тому логину, который нужен."
+    ]
+   },
+   {
+    "id": "20261210-7",
+    "title": "Гибрид кода и агента в проде: LLM не пишет текстом, память стирается через 6 часов",
+    "section": "voices",
+    "source": "habr_infosec",
+    "url": "https://habr.com/ru/articles/1117876/?utm_campaign=1117876&utm_source=habrahabr&utm_medium=rss",
+    "story": ""
+   },
+   {
+    "id": "20261210-8",
+    "title": "VPN-узел на mihomo: как искали обрыв после 16 КБ и почему важна сеть сервера",
+    "section": "voices",
+    "source": "habr_infosec",
+    "url": "https://habr.com/ru/articles/1117762/?utm_campaign=1117762&utm_source=habrahabr&utm_medium=rss",
+    "story": ""
+   }
+  ]
+ },
+ {
   "date": "2026-12-09",
   "headline": "Exchange без заплатки, HashiCorp под взломом, Anthropic и шифры",
   "page": "2026-12-09.html",
