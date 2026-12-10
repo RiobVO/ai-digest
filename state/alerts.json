@@ -21,14 +21,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-09T16:18:12.477147+00:00",
-   "keys": [
-    "openai.com/index/mazda-openai-automotive-design-astra",
-    "title:how mazda and openai are rethinking automotive design with astra"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-09T18:18:15.859189+00:00",
    "keys": [
     "news.ycombinator.com/item?id=50822944",
