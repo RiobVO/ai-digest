@@ -113,18 +113,26 @@
   {
    "at": "2026-12-10T13:18:15.508755+00:00",
    "keys": [
-    "hyperknot.com/blog/github-sponsors-fee-bug",
-    "title:github sponsors took a 1k fee on a 1k donation"
-   ],
-   "strength": 4
-  },
-  {
-   "at": "2026-12-10T13:18:15.508755+00:00",
-   "keys": [
     "blog.cloudflare.com/1111-withdrawal-from-belgium",
     "title:cloudflare s forced withdrawal of 1 1 1 1 from belgium"
    ],
    "strength": 4
+  },
+  {
+   "at": "2026-12-10T14:18:08.686636+00:00",
+   "keys": [
+    "hyperknot.com/blog/github-sponsors-fee-bug",
+    "title:github sponsors took a 1k fee on a 1k donation"
+   ],
+   "strength": 9
+  },
+  {
+   "at": "2026-12-10T14:18:08.686636+00:00",
+   "keys": [
+    "deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+    "title:alphafold kinome mapping the internal wiring of the cell"
+   ],
+   "strength": 1
   }
  ],
  "undated": {
