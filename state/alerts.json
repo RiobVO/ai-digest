@@ -8,6 +8,15 @@
     "soghoian.net/blog/internet-needs-new-locks",
     "title:the internet needs new locks don t let nsa pick them"
    ]
+  },
+  {
+   "at": "2026-12-10T15:18:15.886116+00:00",
+   "day": "2026-12-10",
+   "title": "Cloudflare выключит DNS 1.1.1.1 в Бельгии из-за судебного решения о пиратстве",
+   "keys": [
+    "blog.cloudflare.com/1111-withdrawal-from-belgium",
+    "title:cloudflare says it will halt its 1 1 1 1 public dns resolver for all ip addresses geolocated to belgium on january 2 to avoid 100k daily noncompliance fines cloudflare"
+   ]
   }
  ],
  "rejected": [
@@ -121,16 +130,43 @@
   {
    "at": "2026-12-10T14:18:08.686636+00:00",
    "keys": [
+    "deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+    "title:alphafold kinome mapping the internal wiring of the cell"
+   ],
+   "strength": 1
+  },
+  {
+   "at": "2026-12-10T15:18:15.886116+00:00",
+   "keys": [
     "hyperknot.com/blog/github-sponsors-fee-bug",
     "title:github sponsors took a 1k fee on a 1k donation"
    ],
-   "strength": 9
+   "strength": 13
   },
   {
-   "at": "2026-12-10T14:18:08.686636+00:00",
+   "at": "2026-12-10T15:18:15.886116+00:00",
    "keys": [
-    "deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
-    "title:alphafold kinome mapping the internal wiring of the cell"
+    "news.google.com/rss/articles/CBMilAFBVV95cUxNbzhWeGhnMzh1VWdyTnpaMmF6bUlKWWVBRHJ4bDV4b241NDdLLXFFOWlwdzhwcUFQYWEwOVhudFZNYzZzd29mbENBd0xILTBodDQxdkIxazItODBYQm5JT1djN3prOEJPd2pfR3ZwQzl6WWlacXcxNDhPcFNFUUFORGhMMW03VlpzYkpLLXAyZUNZNlFC?oc=5",
+    "news.google.com/rss/articles/CBMimAFBVV95cUxOUXYtcUlSQTBXckViemgtVEZjLUZLMHIxelNuU2ZrbUlUYUpOSXMycEJUNlFIOGNEUU9YYkhUMTFzY2xjTVhIcWVLZEpLWDVINm91V3pOaVVTb05TUEhjMXdWMWtzTjRqTXVvWGV5Yldsb0gtMFl5ZmQwcjkyVjNqajlUOFJLUmJLUHRua0pjSnhMdWljV0JPLQ?oc=5",
+    "news.google.com/rss/articles/CBMimgFBVV95cUxOR2hhd3BCclhQWDZPNGJ1TmMzWmp4Ry15Q2s4Qm8zYmN0bWtyazNwcFBVRElQQmgtc0xiWVhpNFFEOGhoZ3Z5NDl3NTU5c2lJRkpfS1JUdzZuNXhycVVUYjVzczlWc2IxT3g1YldrWU5RLWpYaC1qbFhVdHJrNlloeTBEUVE1NkdQeTZ5X1VHS09wQjBlZlFZQVZ3?oc=5",
+    "news.google.com/rss/articles/CBMingFBVV95cUxPbXY4aTlxTnh3cTN6RFUySGhPdHJkYzJaN1hlZzAxcHNrZnMxRS1uQzBtOU8xUWlzSXNWaTJ1MzJaRFU4cVRxaWtoZmpKOFVUa0xzLXJZZ2hzLVU2YzN1djRpVTZXSi1SLUEzTGV6aWg0TzdwenljSkx4N2djTXhYNkFtTTVFSTM1Zzd6MnZqV2N3S1V2aHNzSHYzbFJBQQ?oc=5",
+    "title:report ai attack targets state unemployment systems"
+   ],
+   "strength": 4
+  },
+  {
+   "at": "2026-12-10T15:18:15.886116+00:00",
+   "keys": [
+    "maccus.fr/en/theta-danish-social-network",
+    "title:danish nonprofit facebook alternative passed its two year user goal in two days"
+   ],
+   "strength": 4
+  },
+  {
+   "at": "2026-12-10T15:18:15.886116+00:00",
+   "keys": [
+    "openai.com/index/investing-in-san-francisco-housing",
+    "title:investing in san francisco"
    ],
    "strength": 1
   }
