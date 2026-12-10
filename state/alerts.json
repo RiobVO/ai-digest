@@ -21,22 +21,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-09T23:18:09.974203+00:00",
-   "keys": [
-    "title:anthropic ceo approved torrenting pirated books for ai training",
-    "twitter.com/i/trending/2130681329087906197"
-   ],
-   "strength": 4
-  },
-  {
-   "at": "2026-12-09T23:18:09.974203+00:00",
-   "keys": [
-    "blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
-    "title:try your google ai ultra plan in eligible coding agents"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-10T03:18:12.877093+00:00",
    "keys": [
     "news.google.com/rss/articles/CBMigwFBVV95cUxNUzMyNTliYVZsQld6OF9qYXNqbXdzSElQbUtsWnJCeXJ5Q0hZeHgzZDE4WWpsR1hZNUFmZTdNcVRJOFN1RFg5ZnBlcDA1MjJMcVZiMXpXVDZfWjBfcWFPdVFNX0xyckpnWk05OTBUZFFNeV80MXdzVmlTYUJ4eWRjODVxQQ?oc=5",
@@ -193,6 +177,22 @@
     "title:chinese hackers use ai to target 290 organizations in sweeping global campaign crowdstrike says"
    ],
    "strength": 1
+  },
+  {
+   "at": "2026-12-10T23:18:16.592907+00:00",
+   "keys": [
+    "blog.rongarret.info/2026/12/worst-car-rental-ever.html",
+    "title:worst car rental ever"
+   ],
+   "strength": 4
+  },
+  {
+   "at": "2026-12-10T23:18:16.592907+00:00",
+   "keys": [
+    "maccus.fr/en/deepseek-ipo-250-billion",
+    "title:deepseek reportedly seeks a 250b valuation in a shanghai ipo"
+   ],
+   "strength": 3
   }
  ],
  "undated": {
