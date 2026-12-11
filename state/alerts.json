@@ -21,41 +21,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-10T15:18:15.886116+00:00",
-   "keys": [
-    "hyperknot.com/blog/github-sponsors-fee-bug",
-    "title:github sponsors took a 1k fee on a 1k donation"
-   ],
-   "strength": 13
-  },
-  {
-   "at": "2026-12-10T15:18:15.886116+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMilAFBVV95cUxNbzhWeGhnMzh1VWdyTnpaMmF6bUlKWWVBRHJ4bDV4b241NDdLLXFFOWlwdzhwcUFQYWEwOVhudFZNYzZzd29mbENBd0xILTBodDQxdkIxazItODBYQm5JT1djN3prOEJPd2pfR3ZwQzl6WWlacXcxNDhPcFNFUUFORGhMMW03VlpzYkpLLXAyZUNZNlFC?oc=5",
-    "news.google.com/rss/articles/CBMimAFBVV95cUxOUXYtcUlSQTBXckViemgtVEZjLUZLMHIxelNuU2ZrbUlUYUpOSXMycEJUNlFIOGNEUU9YYkhUMTFzY2xjTVhIcWVLZEpLWDVINm91V3pOaVVTb05TUEhjMXdWMWtzTjRqTXVvWGV5Yldsb0gtMFl5ZmQwcjkyVjNqajlUOFJLUmJLUHRua0pjSnhMdWljV0JPLQ?oc=5",
-    "news.google.com/rss/articles/CBMimgFBVV95cUxOR2hhd3BCclhQWDZPNGJ1TmMzWmp4Ry15Q2s4Qm8zYmN0bWtyazNwcFBVRElQQmgtc0xiWVhpNFFEOGhoZ3Z5NDl3NTU5c2lJRkpfS1JUdzZuNXhycVVUYjVzczlWc2IxT3g1YldrWU5RLWpYaC1qbFhVdHJrNlloeTBEUVE1NkdQeTZ5X1VHS09wQjBlZlFZQVZ3?oc=5",
-    "news.google.com/rss/articles/CBMingFBVV95cUxPbXY4aTlxTnh3cTN6RFUySGhPdHJkYzJaN1hlZzAxcHNrZnMxRS1uQzBtOU8xUWlzSXNWaTJ1MzJaRFU4cVRxaWtoZmpKOFVUa0xzLXJZZ2hzLVU2YzN1djRpVTZXSi1SLUEzTGV6aWg0TzdwenljSkx4N2djTXhYNkFtTTVFSTM1Zzd6MnZqV2N3S1V2aHNzSHYzbFJBQQ?oc=5",
-    "title:report ai attack targets state unemployment systems"
-   ],
-   "strength": 4
-  },
-  {
-   "at": "2026-12-10T15:18:15.886116+00:00",
-   "keys": [
-    "maccus.fr/en/theta-danish-social-network",
-    "title:danish nonprofit facebook alternative passed its two year user goal in two days"
-   ],
-   "strength": 4
-  },
-  {
-   "at": "2026-12-10T15:18:15.886116+00:00",
-   "keys": [
-    "openai.com/index/investing-in-san-francisco-housing",
-    "title:investing in san francisco"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-10T19:18:13.783490+00:00",
    "keys": [
     "openai.com/index/honoring-human-rights-defenders",
@@ -200,12 +165,20 @@
    "strength": 3
   },
   {
-   "at": "2026-12-11T14:18:12.474517+00:00",
+   "at": "2026-12-11T15:18:22.423151+00:00",
    "keys": [
     "impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
     "title:anthropic ceo dario amodei wants to destroy open llms through the trace act"
    ],
-   "strength": 5
+   "strength": 9
+  },
+  {
+   "at": "2026-12-11T15:18:22.423151+00:00",
+   "keys": [
+    "deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+    "title:easing power grid congestion"
+   ],
+   "strength": 1
   }
  ],
  "undated": {
