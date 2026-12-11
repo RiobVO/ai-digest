@@ -167,18 +167,18 @@
   {
    "at": "2026-12-11T15:18:22.423151+00:00",
    "keys": [
-    "impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-    "title:anthropic ceo dario amodei wants to destroy open llms through the trace act"
-   ],
-   "strength": 9
-  },
-  {
-   "at": "2026-12-11T15:18:22.423151+00:00",
-   "keys": [
     "deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
     "title:easing power grid congestion"
    ],
    "strength": 1
+  },
+  {
+   "at": "2026-12-11T16:18:15.173795+00:00",
+   "keys": [
+    "impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+    "title:dario amodei wants to destroy open llms through the trace act"
+   ],
+   "strength": 12
   }
  ],
  "undated": {
