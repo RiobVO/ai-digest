@@ -17,49 +17,18 @@
     "blog.cloudflare.com/1111-withdrawal-from-belgium",
     "title:cloudflare says it will halt its 1 1 1 1 public dns resolver for all ip addresses geolocated to belgium on january 2 to avoid 100k daily noncompliance fines cloudflare"
    ]
+  },
+  {
+   "at": "2026-12-11T20:18:10.747660+00:00",
+   "day": "2026-12-12",
+   "title": "OpenAI выпустила GPT-6.3 Astra, свою новую флагманскую модель",
+   "keys": [
+    "openai.com/index/introducing-gpt-6-3-astra",
+    "title:introducing gpt 6 3 astra"
+   ]
   }
  ],
  "rejected": [
-  {
-   "at": "2026-12-10T19:18:13.783490+00:00",
-   "keys": [
-    "openai.com/index/honoring-human-rights-defenders",
-    "title:honoring human rights defenders"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-10T19:18:13.783490+00:00",
-   "keys": [
-    "deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
-    "title:accurate robust transcription for real world audio"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-10T19:18:13.783490+00:00",
-   "keys": [
-    "blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
-    "title:new updates to synthid detector"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-10T19:18:13.783490+00:00",
-   "keys": [
-    "blog.google/innovation-and-ai/technology/ai/playground-expansion",
-    "title:playground is expanding to more countries and languages around the world"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-10T19:18:13.783490+00:00",
-   "keys": [
-    "blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
-    "title:search live adds new visual responses for your voice conversations"
-   ],
-   "strength": 1
-  },
   {
    "at": "2026-12-10T20:18:15.865423+00:00",
    "keys": [
