@@ -30,22 +30,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-10T20:18:15.865423+00:00",
-   "keys": [
-    "blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
-    "title:our work with the farm bureau to support u s farmers"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-10T20:18:15.865423+00:00",
-   "keys": [
-    "blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
-    "title:into the omniverse how developers turn ideas into simulations with frontier ai agents"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-10T22:18:19.050237+00:00",
    "keys": [
     "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
