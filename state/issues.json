@@ -1,5 +1,86 @@
 [
  {
+  "date": "2026-12-11",
+  "headline": "Атаки на IIS и FortiGate, Claude Duet без очереди",
+  "page": "2026-12-11.html",
+  "entries": [
+   {
+    "id": "20261211-0",
+    "title": "Дыру в IIS NemesIIS начали массово эксплуатировать через считаные часы после патча",
+    "section": "security",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+    "story": "s449"
+   },
+   {
+    "id": "20261211-1",
+    "title": "Атаки, похоже, с ИИ, задели пособия по безработице в 17 штатах США",
+    "section": "security",
+    "source": "securityweek",
+    "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
+    "story": "s426"
+   },
+   {
+    "id": "20261211-2",
+    "title": "Claude Duet вышел из превью: без очереди и в более чем 150 странах",
+    "section": "product",
+    "source": "techmeme",
+    "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+    "story": "s451"
+   },
+   {
+    "id": "20261211-3",
+    "title": "Хуанг извинился перед Конгрессом за роман и признал, что чипы утекли в Китай",
+    "section": "business",
+    "source": "techmeme",
+    "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+    "story": "s406"
+   },
+   {
+    "id": "20261211-4",
+    "title": "Открытый сервер ransomware-группы выдал 238 взломанных FortiGate в 27 странах",
+    "section": "security",
+    "source": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+    "story": "s452"
+   },
+   {
+    "id": "20261211-5",
+    "title": "Cloudflare закроет DNS 1.1.1.1 в Бельгии, не желая быть полицейским по авторскому праву",
+    "section": "business",
+    "source": "the_register",
+    "url": "https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913",
+    "story": "s453"
+   },
+   {
+    "id": "20261211-6",
+    "title": "Упавший workflow в Claude Code доделай с места: /workflows, затем клавиша p",
+    "section": "tips",
+    "source": "gh_claude_code",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+    "story": "",
+    "summary": "Открой /workflows в Claude Code, выбери прерванный или упавший workflow и нажми p: он возобновится с места остановки.",
+    "why": "Законченные агенты не запускаются заново, поэтому уже сделанную работу не перезапускаешь.",
+    "copy": "/workflows",
+    "copy_untrusted": false,
+    "topic": "claude_code",
+    "steps": [
+     "Открыть /workflows в Claude Code.",
+     "Выбрать прерванный или упавший workflow.",
+     "Нажать клавишу p: workflow продолжится с места остановки."
+    ]
+   },
+   {
+    "id": "20261211-7",
+    "title": "Замеры трёх моделей-арбитров: какая лучше ловит подменённые вызовы агента",
+    "section": "voices",
+    "source": "latent_space",
+    "url": "https://latent.space/p/decision-models-security/",
+    "story": ""
+   }
+  ]
+ },
+ {
   "date": "2026-12-10",
   "headline": "Дыра в IIS, Exchange под атакой и ИИ-взломы госпорталов",
   "page": "2026-12-10.html",
