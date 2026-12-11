@@ -21,26 +21,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-10T09:18:10.826971+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMiqwFBVV95cUxPWE5Lb1B2ZzBKX1pzTGxUWU5BQjlNMzNQTU1BYXpIa29EUjFiMlhGcWg1MWg3ZlZxZUZhNk14bFRqM3lST1NBcGwwRDAwNFNJZUF0T0UxNWZHZFFYT0ZxZE1GbFE0bkpHNkhsQ2Y1NlBiSWZJZHh4M29Fei1zWnlza21xLU84eld0bHJPNUx1aDA1bENjSjVLSl80bzhpWU93UUdMUUhvNEQ0Tlk?oc=5",
-    "news.google.com/rss/articles/CBMiqwFBVV95cUxQZ0RUQTVfUWJLOW5EV2lyT2g4VnU2N3lKWC1aM1g2RWhTSldlVEtHbS14VTBYQTFQaFlVemkyeUpQelZvOWJDd0l3THdZSmZGOFFZcE5TXzZjY0ZvUTNEQ1pBZklpbTJDSkhQMmtkUGZVRi1ic01TVVNSaGxNTmVpRWFOMmxCLWFvc1FEUktORXNiTV9JbXNQUTFUZEVZa0tld3BDNzA5ZXRhaUk?oc=5",
-    "news.google.com/rss/articles/CBMiqwFBVV95cUxQbzkyeVp0LWdmeUxGemFfb2w5NHNOWGxUeDlLREpZQTI2b2p0UkhQRjVpbmRydnlueHB0YmNQY0UxVjZqSDFVbXIxRjFXQlNPVlRqWUlXMGlhMDhrQkgzNWc0Tnpjd0RMNXdHR0cwZUN0aVQxaUxvWWFqbGJneVB2dVdkRW54SmhNdUYwakg4ZExyOG5DVDdQeHV3SWhIcGFFWjlqU3kteUFvb2M?oc=5",
-    "news.google.com/rss/articles/CBMisAFBVV95cUxQbFF0cE9MUVVrdENQblh3WXZWdFdCbVpielZ6LXNZbXZsbGNEaXA4QmJjY3VIaEVQeEphanE4T3lHb3piX2VfU3lVMkV5TTFxV3BKbGtGTUZQaXhCYkVzR20wOWlyY01PTWtwLUdLV1lFYzFaMjFUdXVjenFkcUgzWG5zSExKWW5rWEs1VnVSNWg5S1FtNlJtTnlsMzNrV1pUU1VUVzE1U1prRXpiUm9oZg?oc=5",
-    "news.google.com/rss/articles/CBMitwFBVV95cUxQVm1OY2d5MWs2Z3V2ZTZ5QkpwbXJZdTR2eTBOdjBMRTJQc1piYVlmUC1rMjNIVTBsRVRIbHUwcXB4MkNTMXRjRHViZ3o3SDBIekZHNHdIR2JmbkJvd1ZwajdHS2U5b2U3ZVZ0N3kwSURocGNobUJfOXQyU3RDcTFmMTgxSGphU1ExeE1TYTlWaFIteVNaaEFweDZ2alBvQXBndVJYSzFOemlpZVNuMWItbENqREhvRTg?oc=5",
-    "title:ul computer science students pitch ai solutions to local tech companies"
-   ],
-   "strength": 5
-  },
-  {
-   "at": "2026-12-10T09:18:10.826971+00:00",
-   "keys": [
-    "sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-    "title:a bill to provide for federal oversight of frontier ai pdf"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-10T13:18:15.508755+00:00",
    "keys": [
     "blog.cloudflare.com/1111-withdrawal-from-belgium",
@@ -206,6 +186,24 @@
     "twitter.com/franzbruckhoff/status/2130839147124519241"
    ],
    "strength": 5
+  },
+  {
+   "at": "2026-12-11T09:18:19.755227+00:00",
+   "keys": [
+    "news.google.com/rss/articles/CBMilgFBVV95cUxPVFhNMmxteGRocnQtMzdTU3NudDNKNTYyVkZoNXJmdGt1cFJ5RTFQWjBueEJ6aVFIcHRwYnRLYmFJMl9RRFg1X0xBei1FVF8zTktybFVqYmQ0Y1hoRnVsc1NYNktTUW13bEFLX2l0WUktUE84bmw2WXdQRlludFY4V3g1Q25zenBtM09hUlZqeGR3S001TXc?oc=5",
+    "news.google.com/rss/articles/CBMiogFBVV95cUxNRGZfeFdJOW5GS0JsNFZ0SFZWLUJrUVdQTkhVNUVmem1tN0NZQXZDTXlsc1JFVFpKdGs4VzN4d0M5ZUZ4YkEwSERzR2ZMRUIxZWpvS1IxbFRGbnRRRWNwSUN6SHZqVEg1a1RkYkdJTzdQX0lycDhGeXZiRGhqV3RmejgwME1xUTZiOWtmd0lRNGRlNTJTV3hEMXl5Q0Y0SkVlSGc?oc=5",
+    "techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
+    "title:ai agent instinct rolls out its own app ahead of whatsapp removal"
+   ],
+   "strength": 3
+  },
+  {
+   "at": "2026-12-11T09:18:19.755227+00:00",
+   "keys": [
+    "title:is your son an open source ai hacker",
+    "trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html"
+   ],
+   "strength": 3
   }
  ],
  "undated": {
