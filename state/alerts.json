@@ -21,22 +21,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-10T13:18:15.508755+00:00",
-   "keys": [
-    "blog.cloudflare.com/1111-withdrawal-from-belgium",
-    "title:cloudflare s forced withdrawal of 1 1 1 1 from belgium"
-   ],
-   "strength": 4
-  },
-  {
-   "at": "2026-12-10T14:18:08.686636+00:00",
-   "keys": [
-    "deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
-    "title:alphafold kinome mapping the internal wiring of the cell"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-10T15:18:15.886116+00:00",
    "keys": [
     "hyperknot.com/blog/github-sponsors-fee-bug",
@@ -214,6 +198,14 @@
     "title:2 unstoppable ai stocks to buy after the nasdaq correction"
    ],
    "strength": 3
+  },
+  {
+   "at": "2026-12-11T14:18:12.474517+00:00",
+   "keys": [
+    "impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+    "title:anthropic ceo dario amodei wants to destroy open llms through the trace act"
+   ],
+   "strength": 5
   }
  ],
  "undated": {
