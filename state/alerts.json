@@ -193,6 +193,14 @@
     "title:deepseek reportedly seeks a 250b valuation in a shanghai ipo"
    ],
    "strength": 3
+  },
+  {
+   "at": "2026-12-11T01:18:19.062881+00:00",
+   "keys": [
+    "anthropic.com/news/risk-report-updates",
+    "title:we re publishing two updates to our august 2026 risk report on catastrophic risk from misalignment and from automated ai research and development"
+   ],
+   "strength": 1
   }
  ],
  "undated": {
@@ -204,7 +212,6 @@
   "https://www.anthropic.com/news/genesis-mission-commitment": "2026-10-16T05:13:46.112322+00:00",
   "https://www.anthropic.com/news/anthropic-cyber-mission": "2026-10-16T05:13:46.112322+00:00",
   "https://www.anthropic.com/news/claude-frontier-academy": "2026-10-16T05:13:46.112322+00:00",
-  "https://www.anthropic.com/news/barclays-scales-claude": "2026-10-16T05:13:46.112322+00:00",
   "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/": "2026-10-16T05:13:46.112322+00:00",
   "https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/": "2026-10-16T05:13:46.112322+00:00",
   "https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/": "2026-10-16T05:13:46.112322+00:00",
@@ -231,7 +238,8 @@
   "https://www.anthropic.com/news/anthropic-prices-initial-public-offering": "2026-11-19T00:18:12.862202+00:00",
   "https://www.anthropic.com/news/ipo-close": "2026-11-20T13:18:15.121083+00:00",
   "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": "2026-12-03T04:18:10.946796+00:00",
-  "https://www.anthropic.com/news/joint-statement-cryptography": "2026-12-05T18:18:11.532665+00:00"
+  "https://www.anthropic.com/news/joint-statement-cryptography": "2026-12-05T18:18:11.532665+00:00",
+  "https://www.anthropic.com/news/risk-report-updates": "2026-12-11T01:18:19.062881+00:00"
  },
  "primed": true
 }
