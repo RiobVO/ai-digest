@@ -30,22 +30,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-10T23:18:16.592907+00:00",
-   "keys": [
-    "blog.rongarret.info/2026/12/worst-car-rental-ever.html",
-    "title:worst car rental ever"
-   ],
-   "strength": 4
-  },
-  {
-   "at": "2026-12-10T23:18:16.592907+00:00",
-   "keys": [
-    "maccus.fr/en/deepseek-ipo-250-billion",
-    "title:deepseek reportedly seeks a 250b valuation in a shanghai ipo"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-11T01:18:19.062881+00:00",
    "keys": [
     "anthropic.com/news/risk-report-updates",
