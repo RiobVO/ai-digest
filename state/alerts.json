@@ -30,22 +30,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-11T18:18:20.077696+00:00",
-   "keys": [
-    "impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-    "title:dario amodei wants to destroy open llms through the trace act"
-   ],
-   "strength": 14
-  },
-  {
-   "at": "2026-12-11T19:18:09.979269+00:00",
-   "keys": [
-    "blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act",
-    "title:stop the stop csam act"
-   ],
-   "strength": 6
-  },
-  {
    "at": "2026-12-11T23:18:09.224088+00:00",
    "keys": [
     "blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process",
