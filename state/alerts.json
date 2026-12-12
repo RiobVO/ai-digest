@@ -30,14 +30,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-11T15:18:22.423151+00:00",
-   "keys": [
-    "deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-    "title:easing power grid congestion"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-11T18:18:20.077696+00:00",
    "keys": [
     "impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
