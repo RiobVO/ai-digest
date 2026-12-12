@@ -1,15 +1,6 @@
 {
  "sent": [
   {
-   "at": "2026-12-09T22:18:13.200835+00:00",
-   "day": "2026-12-10",
-   "title": "ИИ нашёл слабости в шифровании интернета, NSA советует срочно менять криптографию",
-   "keys": [
-    "soghoian.net/blog/internet-needs-new-locks",
-    "title:the internet needs new locks don t let nsa pick them"
-   ]
-  },
-  {
    "at": "2026-12-10T15:18:15.886116+00:00",
    "day": "2026-12-10",
    "title": "Cloudflare выключит DNS 1.1.1.1 в Бельгии из-за судебного решения о пиратстве",
@@ -46,6 +37,14 @@
     "title:why amd could be a top ai stock for 2027"
    ],
    "strength": 3
+  },
+  {
+   "at": "2026-12-12T23:18:08.281651+00:00",
+   "keys": [
+    "github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+    "title:the abc conjecture pdf"
+   ],
+   "strength": 4
   }
  ],
  "undated": {
