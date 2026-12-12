@@ -30,14 +30,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-11T01:18:19.062881+00:00",
-   "keys": [
-    "anthropic.com/news/risk-report-updates",
-    "title:we re publishing two updates to our august 2026 risk report on catastrophic risk from misalignment and from automated ai research and development"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-11T08:18:09.785554+00:00",
    "keys": [
     "news.google.com/rss/articles/CBMikgFBVV95cUxNU2dITE9ody1vbHNWYkxzd25MRHlsSkttcTFhTGdsQ19nN0dEdTdMVEllbFBhLVNZY1pnZUF5cDB6aFF3M0pMaWUzOUhib2t4NlY3QjdZSFVaWlJOZ2pkU2hWbjcxRVNjeUVINnVydjJheFk5cEIzdHRvdEdIa1kwd05WY2dsUWZqQTJJaV9aY09lZw?oc=5",
