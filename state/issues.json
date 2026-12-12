@@ -1,5 +1,52 @@
 [
  {
+  "date": "2026-12-12",
+  "headline": "GPT-6.3 Astra от OpenAI, ИИ-атаки на госсектор и дыры в IIS",
+  "page": "2026-12-12.html",
+  "entries": [
+   {
+    "id": "20261212-0",
+    "title": "OpenAI выкатила GPT-6.3 Astra: модель сама понимает видео и звук",
+    "section": "model",
+    "source": "openai",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "story": "s454"
+   },
+   {
+    "id": "20261212-1",
+    "title": "Anthropic: внутренняя Model 7 перешла порог риска, следующий флагман отложили",
+    "section": "model",
+    "source": "the_decoder",
+    "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+    "story": "s455"
+   },
+   {
+    "id": "20261212-2",
+    "title": "Мэриленд объявил ЧП из-за атак на систему пособий по безработице",
+    "section": "security",
+    "source": "the_record",
+    "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
+    "story": "s426"
+   },
+   {
+    "id": "20261212-3",
+    "title": "Microsoft выпустила внеплановый патч для второй атакуемой дыры в IIS",
+    "section": "security",
+    "source": "the_register",
+    "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
+    "story": "s449"
+   },
+   {
+    "id": "20261212-4",
+    "title": "GitHub подтвердила: из 4300 внутренних репозиториев утекли данные клиентов",
+    "section": "security",
+    "source": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+    "story": "s456"
+   }
+  ]
+ },
+ {
   "date": "2026-12-11",
   "headline": "Атаки на IIS и FortiGate, Claude Duet без очереди",
   "page": "2026-12-11.html",
