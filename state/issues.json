@@ -1,5 +1,60 @@
 [
  {
+  "date": "2026-12-13",
+  "headline": "ИИ-атаки на госсистемы и взломы; OpenAI",
+  "page": "2026-12-13.html",
+  "entries": [
+   {
+    "id": "20261213-0",
+    "title": "ИИ-атаки задели системы пособий по безработице минимум в 17 штатах США",
+    "section": "security",
+    "source": "Fortune",
+    "url": "https://fortune.com/2026/12/12/ai-cyberattacks-unemployment-systems-17-states-artex/",
+    "story": "s426"
+   },
+   {
+    "id": "20261213-1",
+    "title": "Хакеры NemesIIS натравили ИИ-фреймворк ARTEX на ключи ASP.NET",
+    "section": "security",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+    "story": "s449"
+   },
+   {
+    "id": "20261213-2",
+    "title": "Codex теперь доводит длинные задачи сам: Persistent Mode для GPT-6.3 Astra",
+    "section": "product",
+    "source": "the_decoder",
+    "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+    "story": "s454"
+   },
+   {
+    "id": "20261213-3",
+    "title": "OpenAI в ноябре пропустила почти все квартальные цели",
+    "section": "business",
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "story": "s457"
+   },
+   {
+    "id": "20261213-4",
+    "title": "HashiCorp подтвердила: взлом HCP Terraform задел часть клиентов",
+    "section": "security",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+    "story": "s445"
+   },
+   {
+    "id": "20261213-5",
+    "title": "Откуда в LLM взялись нынешние архитектурные детали и как они ходили между США и Китаем",
+    "section": "voices",
+    "source": "sebastian_raschka",
+    "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+    "story": ""
+   }
+  ]
+ },
+ {
   "date": "2026-12-12",
   "headline": "GPT-6.3 Astra от OpenAI, ИИ-атаки на госсектор и дыры в IIS",
   "page": "2026-12-12.html",
