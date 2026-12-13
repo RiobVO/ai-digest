@@ -21,16 +21,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-12T14:18:17.651880+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMidEFVX3lxTFBNYUZMZ19QVENwcG1yYXVxU3ZzeUZ2UG52THBFSWxldFY5bkxrZ29EYkZWZnhSUTAzN3BZOEZ2LXlmY1JSb1h4NFJrLXZBbWJuRDdvSXRSYWNaTFZwSWF1bEJyMEs0dGRlUkJ4WVR1QWpxZGF0?oc=5",
-    "news.google.com/rss/articles/CBMiiAFBVV95cUxQaGhNS0lHcHNiOHNDbTlVTHlLLTFQQUMxUGhsZFMxVjc3akZaVWVMaXEwWlFiYzRMejBsZzhtNGpRUDZLTnVLd1I3eXpaQTJGd21JcndJVTZUTThLZzdQbHFFRkU3SG85cGViOEpUTEluRGE1RmNxdmRwdXdNMlZDWU5JbGJHWG5k?oc=5",
-    "news.google.com/rss/articles/CBMijAFBVV95cUxPQkJnQmo2MHB0QzZSLVdHOEwxT2hMa3VsQUpKQmFINHE5U1pLNWtTZDZZRTJVdzVOR1BNR1pNMVFtNG5tQmZFWjlHYjRQTFVKdmpZTFE4M2dsQXNMZlBfcmpUZ0g5ZHliZ3ZCN3NKV3hadDhpNWZnVlZiN3Brek9XU0t5T1luQlJCcmZUUg?oc=5",
-    "title:why amd could be a top ai stock for 2027"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-12T23:18:08.281651+00:00",
    "keys": [
     "github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
