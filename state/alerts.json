@@ -1,15 +1,6 @@
 {
  "sent": [
   {
-   "at": "2026-12-10T15:18:15.886116+00:00",
-   "day": "2026-12-10",
-   "title": "Cloudflare выключит DNS 1.1.1.1 в Бельгии из-за судебного решения о пиратстве",
-   "keys": [
-    "blog.cloudflare.com/1111-withdrawal-from-belgium",
-    "title:cloudflare says it will halt its 1 1 1 1 public dns resolver for all ip addresses geolocated to belgium on january 2 to avoid 100k daily noncompliance fines cloudflare"
-   ]
-  },
-  {
    "at": "2026-12-11T20:18:10.747660+00:00",
    "day": "2026-12-12",
    "title": "OpenAI выпустила GPT-6.3 Astra, свою новую флагманскую модель",
