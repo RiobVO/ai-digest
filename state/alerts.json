@@ -12,16 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-13T22:18:14.478283+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMijgFBVV95cUxNMTAxakVJenk1bmFwa05ELU5tb3BjVVU4Y3lyY1lQUVRoWDZTaVhMUld2Z0lKREhaV21wZUd4bzR0Mnh3TFVrazloRHFpSUVqYXEzd1FmUWdXalJFVDZVRlBHWHlyZWNsSEp4VDBGWnZ0ZkJwcEZVMTlGV3dlQ3NObWplVWswZFRQQy1TVWx3?oc=5",
-    "news.google.com/rss/articles/CBMijgFBVV95cUxNcXlGTktVdlhwQjdrQXZCeWx0SElLT2pndW5NdWhHay1xQi1vVzd4MzJEWnBlYklnUHczQXRrQklqWnoxUnczMlE5WHZxajU4akhDdVhEYWxaYUdIcTk3WTZHTk15QlpTbTN3N0puNVE3aF9WV1lTaXBIYTVFNXVYWVlVUzZ3WWNWNlQ4d2RB?oc=5",
-    "news.google.com/rss/articles/CBMiqgFBVV95cUxORG9ocGpabGFrNGluTFotdWNNczYwbUd5YnZxeUJqVEJDczdBczluSXlKSGwwbDIzUnJzdVZ3ckVMSjkyQmVMeGk1cjNLb3lXejlLOFM3dkpKemJ0ZWJRSW9fM19PeDI1SzhFOVNNX3kzdlE0UWUtaGc1V1lsbVRnUUxySXNJeEtFNTVNVV9BUkFRNjdsTjBlQVQ4SDNZNjgyRlRLQ1ZSSUlhUQ?oc=5",
-    "title:if a crash hits in 2027 these 2 ai stocks are the first i d buy"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-14T00:18:10.252558+00:00",
    "keys": [
     "sid.ai/research/llm-output-vs-human-text",
@@ -100,14 +90,6 @@
   {
    "at": "2026-12-14T21:18:13.443072+00:00",
    "keys": [
-    "arm.jonpalmisc.com?date=20261214",
-    "title:permission received from arm to keep running this site"
-   ],
-   "strength": 4
-  },
-  {
-   "at": "2026-12-14T21:18:13.443072+00:00",
-   "keys": [
     "openai.com/index/meet-skydive",
     "title:meet skydive"
    ],
@@ -134,6 +116,32 @@
    "keys": [
     "gemini.google/overview/agent",
     "title:gemini agent"
+   ],
+   "strength": 3
+  },
+  {
+   "at": "2026-12-14T23:18:13.092170+00:00",
+   "keys": [
+    "bloomberg.com/news/videos/2026-12-14/zscaler-ceo-chaudhry-on-crowdstrike-deal-video",
+    "title:zscaler ceo chaudhry on crowdstrike deal"
+   ],
+   "strength": 1
+  },
+  {
+   "at": "2026-12-14T23:18:13.092170+00:00",
+   "keys": [
+    "arm.jonpalmisc.com?date=20261214",
+    "title:permission received from arm to keep running this site"
+   ],
+   "strength": 6
+  },
+  {
+   "at": "2026-12-14T23:18:13.092170+00:00",
+   "keys": [
+    "news.google.com/rss/articles/CBMiqwFBVV95cUxNNG9Kc2ZvcE5QTUVUZko0VVBNcW9LeTR2aFlmOTNkOFZhcmtDUHV1WVRnRU1BblNJaDNPR2VsSEpCUnFCeWNTUHYyb1BlVEE0cU9sWENEdlItWXE4RWlESW5zZGtucjlBNW9rNkljYUY3bnpMSGYtckF3VENLdC0xTUplZlhSTFYtZW9jNUYzVU1rV1BmMDhxMjgtSjQtSVl1R2RQdjVjUXlPNlU?oc=5",
+    "news.google.com/rss/articles/CBMirwFBVV95cUxNTHhKcFhYWVQ1N2ZNQXZmdEM1NDcwR0NWaTdsenF0enRrdmlwYTFHS1VrU0xGaGFoTnpWRUVnTU1XdXRhRDRwQkxKM3VuTlhlVHZoc1J3M2JGS0Z6YWpVQXRjQk5nNUZ5RzJGSF9raUNNYm4wazlxcmJTZVZfMjZycHE3QXZoMjhSa3I2WjFMZEt1QUFsQkwtbDNvTkRfLWxzMHZmSllIdWo0d2ppOVZN?oc=5",
+    "news.google.com/rss/articles/CBMiwgFBVV95cUxNcWVrNE5TaTJYMndBTEVUeVFHMjNzSHFnaXZTdlpIbjZKWFpIWG9ZNnVGcFF6TFUzV0JrZ1FqMmlCenp5TzdRVkNkS1ZsQVhRRGJ2LWpxVTJzVEd1YnF1SElxanhnaGtwRTZhZWk2MWllNkc1Tm9TRHd4VVpSUXI4T0YxdkVHMWctOHRvUVJQR2EwXzhieGlUQXVuejVPN05sMXpNTGFOMDl5bVlTNFlVT19NeDBDNjhoOVFaV2tTOHdwZw?oc=5",
+    "title:taiwan semiconductor manufacturing vs asml which ai stock will outperform in 2027"
    ],
    "strength": 3
   }
