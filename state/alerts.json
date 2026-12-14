@@ -79,20 +79,36 @@
    "strength": 3
   },
   {
-   "at": "2026-12-14T16:18:12.377071+00:00",
+   "at": "2026-12-14T17:18:13.671856+00:00",
    "keys": [
     "tadhglewis.dev/github-sponsors-not-paid",
     "title:github sponsors is still not paying thousands of dollars to open source devs"
    ],
-   "strength": 10
+   "strength": 12
   },
   {
-   "at": "2026-12-14T16:18:12.377071+00:00",
+   "at": "2026-12-14T17:18:13.671856+00:00",
+   "keys": [
+    "openai.com/index/norad-tracks-santa-2026",
+    "title:openai and norad bring more holiday magic to norad tracks santa"
+   ],
+   "strength": 1
+  },
+  {
+   "at": "2026-12-14T17:18:13.671856+00:00",
+   "keys": [
+    "blogs.nvidia.com/blog/investing-when-models-keep-getting-better",
+    "title:what should companies invest in when ai models keep getting better"
+   ],
+   "strength": 1
+  },
+  {
+   "at": "2026-12-14T17:18:13.671856+00:00",
    "keys": [
     "api-docs.deepseek.com/zh-cn/updates",
     "title:deepseek v4 1 flash 1214"
    ],
-   "strength": 9
+   "strength": 11
   }
  ],
  "undated": {
