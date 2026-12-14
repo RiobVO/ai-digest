@@ -1,15 +1,5 @@
 {
- "sent": [
-  {
-   "at": "2026-12-11T20:18:10.747660+00:00",
-   "day": "2026-12-12",
-   "title": "OpenAI выпустила GPT-6.3 Astra, свою новую флагманскую модель",
-   "keys": [
-    "openai.com/index/introducing-gpt-6-3-astra",
-    "title:introducing gpt 6 3 astra"
-   ]
-  }
- ],
+ "sent": [],
  "rejected": [
   {
    "at": "2026-12-13T22:18:14.478283+00:00",
@@ -96,6 +86,14 @@
     "title:ask hn how do you deal with ai anxiety"
    ],
    "strength": 3
+  },
+  {
+   "at": "2026-12-14T20:18:13.898076+00:00",
+   "keys": [
+    "openai.com/index/meet-skydive",
+    "title:meet skydive"
+   ],
+   "strength": 4
   }
  ],
  "undated": {
