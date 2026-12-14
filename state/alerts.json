@@ -1,5 +1,15 @@
 {
- "sent": [],
+ "sent": [
+  {
+   "at": "2026-12-14T22:18:13.965219+00:00",
+   "day": "2026-12-15",
+   "title": "OpenAI дала ChatGPT на Mac управлять компьютером в реальном времени",
+   "keys": [
+    "openai.com/index/meet-skydive",
+    "title:meet skydive"
+   ]
+  }
+ ],
  "rejected": [
   {
    "at": "2026-12-13T22:18:14.478283+00:00",
@@ -102,6 +112,30 @@
     "title:meet skydive"
    ],
    "strength": 6
+  },
+  {
+   "at": "2026-12-14T22:18:13.965219+00:00",
+   "keys": [
+    "osaidefense.org/campaigns/stop-the-trace-act",
+    "title:tell congress no id checks for open models"
+   ],
+   "strength": 3
+  },
+  {
+   "at": "2026-12-14T22:18:13.965219+00:00",
+   "keys": [
+    "openai.com/index/is-insurance-the-answer",
+    "title:is insurance the answer"
+   ],
+   "strength": 1
+  },
+  {
+   "at": "2026-12-14T22:18:13.965219+00:00",
+   "keys": [
+    "gemini.google/overview/agent",
+    "title:gemini agent"
+   ],
+   "strength": 3
   }
  ],
  "undated": {
