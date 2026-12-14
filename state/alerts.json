@@ -12,16 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-13T08:18:13.630202+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMi0gFBVV95cUxPVjBxcUk5MnVENTBOSkFxSTJUb1llXzhzbWtUVExKNkduRVhLUmNaN2F3WVZxQXpyeWZUT2RaZVdoWE4wMnJ0SmF4SDYtaDQyRThVeTB4YUxxVldULW9fV25QSlo3MEY3c18zSVlvU0VnTDdzdEFFSGdvcDNzZThDZ3J5T3h4ekMyR00tTkdhclotWWVUcTRzQ05Ua2F2YnVFTEJfWTNoNWNYVG9waDFFOVZFTk5vOTJGOVpHLUw0dlFBb20yWFh1c2lSckdhbXRwV0E?oc=5",
-    "news.google.com/rss/articles/CBMiiwJBVV95cUxQRUM4S0JTeVpZbHFkZWYwaW5PWUVESk0wWUJLWHpwWU8weEFMYmFGVlVOdFYyMUViNlprTmczRThvYmNHR1FzcHMyZEczRE9PVkpzdkdoYVhvN3dDbm94cmpaRzdPYmc3UEdrQXNocFExWm9yQmtYTW9nSWs4elN0ZUlBWXhMOEZkUEtiYTRGWXVxVFhnUFRZZFI0LXZHTUZoMXlCVmRIMUZBTV9LRGNxd3prZlJWbXRiODRsNnZ4OUM2S0xqX0dmZlpvX2tiM0J4WFFtT0NLWlVGODE4UzlmNHNfcF9TM0lLMWg1bTFlTnJUcVVaUlJGVUplU1AtQ1lKR0xXSUE0b0hfbmc?oc=5",
-    "news.google.com/rss/articles/CBMipgFBVV95cUxPcVlnNEY3TTM2NVg1dzFZMFMwNmwzZGlsTEVCaWtVSXY0dmp3eldHVXY0Q2dEbnZScWJsMWVuVlVhVkY4cW9UUlhTT25RTGE0WG5jMmNZazBSOFFZTFNhd0tDNUlndnhIaURneUhFeW9ZQXBMVEVhUE5KbTN1YzZHbTQ3UzVKR3VJSnVWVVFSN2R0UVZKM0xHdDllV2NOd29NM0sxaHBR?oc=5",
-    "title:spacex anthropic or nvidia which is the best artificial intelligence ai stock to buy for 2027"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-13T09:18:12.537407+00:00",
    "keys": [
     "bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
@@ -85,6 +75,16 @@
    "keys": [
     "kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
     "title:young viewers are losing interest in ai made content"
+   ],
+   "strength": 3
+  },
+  {
+   "at": "2026-12-14T08:18:15.035972+00:00",
+   "keys": [
+    "news.google.com/rss/articles/CBMieEFVX3lxTFBKNGZDUHZadVhIX1k0N1VfWlBUdEIyUDRlUFM2NlZiWjlBY29PT3U5QkdRQjJwQTdOX01zeWc2UDk3TlRTZFZ2dGJfdkhoLVdpSkl6a0xGdmgxbkRaQ3pEZWhZSVdjX1B3YTdpdnZGTWNwOUZCOVFXXw?oc=5",
+    "news.google.com/rss/articles/CBMiggJBVV95cUxPd2lzMURpd2U1ZnNrTTBEUHZMNlN3QmoxWm1TeTVBOW5IcDN4eE9hc0FkbF9tTjJTQlY5NUpFazFGMVA1Rk5UVGRHcVJZWV9VUEY4c3RWOGZDNnpHZUdvbGRiaDROLXdiVVdfdklEcG9FQ2lRMXZQOFFXSWJzRmhUUjVCd2lWZHZmUmhDeFZyQVRhVjNUenFvbG1iM3dYZ0FsT0g4ZjZFT21taC1BeVpaMjE0RUVDZzBCU2d3VXVEYWMwODJCSFhxbThidXhYeGxWTktFbVRqNHUydDMzWVdWZnVOMEp0UFZINUdNakxoT1RteUl6c2JxOWNHYVZWN01yeGc?oc=5",
+    "news.google.com/rss/articles/CBMixwFBVV95cUxQM3RYVl9KbWVWc095ODNZdnNLYUNsSEFNb0Z2Y0FxQnNCektzSjNWUldpUVJzdnRqUURLOW9wZE9KMDh0N09mNkpPYU5yWU83NERYcHk4VEhaU19FRmRiaFZSSUxxTEdGWDYwR3dCNTZTY0ZVM3B2dG9mN1F6WEVSSDI3MzVPZjJ1NGtrQktYZjFSaHYweVp5SWpiOEptR2ZjWGlHcnVsWTFYbi1mQ1Y1Z0NqNFZhUlBQWTR6aG5YenVqOFItZUxN?oc=5",
+    "title:south korea to launch free homegrown ai service in challenge to foreign rivals"
    ],
    "strength": 3
   }
