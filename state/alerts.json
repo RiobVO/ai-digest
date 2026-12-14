@@ -88,12 +88,20 @@
    "strength": 3
   },
   {
-   "at": "2026-12-14T20:18:13.898076+00:00",
+   "at": "2026-12-14T21:18:13.443072+00:00",
+   "keys": [
+    "arm.jonpalmisc.com?date=20261214",
+    "title:permission received from arm to keep running this site"
+   ],
+   "strength": 4
+  },
+  {
+   "at": "2026-12-14T21:18:13.443072+00:00",
    "keys": [
     "openai.com/index/meet-skydive",
     "title:meet skydive"
    ],
-   "strength": 4
+   "strength": 6
   }
  ],
  "undated": {
