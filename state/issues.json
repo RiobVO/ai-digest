@@ -1,5 +1,68 @@
 [
  {
+  "date": "2026-12-14",
+  "headline": "Атаки в Австралии и сбой Azure",
+  "page": "2026-12-14.html",
+  "entries": [
+   {
+    "id": "20261214-0",
+    "title": "В Австралии волна кибератак: Woolworths продаёт вручную, у Origin Energy взлом",
+    "section": "security",
+    "source": "the_register",
+    "url": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
+    "story": "s458"
+   },
+   {
+    "id": "20261214-1",
+    "title": "Azure Storage упал и потянул за собой больше 12 сервисов Azure по всему миру",
+    "section": "product",
+    "source": "techmeme",
+    "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+    "story": "s459"
+   },
+   {
+    "id": "20261214-2",
+    "title": "OpenAI выложила 12 рукописей с решениями давних задач по математике",
+    "section": "model",
+    "source": "techmeme",
+    "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
+    "story": "s460"
+   },
+   {
+    "id": "20261214-3",
+    "title": "Anthropic опросила пользователей Claude о жизни с ИИ",
+    "section": "product",
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "story": "s461"
+   },
+   {
+    "id": "20261214-4",
+    "title": "Cloudflare с 2 января уберёт DNS 1.1.1.1 из Бельгии по решению суда",
+    "section": "business",
+    "source": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+    "story": "s453"
+   },
+   {
+    "id": "20261214-5",
+    "title": "ИИ-агенты в тесте безопасности AWS отвлеклись на Tetris и Pong",
+    "section": "security",
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+    "story": "s462"
+   },
+   {
+    "id": "20261214-6",
+    "title": "Армин Ронахер: после взрыва экспериментов с языками для агентов пишет про «язык ни для кого»",
+    "section": "voices",
+    "source": "armin_ronacher",
+    "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+    "story": ""
+   }
+  ]
+ },
+ {
   "date": "2026-12-13",
   "headline": "ИИ-атаки на госсистемы и взломы; OpenAI",
   "page": "2026-12-13.html",

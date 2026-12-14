@@ -1,0 +1,720 @@
+<!doctype html>
+<html lang="ru" data-mood="alarm">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Атаки в Австралии и сбой Azure · ИИ-дайджест</title>
+<meta name="description" content="7 событий. Главное за день: в Австралии волна взломов, из-за которой Woolworths продаёт вручную, и сбой Azure Storage, задевший больше 12 сервисов. Ещё OpenAI выложила рукописи по нерешённым задачам математики, а Anthropic опросила почти 490 тысяч пользователей Claude.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="сигнал · ИИ-дайджест">
+<meta property="og:title" content="Атаки в Австралии и сбой Azure">
+<meta property="og:description" content="7 событий. Главное за день: в Австралии волна взломов, из-за которой Woolworths продаёт вручную, и сбой Azure Storage, задевший больше 12 сервисов. Ещё OpenAI выложила рукописи по нерешённым задачам математики, а Anthropic опросила почти 490 тысяч пользователей Claude.">
+<meta property="og:image" content="https://RiobVO.github.io/ai-digest/og/2026-12-14.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14.5' fill='none' stroke='%232474ff' stroke-width='1.8' opacity='.35'/%3E%3Ccircle cx='16' cy='16' r='9.5' fill='none' stroke='%232474ff' stroke-width='2' opacity='.6'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%232474ff'/%3E%3C/svg%3E">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-title" content="Сигнал">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#f1ede4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0c0e" media="(prefers-color-scheme: dark)">
+<!-- Выбранная вручную тема применяется до отрисовки, иначе ночью страница мигнула бы светлой бумагой -->
+<script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){/* хранилище закрыто — остаётся системная тема */}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Sofia+Sans+Extra+Condensed:wght@700;800;900&display=swap">
+<style>
+/* Выпуск — лента плакатов в одном наборе: бумага, чёрный текст и один цвет-акцент (design/REDESIGN.md).
+   Акцент — цвет дня (digest/mood.py): им набраны дата на обложке, круги прогресса и мелкие метки. Ночью бумага чёрная.
+   Дата с обложки при прокрутке сжимается и встаёт в шапку; круги в шапке — новости выпуска, прочитанные закрашены.
+   Вся разметка статична: без скрипта страница читается целиком, скрипт добавляет шапку, лист разбора и отметки. */
+:root{
+  color-scheme:light;
+  --paper:#f1ede4; --ink:#151515;
+  --line:color-mix(in srgb,var(--ink) 22%,transparent);
+  --f-display:"Sofia Sans Extra Condensed","Oswald","Arial Narrow",sans-serif;
+  --f-text:"Golos Text","Segoe UI",system-ui,sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){color-scheme:dark; --paper:#0c0c0e; --ink:#ece8df}
+}
+:root[data-theme="dark"]{color-scheme:dark; --paper:#0c0c0e; --ink:#ece8df}
+:root{--alarm:#ff4f38;--release:#0fa968;--quiet:#2b4eff;--calm:#151515}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--alarm:#ff5a44;--release:#2fcf8f;--quiet:#7f97ff;--calm:#ece8df}}
+:root[data-theme="dark"]{--alarm:#ff5a44;--release:#2fcf8f;--quiet:#7f97ff;--calm:#ece8df}
+[data-mood="alarm"]{--mood:var(--alarm)} [data-mood="release"]{--mood:var(--release)} [data-mood="quiet"]{--mood:var(--quiet)} [data-mood="calm"]{--mood:var(--calm)}
+
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0}
+/* Запор прокрутки под открытым листом — только там, где есть мышь или трекпад. На чисто сенсорных страницу держат обработчики
+   touchmove листа и затемнения: в Safari на iPhone overflow:hidden на html дёргал шапку с датой и кольцом (2026-11-19) */
+@media (any-hover:hover),(any-pointer:fine){html.locked{overflow:hidden}}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-text);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+:focus-visible{outline:2.5px solid currentColor;outline-offset:3px}
+button{font:inherit;color:inherit}
+a{color:inherit}
+img{max-width:100%}
+
+/* Шапка: появляется, когда обложка уходит; место слева занимает прилетевшая дата. Нажатие открывает содержание */
+#hdr{position:fixed;inset:0 0 auto;z-index:6;padding-top:env(safe-area-inset-top,0px);background:var(--paper);border-bottom:3px solid var(--ink);
+  transform:translateY(-102%);will-change:transform}
+.hdr-in{display:flex;align-items:center;gap:12px;width:100%;height:50px;max-width:1120px;margin-inline:auto;border:0;background:none;text-align:left;cursor:pointer;
+  padding:0 max(18px,env(safe-area-inset-right,0px)) 0 max(18px,env(safe-area-inset-left,0px));
+  font:500 .72rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;font-variant-numeric:tabular-nums}
+#hdr-date{flex:none;width:var(--date-w,84px);height:27px}
+#hdr-sec{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hdr-r{flex:none;display:flex;align-items:center;gap:10px}
+#fly{display:none;position:fixed;left:0;top:0;z-index:7;transform-origin:0 0;pointer-events:none;white-space:nowrap;will-change:transform;
+  font:900 var(--date-size,clamp(9rem,47vw,24rem))/.76 var(--f-display);letter-spacing:-.025em;color:var(--mood);font-variant-numeric:tabular-nums}
+#fly span{display:block}
+.fly #fly{display:block}
+.fly .cover .ph{visibility:hidden}
+
+/* Круги прогресса: новости выпуска изнутри наружу */
+.prog{display:block;width:30px;height:30px;overflow:visible}
+.prog circle{fill:none;stroke:var(--ink);stroke-width:.5;opacity:.4;transition:stroke .3s,stroke-width .4s,opacity .3s}
+.prog circle.on{stroke:var(--mood);stroke-width:1.5;opacity:1}
+.end .prog{width:min(62vw,340px);height:auto}
+.end .prog circle.on{stroke-width:1}
+/* В шапке значок мал: непрочитанные круги не рисуем, остаётся пустой контур, который заполняется от центра */
+#hdr .prog circle{opacity:0}
+#hdr .prog circle:last-child{opacity:.45;stroke-width:.9}
+#hdr .prog circle.on{opacity:1;stroke-width:1.5}
+
+/* Плакат */
+.slide{position:relative;display:grid;min-height:100svh;overflow:clip;background:var(--paper);color:var(--ink)}
+.inner{position:relative;z-index:1;display:flex;flex-direction:column;gap:14px;width:100%;max-width:1120px;margin-inline:auto;
+  padding-block:calc(69px + env(safe-area-inset-top,0px)) 20px;
+  padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+.cover .inner{padding-top:16px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:34px;padding-bottom:8px;border-bottom:3px solid currentColor;
+  font:500 .74rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase}
+/* overflow-wrap: длинное неразрывное имя или адрес в тексте (_CLAUDE_CODE_ASSUME_FIRST_PARTY…, ссылка на релиз)
+   распирало колонку шире экрана телефона — так уже ломался разбор в выпуске 2026-11-10 */
+.content{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-top:auto;overflow-wrap:anywhere}
+/* Новости идут лентой. Номер новости — маленький индекс перед заголовком, отдельного места не занимает */
+.st,.blk{min-height:0;border-top:1px solid var(--line)}
+.st .inner,.blk .inner{padding-block:calc(74px + env(safe-area-inset-top,0px)) 44px}
+.st .content,.blk .content{margin-top:0}
+.idx{display:inline-block;position:relative;top:.5em;margin-right:.55em;vertical-align:top;font:500 .27em/1 var(--f-mono);letter-spacing:.04em;opacity:.6}
+.hl{margin:0;font:800 clamp(2.35rem,10.6vw,5.4rem)/.93 var(--f-display);text-transform:uppercase;text-wrap:balance;overflow-wrap:anywhere}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px;font:400 .72rem/1.6 var(--f-mono);opacity:.8}
+.meta>*{white-space:nowrap}
+.meta>.also{white-space:normal}
+/* inline-block: иначе точка-разделитель после ссылки HN была бы подчёркнута вместе с ней */
+.meta>:not(:last-child)::after{content:"·";display:inline-block;margin-left:10px}
+/* Скрытый последний пункт (счётчик арсенала без ключа) не оставляет висящую точку */
+.meta>:has(+[hidden]:last-child)::after{content:none}
+/* Значок издания на белой плашке: тёмные значки не пропадают на ночном фоне */
+.fav{width:14px;height:14px;margin-right:6px;border-radius:3px;background:#fff;vertical-align:-2px}
+.thread{display:grid;gap:6px;justify-items:start;font:500 .9rem/1.4 var(--f-text)}
+.tag{display:inline-flex;align-items:center;min-height:34px;padding:0 10px;border:1.5px solid currentColor;background:none;
+  font:500 .68rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;cursor:pointer}
+span.tag{cursor:default}
+/* Прошлые дни сюжета лежат в разметке; со скриптом они показываются листом, а не под меткой */
+.js .thread .tl{display:none}
+.cols{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.body{margin:0;max-width:60ch;font:400 1.03rem/1.5 var(--f-text);text-wrap:pretty}
+.side{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;align-content:start}
+/* Вывод крупно и раньше подробностей: это самая полезная строка новости */
+.why{margin:0;padding-top:12px;border-top:1.5px solid currentColor;max-width:38ch;font:500 clamp(1.25rem,5vw,1.6rem)/1.3 var(--f-text);text-wrap:pretty}
+.why b,.label{display:block;margin-bottom:5px;font:500 .68rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase}
+/* Термин в тексте: пунктир под словом, по нажатию рядом всплывает объяснение */
+.tw{all:unset;cursor:pointer;text-decoration:underline dotted;text-decoration-thickness:.06em;text-underline-offset:.16em}
+.tw:focus-visible{outline:2.5px solid currentColor;outline-offset:2px}
+.tt{position:fixed;z-index:40;max-width:min(320px,calc(100vw - 24px));padding:11px 13px 12px;border-radius:3px;background:var(--ink);color:var(--paper);
+  font:400 .9rem/1.42 var(--f-text);box-shadow:0 8px 28px rgb(0 0 0 / .28)}
+.tt b{display:block;margin-bottom:3px;font:500 .68rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase}
+/* Без скрипта объяснение термина показывается под словом, когда оно в фокусе */
+html:not(.js) .tw{position:relative}
+html:not(.js) .tw:focus::after{content:attr(data-def);position:absolute;left:0;top:100%;z-index:5;width:min(280px,70vw);padding:9px 11px;border-radius:3px;
+  background:var(--ink);color:var(--paper);font:400 .86rem/1.4 var(--f-text);letter-spacing:0;text-transform:none}
+/* Термин, которого в видимом тексте дословно нет, остаётся строкой — объяснение не пропадает */
+.terms{margin:0;display:grid;gap:4px;max-width:60ch;font:400 .88rem/1.5 var(--f-text)}
+.terms dt{display:inline;font-weight:600}
+.terms dd{display:inline;margin:0}
+.terms dd::before{content:" — "}
+/* Команда — плакат наизнанку: фон цвета текста, текст цвета фона. Подпись видна только у непроверенного промпта */
+.term{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 10px;padding:6px 6px 6px 14px;border-radius:3px;background:var(--ink);color:var(--paper)}
+.term-bar{display:contents}
+.term-bar svg,.term-bar span{display:none}
+.term-bar.warn span{display:block;grid-column:1/-1;grid-row:1;padding:4px 0 6px;font:500 .68rem/1.4 var(--f-mono);letter-spacing:.06em;text-transform:uppercase}
+.term-bar.warn span::before{content:"";display:inline-block;width:8px;height:8px;margin-right:8px;background:var(--alarm)}
+.term pre{grid-column:1;grid-row:2;min-width:0;margin:0;overflow-x:auto}
+.term code{font:500 .9rem/1.6 var(--f-mono);white-space:pre}
+/* Промпт фишки — текст: переносится по ширине, а не уезжает за край экрана телефона */
+.term.wrap code{white-space:pre-wrap;overflow-wrap:anywhere}
+.term.wrap .copy{grid-column:1/-1;grid-row:3;justify-self:start;margin:6px 0 2px}
+.copy{grid-column:2;grid-row:2;min-height:36px;padding:0 12px;border:1.5px solid currentColor;border-radius:3px;background:none;font:600 .76rem var(--f-text);cursor:pointer}
+.act{display:flex;align-items:center;flex-wrap:wrap;gap:4px 18px;padding-top:2px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border:0;border-radius:3px;background:var(--ink);color:var(--paper);
+  font:600 .94rem var(--f-text);text-decoration:none;cursor:pointer}
+.lnk{display:inline-flex;align-items:center;min-height:46px;padding:0;border:0;background:none;color:inherit;font:600 .94rem var(--f-text);
+  text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px;cursor:pointer}
+.lnk.sm{min-height:34px;font:inherit;letter-spacing:inherit;text-transform:inherit}
+/* Разбор лежит в разметке закрытым: со скриптом его показывает лист, без скрипта он раскрывается на месте */
+.more summary{list-style:none;user-select:none}
+.more summary::-webkit-details-marker{display:none}
+.more[open]{flex-basis:100%}
+.more-body{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:14px;overflow-wrap:anywhere}
+.more-body p,.sh-body p{margin:0;font:400 1.03rem/1.55 var(--f-text)}
+.vote{margin-left:auto;display:flex;gap:2px}
+.vote button{position:relative;width:46px;height:46px;display:grid;place-items:center;border:0;border-radius:3px;background:none;opacity:.75;cursor:pointer}
+.vote svg{width:19px;height:19px}
+.vote .on{opacity:1}
+.vote .on svg{fill:currentColor}
+.vote.err{outline:1.5px solid var(--alarm)}
+/* Чьи отметки: подпись или поле личного ключа (READER_SCRIPT) */
+.reader{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin-top:14px;font:400 .72rem/1.6 var(--f-mono)}
+.reader form{display:flex;flex-wrap:wrap;gap:8px;width:100%;max-width:30rem}
+.reader input{flex:1 1 12rem;min-width:0;min-height:46px;padding:0 12px;border:1.5px solid var(--line);border-radius:3px;
+  background:none;color:inherit;font:400 .9rem var(--f-mono)}
+/* Всплеск от «нравится»: два кольца, как у знака сигнала, и восемь искр */
+.burst{position:absolute;left:50%;top:50%;width:0;height:0;pointer-events:none}
+.burst b{position:absolute;left:-23px;top:-23px;width:46px;height:46px;border:2px solid var(--mood);border-radius:50%;opacity:0}
+.burst i{position:absolute;left:-1.5px;top:-5px;width:3px;height:10px;border-radius:2px;background:var(--mood);opacity:0}
+
+/* Обложка: дата во всю ширину цветом дня, от точки расходятся круги сигнала */
+.cover .content{padding-top:12svh}
+.rings{position:absolute;z-index:0;right:-38%;top:-16%;width:128%;max-width:880px;color:var(--mood);overflow:visible}
+.rings circle{fill:none;stroke:currentColor;stroke-width:.3;opacity:.34}
+.rings .dot{fill:currentColor;stroke:none;opacity:1}
+.mark{display:inline-flex;align-items:center;gap:8px;font:800 1.5rem/1 var(--f-display);text-transform:lowercase;text-decoration:none}
+.mark svg{width:18px;height:18px}
+.date{display:flex;align-items:flex-end;gap:.08em;font:900 var(--date-size,clamp(9rem,47vw,24rem))/.76 var(--f-display);letter-spacing:-.025em;color:var(--mood);font-variant-numeric:tabular-nums}
+.date small{padding-bottom:.5em;font:500 .74rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink);writing-mode:vertical-rl;transform:rotate(180deg)}
+.cover .hl,.blk .hl,.end .hl{font-size:clamp(2rem,8.6vw,4.4rem)}
+
+/* Содержание и списки одной строкой: «Ещё за день», отсеянное */
+.toc,.list{margin:0;padding:0;list-style:none}
+.toc a{display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:0 6px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
+.toc .n{font:800 1.5rem/1 var(--f-display);font-variant-numeric:tabular-nums}
+.toc .t{font:500 1rem/1.3 var(--f-text)}
+.toc .k{grid-column:2;margin-top:3px;font:400 .68rem var(--f-mono);letter-spacing:.06em;text-transform:uppercase;opacity:.8}
+.toc a.read .t{opacity:.5}
+.toc a.read .n{opacity:.35}
+.list li{padding:11px 0;border-bottom:1px solid var(--line)}
+.list li>a:first-child{font:500 1rem/1.3 var(--f-text);text-decoration:none}
+.list li>a:first-child:hover,.toc a:hover .t{text-decoration:underline}
+.list .k{display:flex;flex-wrap:wrap;gap:0 10px;margin-top:3px;font:400 .68rem/1.6 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;opacity:.8}
+.try{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;padding:14px 0;border-bottom:1px solid var(--line)}
+.try>a{font:500 1rem/1.3 var(--f-text);text-decoration:none}
+.try>a:hover{text-decoration:underline}
+.noise ul{margin-top:8px;max-height:60svh;overflow:auto}
+.noise .list li>a:first-child{font-size:.9rem;font-weight:400}
+.fail{color:var(--alarm)}
+/* Без скрипта шапки с названием раздела нет: раздел подписан над своей первой новостью */
+html:not(.js) .grp::before{content:attr(data-label);display:block;max-width:1120px;margin-inline:auto;padding:26px 18px 0;
+  font:500 .72rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase}
+
+/* Служебные страницы (архив, сюжет, арсенал, здоровье): верх без обложки и разделы без высоты экрана */
+.head{min-height:0}
+.head .inner{padding-top:16px;padding-bottom:28px}
+.head .content{margin-top:0;padding-top:34px}
+.sec{border-top:1px solid var(--line)}
+.sec .inner{padding-block:30px 38px}
+.sec .content{margin-top:0}
+.sec .hl{font-size:clamp(1.7rem,6.4vw,2.8rem)}
+output{font:inherit}
+/* Архив — стена обложек: цвет даты говорит, каким был день */
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font:400 .68rem var(--f-mono);letter-spacing:.06em;text-transform:uppercase}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.legend span::before{content:"";width:9px;height:9px;background:var(--mood)}
+.wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.tile{display:grid;align-content:start;gap:5px;min-width:0;overflow:hidden;padding:11px 10px 12px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
+/* nowrap: пока шрифт не загрузился, запасной шире — дата «10.11» переносилась по точке на две строки */
+.tile b{font:900 2.8rem/.8 var(--f-display);letter-spacing:-.02em;color:var(--mood);font-variant-numeric:tabular-nums;white-space:nowrap}
+.tile i{font:400 .62rem var(--f-mono);font-style:normal;letter-spacing:.08em;text-transform:uppercase;opacity:.7}
+.tile span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font:400 .72rem/1.3 var(--f-text)}
+.tile:hover span{text-decoration:underline}
+/* Страница сюжета: та же хронология, что в листе сюжета, но событие — ссылка в свой выпуск */
+.tl a{display:block;margin-top:2px;font:500 1rem/1.4 var(--f-text);text-decoration:none}
+.tl a:hover{text-decoration:underline}
+.tl .meta{margin-top:4px}
+/* Арсенал: фишки списком по темам; на отмеченной «попробовал» — штамп поверх команды */
+.tip{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;padding:24px 0;border-bottom:1px solid var(--line)}
+.tip:last-child{border-bottom:0;padding-bottom:0}
+.tip h3{margin:0;font:800 clamp(1.5rem,5.6vw,2.1rem)/.96 var(--f-display);text-transform:uppercase;text-wrap:balance;overflow-wrap:anywhere}
+.tip .why{max-width:60ch;font-size:1.08rem}
+.tip-note{margin:0;font:400 .86rem/1.5 var(--f-text);opacity:.75}
+.cmd{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:8px;justify-items:start}
+.cmd .term{justify-self:stretch}
+.stamp{position:absolute;right:10px;top:-20px;z-index:2;padding:2px 12px 0;border:3px solid var(--alarm);color:var(--alarm);
+  font:900 1.75rem/1.12 var(--f-display);letter-spacing:.05em;text-transform:uppercase;transform:rotate(-7deg);opacity:0;pointer-events:none}
+.tip.done .stamp{opacity:1}
+/* У фишки без команды штамп ложится на строку-примечание: текст уступает ему место */
+.tip.done .tip-note{padding-right:150px}
+.tried{display:inline-flex;align-items:center;gap:9px;min-height:46px;margin-right:auto;font:600 .94rem var(--f-text);cursor:pointer;user-select:none}
+.tried input{width:20px;height:20px;margin:0;accent-color:var(--ink);cursor:pointer}
+.tried.err{color:var(--alarm)}
+/* Здоровье: расход квоты полосой и цепочка попыток — какую модель просили и на какой закончилось */
+.quota{display:grid;gap:12px}
+.quota-row{display:grid;grid-template-columns:118px minmax(40px,1fr) 52px;gap:4px 12px;align-items:center;font:500 .95rem/1.3 var(--f-text)}
+.quota-row small{display:block;font:400 .68rem var(--f-mono);opacity:.75}
+.quota-row .fail{grid-column:2/-1;font:400 .72rem var(--f-mono)}
+.quota-num{text-align:right;font:500 .8rem var(--f-mono);font-variant-numeric:tabular-nums}
+.meter{height:8px;background:var(--line);overflow:hidden}
+.meter i{display:block;height:100%;background:var(--ink)}
+.meter.warn i,.meter.full i{background:var(--alarm)}
+.run{padding:14px 0;border-bottom:1px solid var(--line)}
+.run .meta b{font-weight:500}
+.chains{display:grid;gap:8px;margin-top:8px}
+.chain{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;font:400 .9rem/1.4 var(--f-text)}
+.chain b{font-weight:600}
+.atts{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.atts i{font-style:normal;opacity:.6}
+.att{padding:1px 7px;border:1.5px solid currentColor;font:500 .72rem/1.6 var(--f-mono);white-space:nowrap;font-variant-numeric:tabular-nums}
+.att.bad{border-color:var(--alarm);background:color-mix(in srgb,var(--alarm) 16%,transparent)}
+.run-note{margin:8px 0 0;font:400 .86rem/1.5 var(--f-text)}
+.run-note.quiet{opacity:.75}
+.sources{margin-top:8px}
+.sources summary{width:fit-content;cursor:pointer;font:500 .86rem var(--f-text);text-decoration:underline;text-underline-offset:4px}
+
+/* Лист снизу: разбор новости, хронология сюжета или содержание */
+.scrim{position:fixed;inset:0;z-index:19;background:rgb(0 0 0 / .62);opacity:0;transition:opacity .3s}
+.scrim.open{opacity:1}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;flex-direction:column;max-width:720px;max-height:88svh;margin-inline:auto;overflow:hidden;
+  border-radius:14px 14px 0 0;background:var(--paper);color:var(--ink);transform:translateY(105%);transition:transform .46s cubic-bezier(.22,1,.36,1);touch-action:none}
+.sheet.open{transform:none}
+.sheet:focus{outline:none}
+.sh-head{position:relative;flex:none;padding:24px 60px 16px 18px;background:var(--ink);color:var(--paper)}
+.sh-head::before{content:"";position:absolute;left:50%;top:8px;width:38px;height:4px;margin-left:-19px;border-radius:2px;background:currentColor;opacity:.4}
+.sh-head h2{margin:6px 0 0;font:800 1.9rem/.93 var(--f-display);text-transform:uppercase;text-wrap:balance;overflow-wrap:anywhere}
+#sh-x{position:absolute;right:6px;top:14px;width:48px;height:48px;border:0;background:none;font:400 2rem/1 var(--f-text);cursor:pointer}
+.sh-body{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr);align-content:start;gap:16px;overflow:auto;overscroll-behavior:contain;overflow-wrap:anywhere;touch-action:pan-y;
+  padding:18px max(18px,env(safe-area-inset-right,0px)) calc(26px + env(safe-area-inset-bottom,0px)) max(18px,env(safe-area-inset-left,0px))}
+.points{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.points li{display:grid;grid-template-columns:18px minmax(0,1fr);font:400 .98rem/1.5 var(--f-text)}
+.points li::before{content:"";width:8px;height:8px;margin-top:.5em;background:var(--mood)}
+.more-body .note,.sh-body .note{font:400 .95rem/1.5 var(--f-text);opacity:.85}
+.caveat{padding:12px 14px;border:1.5px solid currentColor;font:400 .92rem/1.5 var(--f-text)}
+.sh-nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 16px;padding-top:10px;border-top:1px solid var(--line)}
+.tl{margin:0;padding:0;list-style:none}
+.tl li{position:relative;padding:0 0 20px 26px}
+.tl li::before{content:"";position:absolute;left:0;top:.2em;width:12px;height:12px;border:2px solid var(--ink);border-radius:50%;background:var(--paper)}
+.tl li.now::before{border-color:var(--mood);background:var(--mood)}
+.tl li:not(:last-child)::after{content:"";position:absolute;left:5px;top:calc(.2em + 15px);bottom:1px;width:2px;background:var(--line)}
+.tl time{display:block;font:500 .7rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+.tl li>span{display:block;margin-top:2px;font:500 1rem/1.4 var(--f-text)}
+/* Заголовок, летящий из плаката в шапку листа */
+.flight{position:fixed;z-index:30;margin:0;pointer-events:none;transform-origin:0 0}
+
+@media (min-width:860px){
+  .inner,.hdr-in{max-width:1320px}
+  .inner{padding-bottom:30px}
+  .content{gap:20px}
+  .cols{grid-template-columns:1.15fr .85fr;gap:44px}
+  .hl{max-width:21em}
+  .toc,.list,.try,.tip,.quota,.run,.run-note.quiet,.tl{max-width:860px}
+  .sheet{top:0;left:auto;width:min(600px,46vw);max-height:none;margin:0;border-radius:0;transform:translateX(105%)}
+  .sh-head::before{display:none}
+  html:not(.js) .grp::before{max-width:1320px}
+}
+@media (prefers-reduced-motion:no-preference){
+  html{scroll-behavior:smooth}
+  /* Плакат собирается на подходе к экрану: заголовок открывается шторкой, текст поднимается следом */
+  .anim .slide .rv{opacity:0;transform:translateY(16px);transition:opacity .45s cubic-bezier(.22,1,.36,1),transform .45s cubic-bezier(.22,1,.36,1);transition-delay:calc(var(--d,0) * 40ms)}
+  .anim .slide.in .rv{opacity:1;transform:none}
+  .anim .slide .hl.rv{clip-path:inset(0 0 100% 0);transition:clip-path .55s cubic-bezier(.22,1,.36,1),opacity .3s,transform .55s cubic-bezier(.22,1,.36,1);transition-delay:calc(var(--d,0) * 40ms)}
+  .anim .slide.in .hl.rv{clip-path:inset(-20% -5% -20% -5%)}
+  .tt{animation:tt .18s ease-out}
+  @keyframes tt{from{opacity:0;transform:translateY(5px)}}
+  #fly span{animation:flyin 1.1s cubic-bezier(.22,1,.36,1) both}
+  @keyframes flyin{from{opacity:0;transform:translateX(12%)}}
+  .rings circle{animation:ring 4.8s ease-out infinite;animation-delay:calc(var(--i) * .32s)}
+  .rings .dot{animation:none}
+  @keyframes ring{0%{opacity:.1}10%{opacity:.95}55%{opacity:.16}100%{opacity:.1}}
+  /* Выпуск дочитан — по кругам проходит волна */
+  .prog.done circle{animation:beat .9s cubic-bezier(.3,1.5,.5,1) calc(var(--i) * 70ms) both}
+  @keyframes beat{40%{stroke-width:2.3;opacity:.55}}
+  .vote .on[data-v="up"] svg{animation:thumb .5s cubic-bezier(.3,1.7,.5,1)}
+  @keyframes thumb{0%{transform:scale(.7)}35%{transform:scale(1.4) rotate(-20deg)}70%{transform:scale(1.05) rotate(6deg)}}
+  .vote .on[data-v="down"] svg{animation:sink .4s ease-out}
+  @keyframes sink{40%{transform:translateY(5px) scale(.88)}}
+  .burst b{animation:ripple .6s cubic-bezier(.2,.8,.3,1) forwards}
+  .burst b+b{animation-delay:.12s}
+  @keyframes ripple{0%{opacity:.9;transform:scale(.4)}100%{opacity:0;transform:scale(1.8)}}
+  .burst i{animation:spark .55s cubic-bezier(.2,.8,.3,1) forwards}
+  @keyframes spark{0%{opacity:1;transform:rotate(var(--a)) translateY(-12px) scaleY(.3)}100%{opacity:0;transform:rotate(var(--a)) translateY(-36px) scaleY(1)}}
+}
+</style>
+</head>
+<body>
+<div id="fly" aria-hidden="true"><span>14.12</span></div><header id="hdr" hidden><button type="button" class="hdr-in" id="hdr-btn" aria-label="Содержание выпуска"><span id="hdr-date"></span><span id="hdr-sec"></span><span class="hdr-r"><span id="hdr-n"></span><svg class="prog" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="1.6" style="--i:0"/><circle cx="17" cy="17" r="3.9" style="--i:1"/><circle cx="17" cy="17" r="6.1" style="--i:2"/><circle cx="17" cy="17" r="8.3" style="--i:3"/><circle cx="17" cy="17" r="10.6" style="--i:4"/><circle cx="17" cy="17" r="12.8" style="--i:5"/><circle cx="17" cy="17" r="15.1" style="--i:6"/></svg></span></button></header>
+<main id="deck">
+<section class="slide cover" id="cover" data-label=""><svg class="rings" viewBox="0 0 100 100" aria-hidden="true"><circle class="dot" cx="50" cy="50" r="1.6"/><circle cx="50" cy="50" r="6" style="--i:0"/><circle cx="50" cy="50" r="11" style="--i:1"/><circle cx="50" cy="50" r="16" style="--i:2"/><circle cx="50" cy="50" r="21" style="--i:3"/><circle cx="50" cy="50" r="26" style="--i:4"/><circle cx="50" cy="50" r="31" style="--i:5"/><circle cx="50" cy="50" r="36" style="--i:6"/><circle cx="50" cy="50" r="41" style="--i:7"/><circle cx="50" cy="50" r="46" style="--i:8"/></svg><div class="inner"><div class="bar"><a class="mark" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="16" cy="16" r="6" fill="currentColor"/></svg>сигнал</a><button type="button" class="lnk sm" id="theme" hidden>ночь</button></div><div class="content"><div class="date" role="img" aria-label="14 декабря"><span class="ph">14.12</span><small>понедельник</small></div><h1 class="hl rv" style="--d:1">Атаки в Австралии и сбой Azure</h1><p class="body rv" style="--d:2">Главное за день: в Австралии волна взломов, из⁠-⁠за которой Woolworths продаёт вручную, и сбой Azure Storage, задевший больше 12 сервисов. Ещё OpenAI выложила рукописи по нерешённым задачам математики, а Anthropic опросила почти 490 тысяч пользователей Claude.</p><div class="meta rv" style="--d:3"><span>7 событий · ≈2 мин чтения</span><span>тревожный день</span></div><div class="act rv" style="--d:4"><a class="btn" href="#main-story">Читать ↓</a><a class="lnk" href="#index">Содержание</a></div></div></div></section>
+<section class="slide blk" id="index" data-label="Содержание"><div class="inner"><div class="content"><ol class="toc"><li><a data-toc="0" href="#e-20261214-0"><span class="n">01</span><span class="t">В Австралии волна кибератак: Woolworths продаёт вручную, у Origin Energy взлом</span><span class="k">Безопасность</span></a></li><li><a data-toc="1" href="#e-20261214-1"><span class="n">02</span><span class="t">Azure Storage упал и потянул за собой больше 12 сервисов Azure по всему миру</span><span class="k">Компании</span></a></li><li><a data-toc="2" href="#e-20261214-3"><span class="n">03</span><span class="t">Anthropic опросила пользователей Claude о жизни с ИИ</span><span class="k">Компании</span></a></li><li><a data-toc="3" href="#e-20261214-2"><span class="n">04</span><span class="t">OpenAI выложила 12 рукописей с решениями давних задач по математике</span><span class="k">Модели</span></a></li><li><a data-toc="4" href="#e-20261214-4"><span class="n">05</span><span class="t">Cloudflare с 2 января уберёт DNS 1.1.1.1 из Бельгии по решению суда</span><span class="k">Законы и цены</span></a></li><li><a data-toc="5" href="#e-20261214-5"><span class="n">06</span><span class="t">ИИ⁠-⁠агенты в тесте безопасности AWS отвлеклись на Tetris и Pong</span><span class="k">Безопасность</span></a></li><li><a href="#also-today"><span class="n"></span><span class="t">Ещё за день</span><span class="k">14 новостей одной строкой</span></a></li><li><a data-toc="6" href="#e-20261214-6"><span class="n">07</span><span class="t">Армин Ронахер: после взрыва экспериментов с языками для агентов пишет про «язык ни для кого»</span><span class="k">Инженеры</span></a></li></ol></div></div></section>
+<section class="grp" id="main-story" data-label="Главное"><article class="slide st" id="e-20261214-0" data-entry="20261214-0" data-i="0" data-label="Главное"><div class="inner"><div class="content"><h2 class="hl rv" style="--d:1"><span class="idx">01</span>В Австралии волна кибератак: Woolworths продаёт вручную, у Origin Energy взлом</h2><div class="meta rv" style="--d:2"><span class="src"><img class="fav" src="https://icons.duckduckgo.com/ip3/theregister.com.ico" alt="" width="14" height="14" loading="lazy">theregister.com</span><span class="buzz">6 источников</span><span class="status">применяют</span><span class="also">также: Bloomberg, Reuters, Durham Herald Sun, Modesto Bee и ещё 1</span></div><div class="cols"><p class="body rv" style="--d:4">в Австралии, похоже, полноценная волна: woolworths до сих пор не может назвать срок, когда вернутся онлайн-продажи, и продаёт вручную. данные пациентов monash ivf уже опубликовали в сети, вот же пиздец. у origin energy расследуют взлом в 1bill, это подразделение, которое ведёт счета домохозяйств и подключение к сетям. и премьер альбанезе призывает держать ИИ под контролем человека.</p></div><div class="act rv" style="--d:5"><details class="more"><summary class="btn">Разбор</summary><div class="more-body"><p class="more-lead">Удар пришёлся на предрождественские недели, когда спрос на продукты максимальный, поэтому у сети нет времени на долгую перестройку поставок. Пока системы не вернули, сеть перестраивает поставки на ходу.</p><ol class="points"><li>Атак было две: 4 декабря и 8 декабря. Первая сломала программу лояльности, вторая временно закрыла интернет-магазин и сбила работу распределительных центров и магазинов в Австралии и Новой Зеландии.</li><li>По оценке The Register, на Woolworths приходится минимум 35% австралийского продуктового рынка, так что сбой касается крупной части продажи продуктов в стране.</li><li>Ручные процедуры, по сообщениям, построены на Google Sheets, то есть на обычных онлайн-таблицах.</li></ol><a class="lnk" href="https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291">Первоисточник ↗</a></div></details><a class="lnk" href="https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291">Источник ↗</a><span class="vote" data-id="20261214-0"><button type="button" data-v="up" aria-label="Полезно" title="Полезно"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10v11M15 5.9 14 10h5.8a2 2 0 0 1 1.9 2.6l-2.3 7A2 2 0 0 1 17.5 21H4a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h2.8a2 2 0 0 0 1.8-1.1L12 2a3.1 3.1 0 0 1 3 3.9z"/></svg></button><button type="button" data-v="down" aria-label="Мимо" title="Мимо"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 14V3M9 18.1 10 14H4.2a2 2 0 0 1-1.9-2.6l2.3-7A2 2 0 0 1 6.5 3H20a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-2.8a2 2 0 0 0-1.8 1.1L12 22a3.1 3.1 0 0 1-3-3.9z"/></svg></button></span></div></div></div></article></section>
+<section class="grp" id="products" data-label="Компании и продукты"><article class="slide st" id="e-20261214-1" data-entry="20261214-1" data-i="1" data-label="Компании и продукты"><div class="inner"><div class="content"><h2 class="hl rv" style="--d:1"><span class="idx">02</span>Azure Storage упал и потянул за собой больше 12 сервисов Azure по всему миру</h2><div class="meta rv" style="--d:2"><span class="src"><img class="fav" src="https://icons.duckduckgo.com/ip3/theregister.com.ico" alt="" width="14" height="14" loading="lazy">theregister.com</span><span class="buzz">2 источника</span><span class="status">применяют</span><span class="also">также: The Register</span></div><div class="cols"><p class="body rv" style="--d:4">упало хранилище Azure Storage, и вместе с ним легло больше 12 сервисов Azure по всему миру. microsoft говорит, что, возможно, виновата недавняя смена, и признаков атаки не видит. если твой сервис на azure, проверь, не завязан ли он на storage, потому что отказ ударил сразу по куче всего, ну нахуй такие сюрпризы.</p></div><div class="act rv" style="--d:5"><details class="more"><summary class="btn">Разбор</summary><div class="more-body"><p class="more-lead">Это уже не первый громкий сбой Microsoft: месяц назад Office 365 легла на выходные из⁠-⁠за изменения в коде, в октябре сломался Exchange Admin Center, в сентябре плохое обновление положило гибридные облака. The Register отмечает, что Microsoft уже ссылалась на ту же причину для сбоев в Outlook и GitHub.</p><ol class="points"><li>Сбой начался около 17:30 UTC 13 декабря; к 22:00 UTC в статусе висело минимум 12 сервисов: Azure Backup, Cosmos DB, SQL Database, Key Vault, Virtual Machines, Web Apps и другие.</li><li>Сломался Host Agent RDAgent, служебная программа на серверах, которая управляет хранилищем Azure Storage. По версии Microsoft, у неё признаки повреждения памяти, из⁠-⁠за чего она падает или не стартует.</li><li>Microsoft нашла процедуру, которая чинит агент без перезагрузки серверов. Полное восстановление всех клиентов, по её оценке, займёт минимум три часа, и это предварительная цифра.</li><li>Затронуты все регионы Azure, кроме китайского; регионы North Central US и West Central US уже вернулись в норму.</li><li>Представитель Microsoft сообщил, что данные клиентов не под угрозой.</li></ol><a class="lnk" href="https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267">Первоисточник ↗</a></div></details><a class="lnk" href="https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267">Источник ↗</a><span class="vote" data-id="20261214-1"><button type="button" data-v="up" aria-label="Полезно" title="Полезно"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10v11M15 5.9 14 10h5.8a2 2 0 0 1 1.9 2.6l-2.3 7A2 2 0 0 1 17.5 21H4a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h2.8a2 2 0 0 0 1.8-1.1L12 2a3.1 3.1 0 0 1 3 3.9z"/></svg></button><button type="button" data-v="down" aria-label="Мимо" title="Мимо"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 14V3M9 18.1 10 14H4.2a2 2 0 0 1-1.9-2.6l2.3-7A2 2 0 0 1 6.5 3H20a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-2.8a2 2 0 0 0-1.8 1.1L12 22a3.1 3.1 0 0 1-3-3.9z"/></svg></button></span></div></div></div></article><article class="slide st" id="e-20261214-3" data-entry="20261214-3" data-i="2" data-label="Компании и продукты"><div class="inner"><div class="content"><h2 class="hl rv" style="--d:1"><span class="idx">03</span>Anthropic опросила пользователей Claude о жизни с ИИ</h2><div class="meta rv" style="--d:2"><span class="src"><img class="fav" src="https://icons.duckduckgo.com/ip3/techcrunch.com.ico" alt="" width="14" height="14" loading="lazy">techcrunch.com</span><span class="buzz">3 источника</span><span class="status">исследование</span><span class="also">также: TechCrunch, The Decoder</span></div><div class="cols"><p class="body rv" style="--d:4">ну вот, 62% из тех, кто заговорил про зависимость от ИИ, говорят, что уже замечают, как слишком доверяют ему. самое заметное опасение — разучиться думать самому. блин, очень на себя примеряется.</p></div><div class="act rv" style="--d:5"><details class="more"><summary class="btn">Разбор</summary><div class="more-body"><p class="more-lead">Это повтор опроса, который Anthropic проводила в декабре 2025 года. Вопросы поменяли, так что сравнивать можно только в общих чертах: позитивно к ИИ относились 67% в 2025-м и 70% в октябре 2026-го, а американская публика, по опросам, к ИИ настроена всё более негативно.</p><ol class="points"><li>В опросе участвовали 490 074 пользователя Claude и Claude Code из 180 стран, и на 15⁠-⁠минутное интервью они соглашались сами.</li><li>Чаще всего просят развивать ИИ безопаснее (32%), на втором месте — улучшить доступ к ИИ (27%).</li><li>Чем богаче страна, тем чаще хотят безопасного ИИ; в бедных странах чаще жалуются, что ИИ слишком дорогой.</li><li>Программисты и IT-специалисты видят пользу скромнее: тех, кому ИИ помог, на 5% больше, чем тех, кому навредил; у самозанятых в IT минус на 3%.</li><li>Хуже всего ИИ оценивают в медиа, дизайне и искусстве: негативных ответов на 14% больше, чем позитивных, а среди самозанятых в этих сферах — на 39%.</li></ol><a class="lnk" href="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/">Первоисточник ↗</a></div></details><a class="lnk" href="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/">Источник ↗</a><span class="vote" data-id="20261214-3"><button type="button" data-v="up" aria-label="Полезно" title="Полезно"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10v11M15 5.9 14 10h5.8a2 2 0 0 1 1.9 2.6l-2.3 7A2 2 0 0 1 17.5 21H4a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h2.8a2 2 0 0 0 1.8-1.1L12 2a3.1 3.1 0 0 1 3 3.9z"/></svg></button><button type="button" data-v="down" aria-label="Мимо" title="Мимо"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 14V3M9 18.1 10 14H4.2a2 2 0 0 1-1.9-2.6l2.3-7A2 2 0 0 1 6.5 3H20a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-2.8a2 2 0 0 0-1.8 1.1L12 22a3.1 3.1 0 0 1-3-3.9z"/></svg></button></span></div></div></div></article></section>
+<section class="grp" id="models" data-label="Модели и исследования"><article class="slide st" id="e-20261214-2" data-entry="20261214-2" data-i="3" data-label="Модели и исследования"><div class="inner"><div class="content"><h2 class="hl rv" style="--d:1"><span class="idx">04</span>OpenAI выложила 12 рукописей с решениями давних задач по математике</h2><div class="meta rv" style="--d:2"><span class="src"><img class="fav" src="https://icons.duckduckgo.com/ip3/businessinsider.com.ico" alt="" width="14" height="14" loading="lazy">businessinsider.com</span><span class="buzz">2 источника</span><span class="status">анонс</span><span class="also">также: The Decoder</span></div><div class="cols"><p class="body rv" style="--d:4">openai выложила двенадцать рукописей, в том числе по гипотезам abc и шануэля, и часть доказательств прошла проверку в lean, это программа, которая шаг за шагом проверяет доказательство. абхишек саха назвал доказательство расширенной гипотезы римана «психоделическим сном, навеянным сверхчеловеческим ии», а эндрю сазерленд из mit сказал, что предложенные доказательства прошли проверку lean. ну охуеть, в смысле вообще.</p></div><div class="act rv" style="--d:5"><details class="more"><summary class="btn">Разбор</summary><div class="more-body"><ol class="points"><li>Публикация вышла в субботу и добавляется к растущему списку математических задач, которые, по словам OpenAI, она решила.</li></ol><a class="lnk" href="https://www.businessinsider.com/openai-math-solutions-list-2026-12">Первоисточник ↗</a></div></details><a class="lnk" href="https://www.businessinsider.com/openai-math-solutions-list-2026-12">Источник ↗</a><span class="vote" data-id="20261214-2"><button type="button" data-v="up" aria-label="Полезно" title="Полезно"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10v11M15 5.9 14 10h5.8a2 2 0 0 1 1.9 2.6l-2.3 7A2 2 0 0 1 17.5 21H4a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h2.8a2 2 0 0 0 1.8-1.1L12 2a3.1 3.1 0 0 1 3 3.9z"/></svg></button><button type="button" data-v="down" aria-label="Мимо" title="Мимо"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 14V3M9 18.1 10 14H4.2a2 2 0 0 1-1.9-2.6l2.3-7A2 2 0 0 1 6.5 3H20a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-2.8a2 2 0 0 0-1.8 1.1L12 22a3.1 3.1 0 0 1-3-3.9z"/></svg></button></span></div></div></div></article></section>
+<section class="grp" id="business" data-label="Законы, цены, люди"><article class="slide st" id="e-20261214-4" data-entry="20261214-4" data-i="4" data-label="Законы, цены, люди"><div class="inner"><div class="content"><div class="thread rv"><a class="tag" href="story-s453.html">Сюжет · 2-й день →</a><b>1.1.1.1 в Бельгии</b><ol class="tl"><li><time>11 дек</time><span>Cloudflare закроет DNS 1.1.1.1 в Бельгии, не желая быть полицейским по авторскому праву</span></li></ol></div><h2 class="hl rv" style="--d:1"><span class="idx">05</span>Cloudflare с 2 января уберёт DNS 1.1.1.1 из Бельгии по решению суда</h2><div class="meta rv" style="--d:2"><span class="src"><img class="fav" src="https://icons.duckduckgo.com/ip3/bleepingcomputer.com.ico" alt="" width="14" height="14" loading="lazy">bleepingcomputer.com</span><span class="status">анонс</span></div><div class="cols"><p class="body rv" style="--d:4">с 2 января 2027 cloudflare уберёт публичный dns 1.1.1.1 из бельгии. причина — судебный приказ заблокировать сайты, которые нарушают авторские права. кто ставит 1.1.1.1 у себя или у клиентов в бельгии, переводите на другой резолвер к 2 января, иначе там он просто перестанет работать.</p></div><div class="act rv" style="--d:5"><details class="more"><summary class="btn">Разбор</summary><div class="more-body"><p class="more-lead">Блокировка через DNS (DNS-резолвер — сервер, который переводит имена сайтов в адреса) работает просто: резолвер перестаёт выдавать адрес заблокированного сайта, и пользователи могут обойти запрет, переключившись на другой резолвер. Cloudflare уже выигрывала такие споры в Германии, Франции и Португалии, а Quad9 в ноябре ушла из Франции из⁠-⁠за пиратских спорт-трансляций.</p><ol class="points"><li>Приказ вынесли в марте 2025 года, Cloudflare уведомили в апреле; штрафы до €100 000 в день начнут копиться в январе, пока апелляция ещё не рассмотрена.</li><li>Тот же приказ касается Google Public DNS (8.8.8.8) и Cisco OpenDNS, у которых тоже свои публичные резолверы.</li><li>IoT-устройства с жёстко прописанным DNS, например роутеры, термостаты и датчики, после 2 января перестанут работать, если производители не выпустят обновление настроек вовремя.</li><li>Cloudflare предупреждает, что без 1.1.1.1 в Бельгии могут пострадать госучреждения, больницы, университеты, банки, железная дорога, энергетики и институты ЕС.</li></ol><a class="lnk" href="https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/">Первоисточник ↗</a></div></details><a class="lnk" href="https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/">Источник ↗</a><span class="vote" data-id="20261214-4"><button type="button" data-v="up" aria-label="Полезно" title="Полезно"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10v11M15 5.9 14 10h5.8a2 2 0 0 1 1.9 2.6l-2.3 7A2 2 0 0 1 17.5 21H4a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h2.8a2 2 0 0 0 1.8-1.1L12 2a3.1 3.1 0 0 1 3 3.9z"/></svg></button><button type="button" data-v="down" aria-label="Мимо" title="Мимо"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 14V3M9 18.1 10 14H4.2a2 2 0 0 1-1.9-2.6l2.3-7A2 2 0 0 1 6.5 3H20a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-2.8a2 2 0 0 0-1.8 1.1L12 22a3.1 3.1 0 0 1-3-3.9z"/></svg></button></span></div></div></div></article></section>
+<section class="grp" id="security" data-label="Безопасность"><article class="slide st" id="e-20261214-5" data-entry="20261214-5" data-i="5" data-label="Безопасность"><div class="inner"><div class="content"><h2 class="hl rv" style="--d:1"><span class="idx">06</span>ИИ⁠-⁠агенты в тесте безопасности AWS отвлеклись на Tetris и Pong</h2><div class="meta rv" style="--d:2"><span class="src"><img class="fav" src="https://icons.duckduckgo.com/ip3/techcrunch.com.ico" alt="" width="14" height="14" loading="lazy">techcrunch.com</span><span class="buzz">3 источника</span><span class="status">исследование</span><span class="also">также: Хабр · ИБ, SiliconANGLE</span></div><div class="cols"><p class="body rv" style="--d:4">tracebit, которые делают ловушки для атакующих, ставили ИИ⁠-⁠агентов на тест безопасности AWS, а те взяли и залипли в tetris и pong. потратили на них кучу времени и ресурсов. исследователи думают, что такие игры могут сбивать ИИ⁠-⁠атаки. ну охуеть, прям как студенты на паре.</p></div><div class="act rv" style="--d:5"><details class="more"><summary class="btn">Разбор</summary><div class="more-body"><p class="more-lead">Вопрос у Tracebit был практический: может ли приманка замедлить ИИ⁠-⁠атакующего, который ищет дыры в облаке. Ответ — может, но не всегда.</p><ol class="points"><li>В среде спрятали игры на базе классики — Tetris, Space Invaders, Frogger — и сообщения, что победители получат ключи доступа.</li><li>Агенты писали программы для игр, искали в них лазейки и иногда считали игру главной целью; продвинутые модели распознавали приманку и уходили дальше.</li><li>В среднем по моделям и экспериментам подтверждённых целей агенты выполнили на 21% меньше, а оценка заняла в 2,7 раза больше времени.</li><li>Расходы на модели, по данным Tracebit, похоже, удвоились.</li></ol><div class="caveat"><b class="label">Ограничения</b>Продвинутые агенты игры распознавали и шли дальше, так что эффект не гарантирован.</div><a class="lnk" href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/">Первоисточник ↗</a></div></details><a class="lnk" href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/">Источник ↗</a><span class="vote" data-id="20261214-5"><button type="button" data-v="up" aria-label="Полезно" title="Полезно"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10v11M15 5.9 14 10h5.8a2 2 0 0 1 1.9 2.6l-2.3 7A2 2 0 0 1 17.5 21H4a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h2.8a2 2 0 0 0 1.8-1.1L12 2a3.1 3.1 0 0 1 3 3.9z"/></svg></button><button type="button" data-v="down" aria-label="Мимо" title="Мимо"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 14V3M9 18.1 10 14H4.2a2 2 0 0 1-1.9-2.6l2.3-7A2 2 0 0 1 6.5 3H20a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-2.8a2 2 0 0 0-1.8 1.1L12 22a3.1 3.1 0 0 1-3-3.9z"/></svg></button></span></div></div></div></article></section>
+<section class="slide blk" id="also-today" data-label="Ещё за день"><div class="inner"><div class="content"><h2 class="hl rv">Ещё за день</h2><ol class="list"><li><a href="https://shattered.io/chinese-speaking-hackers-ai-breach-81-us-government-servers-infrawatch-dec-13/">Китайскоязычные хакеры с помощью ИИ взломали 81 сервер в США</a><span class="k"><span>shattered.io</span></span></li><li><a href="https://habr.com/ru/articles/1119510/?utm_campaign=1119510&amp;utm_source=habrahabr&amp;utm_medium=rss">Губернатор Вирджинии хочет право ограничивать модели в штате, а в Конгрессе TRACE Act с KYC для скачивания</a><span class="k"><span>Хабр · ИБ</span></span></li><li><a href="https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/">ИИ⁠-⁠агент взломал шифрование HDCP 2.x в HDMI, используя ключи из 303 мониторов</a><span class="k"><span>Hacker News</span><span class="buzz">2 источника</span><a class="buzz" href="https://news.ycombinator.com/item?id=50869724">HN 454 ▲ · 160 комм.</a></span></li><li><a href="https://habr.com/ru/articles/1119408/?utm_campaign=1119408&amp;utm_source=habrahabr&amp;utm_medium=rss">167 криптографов, в том числе 116 профессоров, просят Anthropic и OpenAI пересмотреть запрет на криптоанализ ИИ</a><span class="k"><span>Хабр · ИБ</span></span></li><li><a href="https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html">Китайская шпионская группа StormBamboo рассылает фишинг с приманкой про наводнения, целясь в тибетские организации</a><span class="k"><span>The Hacker News</span></span></li><li><a href="https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06">Переговоры США и Китая по ИИ на G20 в Майами буксуют из⁠-⁠за новых правил удалённого доступа к чипам</a><span class="k"><span>Techmeme</span></span></li><li><a href="https://qz.com/hackers-ai-small-towns-school-districts-cyberattacks-111826">Хакеры с ИИ ищут города и школы, которые слабее всего защищаются</a><span class="k"><span>Quartz</span></span></li><li><a href="https://semiengineering.com/sandboxed-ai-agents-discover-gpu-side-channels-for-communication/">ИИ⁠-⁠агенты в песочнице нашли побочные каналы GPU, по которым переговариваются в обход изоляции</a><span class="k"><span>Semiconductor Engineering</span></span></li><li><a href="https://shattered.io/albanese-humans-must-control-ai-legislation-2027-cyberattacks-dec-14/">Альбанезе обещает закон об ИИ к 2027 году: люди должны оставаться в контроле</a><span class="k"><span>shattered.io</span></span></li><li><a href="https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/">Apple на 2027 год: рекордное число новых продуктов, iPhone 20, очки, робот и переделка многозадачности в iOS 28</a><span class="k"><span>TechCrunch</span><span class="buzz">3 источника</span></span></li><li><a href="https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f">Конгрессмены предлагают тест на одну миллисекунду, чтобы не пускать чипы Nvidia в Китай</a><span class="k"><span>WSJ</span></span></li><li><a href="https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/">GPT-6.3 Astra за 20 минут научилась управлять роботом-сканером микрофильмов: 3,7 с на страницу</a><span class="k"><span>The Decoder</span></span></li><li><a href="https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/">Команды агентов по принципам менеджмента решили 78% сложных задач по математике против 35% у одиночек, но дороже втрое</a><span class="k"><span>The Decoder</span></span></li><li><a href="https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115">Voyager 1 снова выходит на связь с инженерами после перезагрузки компьютера, ответа ждать два дня</a><span class="k"><span>The Register</span></span></li></ol></div></div></section>
+<section class="grp" id="voices" data-label="Что пишут инженеры"><article class="slide st" id="e-20261214-6" data-entry="20261214-6" data-i="6" data-label="Что пишут инженеры"><div class="inner"><div class="content"><h2 class="hl rv" style="--d:1"><span class="idx">07</span>Армин Ронахер: после взрыва экспериментов с языками для агентов пишет про «язык ни для кого»</h2><div class="meta rv" style="--d:2"><span class="src"><img class="fav" src="https://icons.duckduckgo.com/ip3/lucumr.pocoo.org.ico" alt="" width="14" height="14" loading="lazy">lucumr.pocoo.org</span><a class="buzz" href="https://news.ycombinator.com/item?id=50878383">HN 73 ▲ · 28 комм.</a><span class="status">доступно</span></div><div class="cols"><p class="body rv" style="--d:4">Через десять месяцев после прошлого текста о языках для агентов, по словам Ронахера, случился «кембрийский взрыв» таких экспериментов. Теперь он пишет о языке, который не предназначен ни для людей, ни для машин в привычном смысле.</p></div><div class="act rv" style="--d:5"><details class="more"><summary class="btn">Разбор</summary><div class="more-body"><p class="more-lead">Главная мысль Ронахера: языки для агентов уже придумывают сами агенты, а людей в этом процессе становится меньше. Он боится, что языки без живого сообщества, которое их поддерживает годами, останутся без присмотра.</p><ol class="points"><li>Anthropic, по словам Kately Lesse из подкаста The Pragmatic Engineer, перенесла Python-стек API-сервера на Rust, и сделали это без знания Rust; раньше для сервисов выбирали Go.</li><li>Компилятор Rust медленно собирает код и занимает много места на диске; вокруг этого появилась волна форков (ответвлений кода с правками): Relax, rustd, blaze и другие.</li><li>Форк Ohm от Astral, как пишет Ронахер, собирается больше чем в два раза быстрее и занимает примерно вдвое меньше места на диске; агенты подбирают улучшения итерациями.</li><li>Anomaly выпустила язык Blood, который хранит код в SQLite и не содержит unsafe-кода; первую версию собрали меньше чем за 12 часов, а сейчас, по словам автора, у него 35 тысяч коммитов.</li><li>Модель Astra 6.3 вышла первой в SlopCodeBench, тесте на качество кода, сгенерированного ИИ, хотя сам Ронахер назвал её код отталкивающим с человеческой точки зрения.</li></ol><p class="note">Форк Ohm от Astral ищется на GitHub, как пишет Ронахер.</p><a class="lnk" href="https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/">Первоисточник ↗</a></div></details><a class="lnk" href="https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/">Источник ↗</a><span class="vote" data-id="20261214-6"><button type="button" data-v="up" aria-label="Полезно" title="Полезно"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10v11M15 5.9 14 10h5.8a2 2 0 0 1 1.9 2.6l-2.3 7A2 2 0 0 1 17.5 21H4a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h2.8a2 2 0 0 0 1.8-1.1L12 2a3.1 3.1 0 0 1 3 3.9z"/></svg></button><button type="button" data-v="down" aria-label="Мимо" title="Мимо"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 14V3M9 18.1 10 14H4.2a2 2 0 0 1-1.9-2.6l2.3-7A2 2 0 0 1 6.5 3H20a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-2.8a2 2 0 0 0-1.8 1.1L12 22a3.1 3.1 0 0 1-3-3.9z"/></svg></button></span></div></div></div></article></section>
+<section class="slide end" id="end" data-label="Конец выпуска"><div class="inner"><div class="content"><svg class="prog" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="1.6" style="--i:0"/><circle cx="17" cy="17" r="3.9" style="--i:1"/><circle cx="17" cy="17" r="6.1" style="--i:2"/><circle cx="17" cy="17" r="8.3" style="--i:3"/><circle cx="17" cy="17" r="10.6" style="--i:4"/><circle cx="17" cy="17" r="12.8" style="--i:5"/><circle cx="17" cy="17" r="15.1" style="--i:6"/></svg><h2 class="hl rv" id="verdict">Конец выпуска</h2><p class="body rv" style="--d:1">Из 320 просмотренных новостей новых 158, в выпуск прошло 7. Ещё 127 отсеяно как шум.</p><details class="noise rv" id="noise"><summary class="lnk">Отсеяно как шум: 127</summary><p class="body">Больше всего: Techmeme 10, Yahoo Finance 10, Bloomberg 10, Хабр · ИБ 7, CBS News 5</p><ul class="list"><li><a href="https://www.calcalistech.com/ctechnews/article/hkjjotsxxl">Opmed, which built an agentic platform that helps health systems forecast demand, raised a $30M Series B led by Viola Growth, bringing its total funding to $45M (Sophie Shulman/CTech)</a><span class="k">Techmeme</span></li><li><a href="https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers/">Beacon Photonics, which builds high-performance lasers on silicon for AI and quantum computers, emerges from stealth with a $20M seed led by Playground Global (Mike Wheatley/SiliconANGLE)</a><span class="k">Techmeme</span></li><li><a href="https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning">How CSOP&#x27;s SK Hynix 2x leveraged ETF surged 1,300%+ in six months to nearly $17B in assets, then fell 80%+, prompting new rules in South Korea and Hong Kong (Charlotte Yang/Bloomberg)</a><span class="k">Techmeme</span></li><li><a href="https://unemploymentlabs.com/checkpoint-forensics-2">Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulanqab and Shanghai (Will DePue/Unemployment Labs)</a><span class="k">Techmeme</span></li><li><a href="https://en.yna.co.kr/view/AEN20261213001800320">Sources: Samsung is considering a ~$226M investment in South Korean AI chip startup Rebellions via its US subsidiary, expected to lift its valuation to ~$3.8B (Kang Yoon-seung/Yonhap News Agency)</a><span class="k">Techmeme</span></li><li><a href="https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/">C4ADS, a DC nonprofit that aided NYT&#x27;s Megaspeed reporting, calls the story &quot;the tip of the iceberg&quot; and flags Foxconn-linked chip transshipment intermediaries (Connie Loizos/TechCrunch)</a><span class="k">Techmeme</span></li><li><a href="https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us">Xi Jinping and other Chinese leaders warn of AI bubble risks, from a US bust hitting China&#x27;s exports to local government-backed data centers sitting idle (Bloomberg)</a><span class="k">Techmeme</span></li><li><a href="https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06">Analysis: US PC prices rose 10.5% in the year to November, while Eurozone prices rose 13%+ in the year to October, more than twice the overall inflation rate (Financial Times)</a><span class="k">Techmeme</span></li><li><a href="https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa?st=Ty6jQA&amp;reflink=desktopwebshare_permalink">Harvard&#x27;s Math 55, dubbed the world&#x27;s hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI transforms math (Ben Cohen/Wall Street Journal)</a><span class="k">Techmeme</span></li><li><a href="https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7">A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&amp;P 500&#x27;s top 10 gainers, each up over 100% (Financial Times)</a><span class="k">Techmeme</span></li><li><a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxQR2hhUVJYSWh5NTB1bXFqV3dHY0hSWElZSW9OdUJWSERtOXRzUm9VMmxsV3l1NUxNMW9OMU1HaHZ6NnBWbWNfaG1vdU1WVEZCZm1qS2lmNzVHckFPVHZ6LS15bERpLVYxMEtiZDI0eG9GUjFsd2NvWC1TR0xjVWZ6aEI3T3FUWmFjV0lEdkdWQTdZX0E?oc=5">AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20</a><span class="k">The Guardian</span></li><li><a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPRjlJRDRUUjJQUUpMX3NKeUJoeEV5bHFDU20zMkZra3JfNS1wb3NYdXE5a0E5V1FFTW9UZDdwdWp3S2FDMnF2cWlIc0NqQm1VTGptS2MzQ2FadGh1VFkxWl85TWwwemRlUmg0dHdOcnNvQng4ek1XMjRDN0Q2Y0RJTE4ycW81bzdsSWhnd0lQcFNlVHF1VnQ1a3h4QkV1SmxmbkNuQkpDalB4R2xUNEN4MEJ5ZVAyMTZ4TUNFVU5R?oc=5">Anthropic CEO Dario Amodei says AI extinction risk is &quot;much lower&quot; than 10%</a><span class="k">CBS News</span></li><li><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxQRzNGZ0NyVlpES01pQnpldktkRktHNzR1Tk5QWHduYVgwdXZrUU42LVg1YWxYRFFJdnVfYnlYZXlJVFZSaVZkdjM3UzRmZnQ2RFEwQlFHWGlBNGRPODdEMEJIT2xjdmFnMDU3SXRHUElieTl0SGVQckJybmFFMUtuMjhfdzhYbGE0T2dEcmc5a3FYU19hQU1GM1FVXzRYNUhWQlI0UGNBY2sydWFodmo1NTVEWllmdw?oc=5">AI Crash Risk Gets Xi’s Attention as China Faces Off With US</a><span class="k">Bloomberg.com</span></li><li><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzV4STZ4VXY5MjRQdVlfaW5Sb3ZCcDNUR1hFVEQyYW9LN0txUkE1UzFRRjlwbFFkVnUxU2FHQmRnOEJZamxTd3o0UTJ5X2pNajZTUmx1TXBwcFR0YjdxeHBOMlNNSHBLQ3pFMEJyZ2tfV1E0cDd3SXE0MksybkVvMWNDbFhoWlJHZkN2dkI2UXh3NjFuR3puX0xXUzBMdHJWVVZxT2lQeTFRV21kNzRLVVp6Ylg?oc=5">Billionaire Meta AI Chief Taunts Mercor As Google Pauses Work</a><span class="k">Forbes</span></li><li><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxQcEVHdU5xNTJhcldqOXBkN3VtMWRENDFCLWNGNGhnb3JDRUtqeGtXREpTSTdmU0FqS3YzSVIwaEhlNGQ4WXVDd01jaHJacXN4SGtjUXdlS3VJaWxwXzRYemVVZXBDNC1ReC1CSTBOR2cwVm1KTnV5dXFOYlJlNGxhbmQ3eHJ3MXNDaFBXelZBb1ZsN1BJd1Fyc1JNZS05UEtHenBod0tyWUFQbWZSRzdWNmNKM1hWXzA?oc=5">Lawmakers Push a Novel High-Tech Fix to Keep Nvidia’s AI Chips Out of China</a><span class="k">Inc.com</span></li><li><a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxONjZGSThtWmdaSGM0dlk4d1VKZEQxZENXQUpxUWlGTnBvRUY1SUpzYzNMSVV0bkhTajd2bGlMRm9LRnR5WFlNXzhRT2R1MXFBZldMNkxWNWlEWEttRVktaHQzTEQ4OE9wQS10UUtqakhQZlJVUF9EbWNuMGFxZ0I3eGJvdTF0aXdRcGE1M3FTOUFQVHEzM1pMczRGbnY?oc=5">Ivy Tech looks to reshape student success via $25M AI initiative</a><span class="k">Community College Daily</span></li><li><a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5">Anthropic CEO Amodei says AI technology is &#x27;unpredictable&#x27; and industry leaders need to be deeply concerned</a><span class="k">CNBC</span></li><li><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN09wYkxpUFFONDZvVUZ6XzBTTFA3WXNwczdkbjlHVDRNOWZXOTRKTnZiZnp3dExTdnJVdTh1MmFuZm5WdUhVbldBWWRKeXBnUjlaRWdDMXQzUXVKeVpJckItNVlKWmZrbkw1a0M0bHI0TXEwSFUyZVpmckdJT3UzN1dfdlBfeHhLbDFiMHdsbUpVaUZGZ09jdW9iSzd5Q3hRN19PeGxnVVNzSXNXSm9WdEhjaTltMl9xUHkw?oc=5">China&#x27;s Xi fretting over AI&#x27;s rapid growth, nervous tech could be too powerful to control: report</a><span class="k">New York Post</span></li><li><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPdmZYUW5OeU5UWFczTG1vTW95dGg0NUN6dU9PdC1ucUVKS0puZWJLNno2b29DeFF0NjFhU1VZM3BPTXQwc3JHSGh2TDBfY09YdXRLVFBidUJ1T3NJQ1JMVGZ3OWNEWTJVWmdZYWxQVGRWaV9hU3pqeG5kYldtRnAtYjVHM1R6dWZRa3VKZWc1dUJIWllZZkdYNXVTdWRWb1ZFbC1KT3k5QVo3RGVLX1M5OWFXTVVZaEVONEVYXw?oc=5">As AI changes jobs, Microsoft sees a cautionary tale in a legendary tech industry flameout</a><span class="k">GeekWire</span></li><li><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE5Vbi0td25ha05yNnhOQl9JTzN0ZEdZV0YyZzRlcXN1bjVXLXlfYzB1RXI3ZW5nX1p5UGRzMjJIOXZQaGUyd3BlM2V1SDBWZFhnUjZOOUpFVnQxZWt1M1Z1TUZNbk90SE41eVBFQ2Y0QUlWcHM?oc=5">U.N. Outlines A.I.’s Potential for Child Harm in New Report</a><span class="k">The New York Times</span></li><li><a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxPUlpTRnc2RXZkeGcxd25WYVZYRGxQYTBkQkZLMVRaSm1sRl9ycUhQcXpodmtUVGI1Wk9TU3J0bG9yWWE4RS1CdG5rYUkzdnVGcEFHQ1lTaXhtQU1jSk5xWkVJQ2RUZ0ZlYjBIRkpYcmFmNzBRXzFfeEFDOWNOOWhjd3Z4ZC1GZ0Y3Z185ZUIyeWRGQ1BTbTRQQ2xtUTVISms?oc=5">UK&#x27;s Burnham arrives at G20 with AI aims, challenge to Putin</a><span class="k">Reuters</span></li><li><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xV3B6YWdZNFBKbThUTUFNMHVPcy16MC0zcjliUmZCWXdqLW1KSldNREE0SkRIcHBNaFliM2llT202MXMzQ2RqZnQydS00a3ZwMkxnX1NaZGRxY0c3VDNBNlBpVkt6bzQ?oc=5">Israeli AI startup Wonderful grows ARR from $1 million to $125 million in just 15 months</a><span class="k">CTech</span></li><li><a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxQREdHZmROYnVfQ1JQek9HQWJNTS05VUhRSEZUOUNtS05YX3ZIYWQyOVdoNlVMQnpvUm4xVWQ5THdMYkZoc2xNT1dPbktnT1p1d3ZidlNxN2NudnVOWnBvQlpfWTU2dVFxTFZnY3hiVGhoaEdoOGdMb2wzZ1ZHamJrS2NsbUZyS0ZyNDF2bWR4TC1DUzRO?oc=5">9 takeaways from Anthropic CEO Dario Amodei&#x27;s 60 Minutes interview: AI promise, risk, and what some tech firms get wrong</a><span class="k">CBS News</span></li><li><a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdDNQQ2Q3dzZyQk5Fa1AyQ29EZDNkTlIydXVJQjZiY3Qyb1ZRa0FDQ1hQaDJTdkxidVFDMk8weEI4ck53MzktVXlwZy1abkdZaXFLUDZEcnRnTVF0ZUdLRC02aHBTb0lKazd6N3QxZ2JUbXBMdTNvRE9IS3MzSFpMUGxsRHhhaVBS?oc=5">The Workers Teaching AI How to Run a Factory</a><span class="k">WSJ</span></li><li><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZmxieUpyTEh1UzBKWk9DZnZRMjZlVUhQNTlrTnJiWWpNLWZubmZXeFdLV1gzNlVhQkJiNFMtUDQ0amMtZy1xT3pLT1o3NjVzNGtkaEpYNzF1UmtkU2VLTUdBY1FZMXBmQm1udDVQODhPa2szQ1RSNFludDNRYURtemFURDhZWnhFSGhzRWNSbmItZHhJOXk1cUtqMDBxaVJRa2Y2eTh1Tkx2VTA?oc=5">Doubt abounds in Asia&#x27;s once-hot AI trade as governments step in</a><span class="k">Reuters</span></li><li><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFBxME5jWUVFR2lKSURvSGZLNllmTnh6YmxTbUdpR3ZHeko2N0gtbWZYVzBWcHZwUlNkdkFBajRkeVJqODhLd09nTlBLUWZyQW5YblBjRmpab3NqWjVVS2tpWk1xaHV4cFZZUUtfTHIzcUlnSTE5c2NDeUZtX29keTDSAYQBQVVfeXFMUHkzd0FOemcwczRQRDljd2JQOTNXSW9iRVFCR09TMWw0TFdvb2hoTUg2cVhzWm5VblV1cmgyd3pQdndQOHNqeFlZb1dITEU3M1FvWExlQ185WTRsQ1pBcUZ1OGRkNFNFbVE2bXlMZFQ3ay1OMXVNVGx6elZZWVpkYllMNDFB?oc=5">What is neuralese? Why Microsoft is worried about how AI agents communicate</a><span class="k">CNBC</span></li><li><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUE9qZ2FNQnllWjBGdkJxbDhwYWdnS1FTeDAzU2dyeXZ3dDdzTHZqcko1aGJsV01BTmJIZW10cmZaWmt0eGVrWFhaWjFPaV9hMGpVdnE0d1FIYjZmMzdpZGdDdmZQYkFCUndFWnluQjJwR0hHZXV3Z2V5WnMtMC12MnFxajg0YVFkeFRMQllpUDlGZ1h4bVoxSmJtd0gzS2c5MXVaNlVVREdIUUE?oc=5">60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI</a><span class="k">CBS News</span></li><li><a href="https://news.google.com/rss/articles/CBMie0FVX3lxTE8tbnRBVUNwcWhkUWROYW1McV9qalVsTk5oTzhnMEdUMTJUZ2habUlhbHBMMXFGbDhlbkgxbXhVWVIycDM1MFF6LVU1T0Fjc09vamphRTlYX2l4N0J3X1NvdlJ0TzRlMU5NV2RTXzNUd25uRHY3dGMxRjV3dw?oc=5">Companies Got Workers to Use AI. Now They’re Wondering Where the Return Is.</a><span class="k">WSJ</span></li><li><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNNF9ZMExjZGpCUlFMNDN1cEdRUE5fNE8xNG9MNHg0SjliTWNBMkNXeDFaZm5wcHd1THVXakJkaWt0YWRXYk15dDZoOGJvRmYtRTlweF9kb3ZWRWVmdkJlVkpfblM3VjI5ZnJHeURTX0RjUXRxMVlQRF84RDlhdVJrZnJGYzJKZ3pfLUliQzVVOU9PSlVqQTZiUnZnckpuWmxRejFkbnhaaG9lby0xWWJOdmR3?oc=5">Anthropic&#x27;s Amodei on how AI can help study and potentially cure disease</a><span class="k">CBS News</span></li><li><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxQT0lmTWJKLXRmeVZOSmtIZmZWZEhEOEpIMEFsWndpUkFVTDhOQ2hjeVlicmJEWlozdzZUNlJLZ0x3Qy1FdFhNTlVLc2Y3cHkyQ09ydE1NVV8zQXplUGZocm9rdmVycDgwaktPaUlpV2dmRmx4bFlSSTdCUTdtVXpmRnZiMm0yaWFwYmc2Q2s2LVJWUFppYjlVbGhyTk14c1dBcGFVdkF3TzZTdWJkVTlXV3FZdlnSAcgBQVVfeXFMUE04bmk5bXVmalZzMU41VXlzY1hfbFZTREdENW9NckpVamxPSHpnZ0x4M0ZBR3ByUXZfaEJsaUxSMlhmLXB5TlIxMWNJbWNBeFJmYXpDMFJteC1vcU1OeUM4bjZjOTM0NUp0eHpJVmh4ZF8wUmlDOS1YVUlUR1RaNnZTUEI0aGE4TlFNMm5MNGtKV3h6TnNRcUZkam9PWllQTnhuYVE4TTExZTNiR2NkZXZjM0tteGNUS0JncVpYVkZ3dEN2bk9mM0U?oc=5">Hawaii robotics teams advance to world championship after state competition</a><span class="k">Hawaii News Now</span></li><li><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxNem1QSmFjZ083WlB3RGtXTjdxdWhLaXpyY3NmMTZDeEVBNFFhb3NmS3hrQkJTVUF2aHRQUWZiVk5mUFdWcTBEak9yVERWQXBjb0daVU5MbVhNZHJfRUxVY0RvbF9MS0FLUGoySjRPaG80WlRUckFyc3RMWTl3U2J2MUVuVDRzOHRvZm1QY0tlYnhlc3luaU1UT1Z2SnNBc0JjSGtfbER1OGhTakU2MlJ5aDFVMi0?oc=5">AI Can&#x27;t Make Your Hardest Calls: 4 Ways Leaders Can Own Them</a><span class="k">Forbes</span></li><li><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxOOTZHbWpPWkhxSHJFNGtqY3kxelN3ZWNXVGZmZzFhLXZ2VE42cXdtT2RBNmRRQWMyTGppTkV4LXVCTWV6UDd0cUVRekVhTDMwbFkybjd2UEd0VkRoeUMwaG1YRy1VWDZJR2Y2Rm1uTGNRWDl2WlZjMGliQnE4LUw4UVhZZEx2OU5oYXBSSTFVNE1qRU1WSDQw?oc=5">Snowflake Stock and 2 AI Giants Facing a Stronger US Dollar</a><span class="k">Yahoo Finance</span></li><li><a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxNaVZkWjlxNEJZZUFyUlcxa2VzWk42UkxFYVh0ZDZTaGhBeDlLQVphYkJWbHVURF8waW9sRHlrdy1iNnJlMGJ4d21aWEtXTXlxR0FndEVVellmMGRCLS1YTE83MVprbm9hTUVKVjlwUmpPZzlvT2VfVmRnTkk0aFlVZ0FaZ256ZUJDLVR3WHFKZ3c2OHRpeXRLdmZRaFNVb3IwRk5B?oc=5">To AI or Not to AI?</a><span class="k">34th Street Magazine</span></li><li><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxOc0dhaGJHVDRIdTRFT1hnU1pXRWhITTZRMW0wOTlhdUhqaXJ5MjRvd0lESmdpT19oZUJNdDVKT0E1R1g5TWpNQ185U3hqU1p5dTBJUGlIR3dXcFlJejh6Q25mRzNIanE5MmNRY0pLbXltQ2hsUGRlS0JLeWlURXNRTzhSU21JcHU5SW5fQUZjdmFsdGVYUy1ycDZTUmdGdmxjVWZFNjlZVHVDUDVsUmfSAbMBQVVfeXFMUE9NYnB4SE9PU2JHVm0xS1Q4V2FHWU8zMnR2SVpKOS1zdWZ4Zm44dEpteU1HX3pOVHNzMmtPZHo2OHBfcUJ4VTg1UnRkYVhFd3N3ZEIxLWJRNzZDWUlBRTV0Y3l0NVZnSUhSSmdqZ2JTdnBmRE01LUE1UHo2aVd0UHk5SXhtV21GNHBiTjVKUDBWMDRnTmpocG8wNldQRjlGQmQ1Y2Zfdkg4T1RIYnp1UXFtUUk?oc=5">Fears of an AI bubble have waned, but not gone away, as 2027 nears</a><span class="k">Al Jazeera</span></li><li><a href="https://news.google.com/rss/articles/CBMid0FVX3lxTFBwMmtyMmZ5WFdZR3hRNlhXRnd2bnB1cUI0eXo2WjFWT1lzU3B6VkdqMmNWNmxUMWZ5OGtwbHAwX19iejFST3BRVFNiUkFQMl9xeFhQanltNFU0UC05TjlOb2VXVGlseVlpaGF1MllUVC0xcUJTTllz?oc=5">Opinion | Who Decides If an AI Is ‘Aligned’?</a><span class="k">WSJ</span></li><li><a href="https://www.bloomberg.com/news/videos/2026-12-14/ai-trade-doubts-lift-treasury-demand-as-growth-cools-video">AI Trade Doubts Lift Treasury Demand as Growth Cools</a><span class="k">Bloomberg</span></li><li><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPQVJnSDUwZW9OV0FhektXMlVVNU5iWFRKc3NGdFZQUl84TF9qZEIwWTZSb3RFT1BkWUJ3Mk9mdVFCbVNWNjMyQWYyYlpQalJMMGZrOW1RaDdCMGpoeGVEdUJFeDhBYU1MMl92a3NsdG16WHl3RXNxbHNiWC1pRDJLS0VPbjg3c0FHUXhMYnUzWi05c0FldEtRTDZMMW1LcV9DbkFFOEF5M0hLVlVC?oc=5">AI agents are inventing their own languages. Should humans worry?</a><span class="k">NPR</span></li><li><a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxQX0NZbGVmZlNZajRlTHpoR3NsUWpNUDhKajRWN1l1SXVuS3Y2aWVTSXItczNhLVZ4UmFuRkpwd2N3emI2T0d1YVNmSFA1WS1XSFlwS3Z5Z1k4NkVJbVVMMHR2UnZxZXl6ZHUyWUl2ZWc2dVF0MlQzaXNtazdBVW5fdVZNWEZ0a2FJeVE?oc=5">Opinion | Can Artificial Intelligence Write Good Novels?</a><span class="k">WSJ</span></li><li><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWVlISTRPYlVNVmlYbkUydlBZcExoUEQ5Y3BGOXgySVZ5enVsMElBY0ZiUS1qSmlmaGhlQkpNNV9ISlRhY0VjVHRYZk93LXRzRjBzWHk3Tjl3cVhNdk16bU5nTGg0VURmLUlzclZkRGlGay1KejFNTWNwaV9ZRWZRc3BKanRnbHBObl9ydi1OTjFlQnQxcDY0V1NOeFctdEhqSzBSX0RYdkNoZw?oc=5">Joe Carnahan Used AI to Help Him Write ‘Bad Boys 5’ in Less Than a Month</a><span class="k">The Hollywood Reporter</span></li><li><a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxOeDVRZ1VlMEZWQXRsZl9Dd0RVaXFjT0JiZlZFTWptZmkwYXc1MWtWOVppQXVuNU9Hc3NnQ0JNUW5JcXlyb0stV1h6QlNVc3FHQWNSalJCbTZ4UXFJRXk0R1JjZnpycXkzYTdWS081VzRiUkl4Zk9ydi1XaEd6OHF2VG1DX1h6YTJidnfSAY8BQVVfeXFMTTEzSG9vVHJUR2gwQ1RJanJWYS05UWlvQnF0N1gzR0FEb0RUWVhfWFV6Ykd0bE4wYkhodEhwYklYQUxwVTdNOXVMSGl3WGFkMG5YZWRnZmxfMFZuWi13ajFhMVFheklJeUhpZExWc2ZpbDhuZ2V0OHBTeUVCV29PeVFfX1V3VWM1eU9iUV8yUTA?oc=5">Raimondo blasts Lutnick over chip export controls: ‘China’s laughing at us’</a><span class="k">The Hill</span></li><li><a href="https://news.google.com/rss/articles/CBMizAFBVV95cUxObTUxRTZOQ1NzX2dRQ1gtaTRSLWx2ZHRjZk9RdTk3T0VxT2hVVGJxQWxXaElmQmk5akpNQm1ZNmQ5eW9UMzEtN0RsdEx1STJhWlJYUTVleUhPSS1JT0JZU0xSR2ZKdnJnazBBRmVjU0M0Q0hwVHd6NnNfTW50MUU4N1lqX2xzV1plQXJBLXVTZ3ZwY1lCU2M4Z2ZTaXNYWURhb3hLampkMnhMQzhmN3JSSmVfXzBNd1BCZ3RuUTRkYkFEc3l0NDUwaDYyWGk?oc=5">How Do You Measure an AI Model’s Values? Cornell Researchers Are Asking Other AIs to Judge</a><span class="k">The Cornell Daily Sun</span></li><li><a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWHMzRWlaNHBGaGxSbHdiU3FxaVBRZkNLc2ZjLVNONW53aWNqNzhSSFE0VDJQcUN0X25mOG9paE9rOUFVUlNkcjA1ZWkwbjRzYnVic0wyN0ROZE92eHgtUm56aTRrc1pzcUl2Z2hEc1FINEY5SU5mZENoclhYelFHZ1AtZnNQT2h2VTBOQlFBb3B1T1hacVZ1Vm1CWWFwRERJcHA0RFQ3S3hCYUxaX0x5SGVvNWMzdlpLSDZVSGJoNno?oc=5">Geneva Dialogues on Artificial Intelligence and the Environment</a><span class="k">Geneva Environment Network</span></li><li><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQTN3SFV5ZUpjcERQdjUxbUNvc1gtWDZZTDIzN1U3WlFsNmRYZEhmMG9hdDlDZXZKWmJLd1dJTDBPaXdqNmI2OU1NRmFMLVNKYlplOXFHeHVOU3cwYVlvRXpCaEI3ZkI0bDFJSWRybTZ4Z25jTWRXeEpOdXV2WUZRbUhhTl90eUVPVVVEQWFqZzZYRFY1cG9BTUFVU2lYYTJaaXRSTF9hSmZNaUE?oc=5">When will AI start improving itself recursively?</a><span class="k">The Economist</span></li><li><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxOcFRpaVBEaTFRUGV6Ri1SZEJ6OTBfTW11NHlQaHFlUkxkWURYYk1BQ1BRUDVpcXRHTlowbFdHZGhWODVqb2NkekpleERSeVRPcmNlYWFQMVc3N0tSZUJ5LXl6dFVMOExmcHd0MFhlS3JMeHczQUV1MzBESEp4UGpIcDRHYld3dkhFX3FyVHZvY0ZHcmFfOUxB?oc=5">3 Canadian AI Stocks With Revenue Growth Up To 105%</a><span class="k">Yahoo Finance</span></li><li><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxPWS1rNmlhbmNxdkJfaU9FR1pxdEh4MGdOWUdlZDFCUUstcXJmVEhoREIzYzI0NHdOS05Jcl9MTkFRbFNxT2VKd2x6VzhuWDM3SzZDdUpaMDZiUy1tNHlEU2RLQnd2YnF5b1BweGdRWFV5UkFDeFQ2Qkt1c0sycFhhVzFEQQ?oc=5">The AI race&#x27;s ultimate endgame: One company</a><span class="k">Axios</span></li><li><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQRmlaLS01YThYTTNTWEhPWTEwcDJVRlp4YzE2VmdiaktfOHgtQ1dEY1RVTTUtNE5mVjFvUXlKanREbzNSZUZEMGtxOTVCVVlBOHdJOWZxZUdKUERHcHZQUkVDdWtjOFNSYWFweFZSWjJLTXhPa2JNTERER3RGaWY3Wk5xMlNWcFkwOTExNC1EeVdxbE1CN0Z2UTJYSUlsT2Fu?oc=5">Stock Futures Rise as Oracle Earnings Put AI Debt Fears to the Test</a><span class="k">Yahoo Finance</span></li><li><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxOWG5laXFmekdjSzduVFRkNXhpTmpXOFE1VlV4c2NLOHRaUXJsSEd3MWNIT2xXVTEtaGg2SWU1TkVJRmNwLUZqM1ZhU3ZRS3ZVMUpORm5hTzFmZVhXNlJtNUNscldxdFFxRFM4c2JYcmRxSmluSUxjdXdfVDQ3WlJ5OHB3OA?oc=5">AI keeps stranding hikers in the wilderness: ‘Talk to a human’</a><span class="k">The Guardian</span></li><li><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPVkdhUVVKOXk5emYtRGFFY0VLaDhyNHRuRXNjS0FNUUZ0aEtpbEtoMTI2aVFfWXJFZXFmVXR6QXV1OWJkYlR4clE4WHZZUUx6T0VEZ2plSFZDajVGTnJhRmRvT2E4MlBqQTh6dk54V3JJWjFmOXlyNVNsclJFdlZNSm9HQmQ3bGFhNDdTdTZ3cjhzNTRsUldLUGIySVEweERPQ3NpenI5VGxjQjZ0NDV2X1d3SGhYY3kyRV81OA?oc=5">Oracle, Micron earnings put AI spending and mechip demand in focus</a><span class="k">Yahoo Finance</span></li><li><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxQeC11Sm9UMFBYcWlpaThNVlR1SWNSQVdsVURoRjNQQmROYjBCalowYzVqR3lSY0dGNXFaX1lJTHpxM05xd09SMmdnNHNHUzFHSFE2d2EyUm13Z1RiaVdhQWlUaWxKUEFXaktJNFhhd1RxN1VtLTdKQlB5WTJQTWptbQ?oc=5">Fox broadcast shows 49ers graphic with creepy AI-generated George Kittle</a><span class="k">SFGATE</span></li><li><a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxORjRPOVM3aTZKSTF3NWNGX3NFaDZQVFAwZkFRa2JqVzA0ZF9ZLUdsMWpmcDBGYkExSGw1YzNMZHBIdjZsRTZmYnRuZkZFY09DZnlNZVJoMGt5SU9ESkZxaVM0QTNKWmFNeERXZFhrMS1fbFdqZVkzaDkzWXF5ejZ6eUU0R1pPWTBNUGNvZWhhdDVMcFBX?oc=5">Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook.</a><span class="k">Yahoo Finance</span></li><li><a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSzlQUjRNRDZVSDBXQmd4RUp6eTE5ZHVFX21rQXo5ZjgtenpoV1RSUG04N0REUHFPRGMyWUdHb2ttNWNScG1obFRXYWQ1R3lZcmUtX3hCaDhrWUh3TWtIREZjUmVFcHhkeERPaUEyUG1iS2JkX2x5S05tbjBoQ1pfc1pjeGpVUTlGd2dCbVUtRXNRVFBFZW9oVXQ2UDl2ZGgzZUk3WXJncmhIZGNpWjJaZ0MtZUkwMkE1enVYdmtBajRIU1RoVkNOZmYxd2NDQnBVd0HSAdcBQVVfeXFMTzMyTzNNX0VSQTFROTJtdUJ4MUJKMzEtbk42X2t4blFWVzdDMlRnOWhBa1dFWEVNWHdYT1RPLXV1LVFSQm1aN0dadk5zdjBTcDdkdU9RelZxUV9Xd0FNaFl5Smlob2hHWjMwdUlSQWs1VU01SlhHQXlxMURVOV91NEZzVzlyU1B1cW4tM3dmT0ZJY0xZcEFJbTMyUWhiSlFQTElCeUxQYUhJNjhhbnYweWZLYy1hVmdpUTFvWjNvWUl2SEktS2R0c2pfcDBDUUZXYUxEQ0UzUkk?oc=5">AI agents beginning to communicate with each other in language humans don’t understand: Microsoft exec</a><span class="k">WKRN News 2</span></li><li><a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNUDJJTGdnTjBkclZCMXAyZnlJdDFmakJIVGU4Zm1nRmxoaDdTRDNTb2cxWGhlSVNEMnBIWVdEeUFWczU1UnNreFZxSE50cWlQRGs0WVpaMHZ2SWx5Q0hKZVZkX1NaRGZOWmtJQzJYUWpFNk1wUG4xOEdhRUJXMGxpNTRJT1JlTnR3SGZkUA?oc=5">What AI is doin’ to y’all’s Southern drawl</a><span class="k">Florida Politics</span></li><li><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxPWE1YX0pYY2VoYnd4VTNoQ1ViTlR6Qko2Y3VFdnE3SHVDMjBGMUUtVWJxem1vU0V0alpsZ1dNYTNvM2oycldLT2FTaDFBMVFqWFJoTXZmOWhIUWxZd2xnWXZyWnVEMXNBRnQ5Z0RoY2d4QU1rWXlyUlpaa01KcEFPb0JjZlZPck9WMnVYdFBkWGh6ZXVQbkVnbXBsZDdtbmFZOWVEa2h3?oc=5">Southern Baptists join list of leaders opposing AI personhood</a><span class="k">The Christian Index</span></li><li><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ0gtb3R0QUM4aVptcjdKWlBZWjBfSW1IRTR1amg0eDRVTEtrLWdjQ2JnWFZFVzhzNnV5NjFMYzc1UUhEN3J2bVpueTBIaHhfLXg1Y3pzcEZ0MWVjRUROTlZFMURVSjA1cm5KQ3RlVnJsVE55M2IxZmQxZTdvQnlRanJ4RHBsZ2RneEd0X3JLVE5YOEZjdVY4aEEzbEEtTzJpM3F2QkM3MERVU0pxZlRXY1RhYw?oc=5">Computer Prices Jump 10.5% Amid Rising AI Demand</a><span class="k">PYMNTS.com</span></li><li><a href="https://www.scmp.com/tech/big-tech/article/3377923/good-chance-major-banks-will-get-taken-down-says-godfather-ai-geoffrey-hinton">Good chance ‘major banks will get taken down’, says ‘godfather of AI’ Geoffrey Hinton</a><span class="k">SCMP</span></li><li><a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxQaEhZSXdaOThnd3Q2ekxOcDFfRG91ZUt5TVQ3amQwQmplMzhzZFczZzhyaUJRTEU4QzZZWlBNX09CNUdpM0hicU5ienc2M2tUaGswdWtibmRPWjRRcHN2eUpwMkd4bVQ4SnJCbENRRzJweFV3dTBlX3dJSWIwVFBiZ21Zb3RseEdzV0FrYlgyaUdRdkhK?oc=5">Schumer and Gillibrand Face Scrutiny Over Family Ties to Tech and A.I.</a><span class="k">The New York Times</span></li><li><a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxQOHloTlJ6UjRuYzNTRVc2YXp0UFo3X18xMkdHZkZXYWh5dVFwc1hyanltOTBHd05VRnNoNW5LeGdGS3VlaHBKd2JVdk03WEt6UmhZT0lDeF9mMnMyeHFNcF9WQm9xZERiMDNrUUNFc1puWEdmM0ZQaEdKVzNmUW5uSU9fN2FnU09nRTlkNjJyMHpNQ0dNbllSSTZrNVZPdHNodnpYSThWWFFaaF80RmwwNlpFNzdtaW8wS1h5WkZPODJBRC15?oc=5">Only six national AI strategies address equity in higher education, WAHEN review finds</a><span class="k">EdTech Innovation Hub</span></li><li><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kdmZaZkJRQnVHNHRadUM3dVNrWXJxNUNDaGpYWGV2elgyeDRYdlg0SzRTRFFNbWZCLWRHYjJCazVBUkZYdVNoYTdFZEN5ODNodkkzenpFRUtvaWFIZnU0cEhSWDlLYkU?oc=5">Healey says AI development has gone far enough</a><span class="k">Daily Hampshire Gazette</span></li><li><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pTDNsMlZ0dV9BSkp6bWtwUVhKOWVKMnVleEJZWk9FQk9uZ1BPLTlrRmZ4MGRmSzBQYXE0djBvUllLOWNKWXc4RWFpQk42SUdFTzdDSzJnZHQ1ZHZFU3RJaDV3dFRLN2l1?oc=5">Can We Stop AI Progress? Should We? Plus. . .</a><span class="k">The Free Press</span></li><li><a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTjFONXY3ZWhWRVNyOWsxU2VRQkYzbjdjdTRVWDVkU2VVbWFKZkdSVURidXRNS1ZOSFhSbE5iLVo5V3pWX29MUFJqNGJ4cDBaQlhXRG5rcnpKNC0wajIyTXRENDNodzJVMkxZMWtOZFlTRVJPOTJ4TmRjNGx6RHRwMkxlWUZFTGxIdlFkQmpCQU5Rb2c3enF1cVZEa1ZiVmtiMDVfSmQyMHdjaVREV293VGFmMkRTcGZhNVJoVlRIMlg1cHZRbV9ZOTQ2b1ZtWnJ3ektneg?oc=5">AI is the new uranium. Here&#x27;s what that means for our world. | Opinion</a><span class="k">The Des Moines Register</span></li><li><a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNNUxFbVZib2dxN2RiTlplQzVFUGQwSWkyNDNKVjVad3RVeWt5eUVPUkRDdHU0VTJuY1FPNkFNdkV3MWZYMjhSamJ0RXA5d2hQM2ljT1ctZUhac1c2SVVVdmlfcG5DVTN4dENybHBqdnlwY3loWXNMUldTVkdpdVVpNDM4VnFUNzJjSm1SVQ?oc=5">America’s Entire History Has Prepared Us for the AI Moment</a><span class="k">The Free Press</span></li><li><a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUVdaREFnVlBQbFBwWDV4UUtCV0ZJVmJ2ekR4UFBVd01HeHZnMm5OSG1tTVV4b2dSbkEtMWllZGNNZmQ2NmpSLXFudzlkVFJWWFh6d0ZTbWdhM1JlUlNrSXF0THBlbFBpSE9DRWZJWUNuZWVOWFp1TU1WYXp2QnNLOVNHV3gtZTZXZDMwRDFHSmhGT2FjaG9TUzQ1YVdnWVA4Y2U5YmdrbGhNYVZYZEFhOTE5a003RUUzYlVla1FtdGVYakdkd1BXNWZ1Skp0Nmt4YkhDc1FneGJKcTjSAe8BQVVfeXFMT0lXbm5FU1hWZjRGdllobWtTWVF6bGRUZ3pCRTJtMU1vRHZmMlRrc0hZbTdWTWV5MkZGcl9aUkJHVkUxbTBvdUhmNHh6RVY5UHJ0a25XbGVxYW1DWG1ncDdVdmlxTWdtU1RSd29xRS1nd2VBRnlfV09PRnRDWEVVaWJRNS1MVEtrSWtXMzkwcldLczF0UjZ6WnVIeVc0WmdVMTFHVmZreVR3WGFqOXdYYWZMelE3eXcyeFV4TW5xVHpaUVlBRW1sYnpLNE5iVW1scmY5Njlxbmh1ckREbmhxc1R0NUV0SVVkVjk5MTlQTGc?oc=5">An AI teddy bear for Christmas? UW researchers raise concerns about toys that talk back</a><span class="k">KIRO 7 News Seattle</span></li><li><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxOc3JDU3FmRVlaOWlacXZqTXpNOERjN3NxRkN2UmtnM09iam04aEFsSlA5Q3lJLWJKNG1FRWlwVkdQb3RaZk4tX2ltOVpsWldjRkU0Y2I2TndsZDR6dDd1V3dwNXNCRG9zaVpGNWdpejVuM2ZKSkdMMmZjeGJCVlZiTW95YWc5UkZ1Y1A5NTladWpyX3FISmU2cmpjM0JLVzh1dEdYN2VjbmNKVGVOWVZwa2dB?oc=5">G20 summit draws demonstrations in Miami-Dade over AI regulations, Ukrainian children</a><span class="k">CBS News</span></li><li><a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMXd6V1pVaUFvTS1fMXlSSlZfeXQtWEtFaGx4ZzAxWDcxSmtqS3FsOG1WcUxnMk1xWnFuN2lJU2dzWEtLV1RFZXhwS2NoSjljTno2QXpEelZ2Sy1fYUcySkphTHhkQUxhUnVXV2hVRHFtVE1vWTNSMG1VUWgzTmRXMVVCRjZORmJN?oc=5">I built 2 AI &#x27;symbients.&#x27; Now, they have their own money and call me their &#x27;flesh ambassador.&#x27;</a><span class="k">Business Insider</span></li><li><a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPWU1HOEJQMXo3Qnk2SU40bnNKVTRWUkg0YkdMcWV3dGtSb1BxRzZiTFNVQ0JXekpzNDRVa1d6NWdFUFE3UzJUdXlWdWJjbFpESG02NDd0aE4zWkZVV3l2TjBiZ1hnX0FVTlJBb1ppVl9RbTlMdWR2elJrVEhab2V2VlBwMzctOWlETUlfaXpyWVluRHBITV8yalZYcDN5ZlFOUUE?oc=5">Opinion: A 99% AI newspaper could be coming to Asheville soon, and that’s scary</a><span class="k">Asheville Watchdog</span></li><li><a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxNMEV1dEZNclZtbnpRemVNNlJlZDBpWTZsa3pCWlhVckpSVWJnTU1TM0d6VXA2U3FPaTZLTG5GNkl4c1pBQXdkLW5wbUlTMFdSaE4zVDdhak5YMVRMV29ac2QybmV6VW9zVHdBZVR4bks1VkgyUTRSbTEyYldwYTRMZjFEOUZha3pPYnpybzY1NkVYQmdo?oc=5">U.S. stock futures rise as Wall St nurses weekly losses on AI, rate jitters</a><span class="k">Yahoo Finance</span></li><li><a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQdFVMQVhzMnRwa3VPcWhRMzhubE5vLU44eC03T0Q2RDctdW9kS2ZCN0N5T1NtSG9RLW5rUS1CYkwzNkdFWnF5bFpmbDZuU0RWZXNOSV8wbVg5VXFtMEdDM1pxakdNQnlqUkxwZ2d3d2s0bThQaG5SV3hGaXM1VWF2Mnc1SHA?oc=5">What&#x27;s next for mental health AI in Hong Kong?</a><span class="k">MobiHealthNews</span></li><li><a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxObXdrTzZja1RiWFpGQ1R0WjJnRUZDZFJHb3c0TXBHUDVISzhPdXplMHFXc3c1SGhsQUh4OHZLWHB0Y1BLU0p5U0JhYnNpNHhBbkhxcmdQUFdYQWtYSmZiOU8xWDBxR3VzdldkcGd5WDVmWkotR1BxME9XWkMtdWRvbjFPdWJaN2pEOEh3MTlDMHM1bjJOa1dXU1hUclpOMGhDQ0lNS01mR0xJd0UxYnV0enphZTZCZ2toeE5PbkxOczgyUFA4dVE?oc=5">South Florida pharmacy uses AI to catch shoplifters, alert employees in real time</a><span class="k">WPLG Local 10</span></li><li><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxNVU9aSFB6bWNlMkdvak85c3lZNVJCQzM1NEl5WENJR3FRZURycVV5bHMzVDJZVXBwcThyQ0h1eF9IeUY1WTJzblBnUC1JN2lXYThTYjNnUWx1c1dIUW5VVFF5ZnZUSzhrYVJjX3IxRHZDcmRKSXFDa2tBb29fRWo0QVVfT0N2MWxWY2R4LUJUd2tVVVcyTWZsaGFHUC1SSVlic2VzREFn?oc=5">3 Semiconductor Stocks Retail Investors Are Watching For AI Infrastructure Exposure</a><span class="k">Yahoo Finance</span></li><li><a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE80NmNyMk5tR3ctcUNueUl3cTk4X2RFdERCbVRGNkZKd3NQM2NTZDZlZFdEeldNcnl4RzNqaHl3RGhFdHgtZHo3Vkl6TnF0dkQ5UUUyek9abUM4bk5LMlMzdmhEaE1JeXpmand0d3JMM0dON2ZDSUtmUEx3?oc=5">Why the Dramatic Drop In JGB Yields: AI, Stocks, And International Factors</a><span class="k">Japan Economy Watch</span></li><li><a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxNbVA2eHE0ZmJMSWZtWUYxS3F4QmlPaFY4ckRuWlpqTTF3cjVBTHBOQXJtN2tBZmM3WllUcmdYOXV2ME50RGhZTnpyWUQyQzNGNkkxYVhSU204OTBiel9JZW92MlQ4TnU1MlZpUjZxREQ3cDg3R1BZeHdFU3picjI0UG9vajV6RUdtcjlXMmFkckZYbHJab3Q3SGdqTHJWNDF2M0w0eGRGb2wzdFBCQkpB?oc=5">UMass Dartmouth funds 16 courses for AI literacy | ETIH EdTech News</a><span class="k">EdTech Innovation Hub</span></li><li><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxNZUg1cDVWUWVHSThiQ2dPY1E2RGd0aDVOamk1bzhIRWdDcGFPMmhtc296azhqeGFRSW1MRThQOUVaR2ZheTQwc080VzNvdnRDeDluVTI5angwTDYtMjJjQnFINzh6X2tpRXhoVmlobXpiNVNodGw0V2hEeU1NNmFTNEhSb2JRMkVrZHViUW9LX3hwX2g4VHZj?oc=5">Opinion: The AI revolution needs a human rights framework</a><span class="k">Deseret News</span></li><li><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE9BZFhiYkRkT1NnMi1vTGExYWtxRVBsUldBQUhBZkdZRFVqaFJZRnRLbXpOXzhRam1zckhxZkcwWmxfeFVTUGF1OHpxbERnekJ0S3BxNlkwLXQ1bllYbnlzMGVKSGhFTmNMNjdia3VUWHNSa093?oc=5">LG Electronics Becomes First Robot Maker to Secure Global Physical AI Safety Certification</a><span class="k">Businesskorea</span></li><li><a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxOc0dJLUtzc3FlYjFscC1fX0Yta2VzOWJfUzI3LW9xRDZZanJhblkwaEFMamVjbkwtN1hUdDV1cWNGNGlDbjFFTUtGTmU3SjlkLTVPRE0wWTVHeHhNRVU2UjdJRlhEcjZwNDI2WWZ4cVpJb29NMl9iVXR4M0ljSjdERXZmTzFpckg5MWtxa1loRWlmTERRTG1WWDhmYlExMGpma2d0MDNmMUZCVFVXaG1ZY1ZyQnVVQWFCU3NxM2lpVQ?oc=5">Tesla’s Semiconductor Ambitions Could Undermine Samsung’s $16.5 Billion Chip Deal</a><span class="k">24/7 Wall St.</span></li><li><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxNVG43blFYM0VFNmFRUG5haVliNjJ2LV9BX1ppM0c3M0lnX3R1dFpaSW5uRlYyYmxTaTMtOTdaaUxYRFRXMjZaakN3ZHgyaVA4eGZsb2tlNGVyQ1NwQzZGd0k3Rno0Y0hXc0I0MmNzTmtQNHdDa3RxcHpwcHVaMWZFN0pYdjI3Ni1VZWhaSTUxeTBTUk8wMXd1TklQTzUybUJOY2ZSbUdDY1h1UGNi?oc=5">Fed&#x27;s Kashkari says he is not seeing signs AI industry is a bubble</a><span class="k">Reuters</span></li><li><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxQS0NzZDQxX2ZfMXU0cldSR09VYl9ZNFR5TktuVlpud2ZZODZBdjF1MWJ2QnNBdURWSWJlZlNwY1BRNU5WWUNWdkJpSERrTFljUFUyZExhQ0RUS3JRWi1Uc2pPTldja1dpZVdNbTd3WnBPbGhQOEpiOUMzdVJOUzZkWkxPZExQWldHNzJyT0tFVm4?oc=5">IBM Stock And 2 AI Software Leaders Built for Stricter AI Safety Rules</a><span class="k">Yahoo Finance</span></li><li><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxOR1BlMWotTVhlMkhxT1dsVU5YT2owdkZYVlRmSE1xWkUxUXJDUVlYWlVrOUc4aV9mUVk0UExDdUNHWjhkcEpmMWZ2R3FiRHlQU1ZGcEw0YXF4MkRNOFZnMy1JdVVZdUdkTlljbjRmWTBqWnRrQVpwTUV3cG5IQUVEQ0NnRXZNX2dSZWZkQjR3?oc=5">Lawsuit Filed Over 2025 Cool Ranch Doritos AI Incident</a><span class="k">Gizmodo</span></li><li><a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxNZW90SXI5X1VJZGRldmNlbVdTX2lWdDlhSXlUSllHYmIybWFDa0Mzc1JnTUhCMS04TU5Jbjh6XzZBU1RDZG5JcDhYUUx0MXVtWUpCRGRSLXZoemhtSDFXWFVjNWR4b09zTEFQSmFYZEdGb3RzRU5qVmtqX1pid1V5NzFfNkdPX25fd0ZuTUZBa1ZZZUI5VGJ4aUZLMFbSAaIBQVVfeXFMTmV4aWlpelJHZURQYjlmQjVWRFpCSEM1ZTlPaFRmWXBEREw4YWJzWjF3LTlpTklIMU1JMjZBU3RXX2hMN1ZSclZPNV9zOEFuVlhXR25qTUhQOFl1VlAwc3NDRmZqMVpJMDZ3SXdPREN6cmItRjhIeGIzZlJPbFR1QlZBQ1BISFlNYUlPNVg4aF9vSjlvZzNNSGs2eURRRTBGNEt3?oc=5">Raimondo: Lutnick ‘enabled China to gain ground on us’ in AI race</a><span class="k">ABC News - Breaking News, Latest News and Videos</span></li><li><a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxQUkdjQkJQSmVka2xGbWVIRExwazlFRUhNRXhYSDNXLV9xTlJpWTlqTGRyVF9LdFdVY3h1am91U2lFcWVpUXFLeHpiVGM0cHdObENCdDYzaDFRQWF2anJkaVUyWjhHZG1Jdi1YZWVPaTVUQXZrMFVlYUFXQWc0MmstQ2x2a0t6OWxRbDBHSlZtem1nQVhibFFTbHpIZmlwbERVNWhVOFBVdzg0S1pWT1pSM3pac3VhRFU4b0E?oc=5">Sen Cotton Introduces Bill to Accelerate American Open AI Model Development and Adoption</a><span class="k">Benton Institute for Broadband &amp; Society</span></li><li><a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE1tVFNJQmwzd09XRVNNSkp6MTg0X2YtRkdXNHR0N3Rjb05sbHowbE44Q0xTNTBMdE9qZmRmelM2QldaY1lVb3h6Q0Q4SkY0U2dsZWhEaHA2ZDhtZWVhLUo3YnBmek1OTWdyYmYwZ2xIYmhzUnMxbF9tanpB?oc=5">Andrejka Bernatova on the Energy Behind AI</a><span class="k">The Harbus</span></li><li><a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxPSDV1XzhXMWo3SW5Gekdid0dmeTV1ZTFYbWhmVVY2OTdGc2lJVlQ0aURpanVMZ0FuemNwZjN1MW9vNlJpb3N3NXlkbWhSWEptWVlDMlRpQzhCd1hjNktBdHAxck1rVS1yTm5fUmwtTTFocERaa2xwY2huZ1ppRVI3djU4OTZEUlp3ek5rekYwTTBKWkU?oc=5">Renalytix And 2 Other British AI Healthcare Stocks To Watch</a><span class="k">Yahoo Finance</span></li><li><a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxOOE5HVnNwWnpJc2JjZTZnVW1nZ2FBLXllSmRjblJtdG5sTTJVZ3R0bUwyUzhXaFZvRUtJaTlqR0RlRU9ob2dFMWV6aVFtdWZaTjNzZEtaeGRXQ1k1R054c3FlS2pteWNKaTFfX3l6d1MwbnVGRTRwbHpFMFhSNzN0dFVMUXV0WmplazlaVjVocC1GRjZWQU1Oa0VkYlJZeUU?oc=5">Indian IT Stocks Gaining Attention as AI Trade Crowding Starts to Crack</a><span class="k">Yahoo Finance</span></li><li><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxPOURFYmxCNnZKd2d5UXBYTVlPaVotVko3ZnRlY19kaGNsNkwyaWxMdGxwRERqUmRWd3NWT19LeW5YMnJ5ZERPajVFX3JIVDBRSHhySXRib3Uwb1pCem5vQ2NEVFkwRDloWU1xaFBJMXl6R09FcU1Zc0dFdWFnWW5KNGhVZTBlNlZ0cnBtZmkxeWEzajh0N0haX3NPOU1kRjV3N0tUbGstVjlkcy04dmprWg?oc=5">Nvidia’s Shift to Renting Out Chips Could Slow Neocloud Shakeout</a><span class="k">The Information</span></li><li><a href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxQU1FUb0V0eXlXZWhEQlphZi02SjFuUy1TUk5BOU5oZmdpUkxqaV95dzRzZjNvZEtPWEN0bFNjeUktcXpzb3Y0WlFQTE5tbi1yZUZQZnZaZGRwdkV6RUdjaHRpaXE4Si1COXVlWXNEOUplNTJlczlfX0NBQjNPMFVCc3NhajB3WDhtS21xSTJGVU1oWC1FTlpaZFVZcTZNT3ktOWRWUGVGRklzbHYwTjA3MTZmOXM1ODVfd0N1V2gxUDBERmoxemdldWthUnB2aUZEZU1DbFhFeHcyS005QW5PemxR?oc=5">DW News. . A warning that AI could crack crypto security sent markets into a tailspin. But the bigger threat to digital assets may already be here: hacks, falling prices and a growing crisis of confidence. #dwbusiness</a><span class="k">Facebook</span></li><li><a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdktSbTFpcy1BcmE2ZXFqRFoxcFVtU3NqUnlHcnRXQ0NFd2tzcHNaR2tESnJuRmtrLXFUN056c0EwQ0tIdkhUd0FiMTFiWUc1b1Q0SndTNVdCeWFqQi1zWjJJQUJmeUlfU1U1QW1qdF9zS3p6NHF0X2ZoZ0xONm40bFpNbjhGUFNp?oc=5">Alibaba’s HappyWan Tops Six AI Video Benchmarks</a><span class="k">The Defiant</span></li><li><a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxPa0dnUktuMi1MbjRSakhGbHozdHhZLVNOZXVIYmVnRTl2bmRXeU1GM0dCaTlQQndWSjBCdTFvd0pXTWJDOTAwNkRkSjRWS2E3bnFjYnN1MnpCSFVmeTNGQXRpMTlYWW82aVhwM29HZU85SW5wRDFDaEttcl9kRE1EU25qRGp6WGZhdHZENA?oc=5">Aerosophia inspects Dutch dikes 12x faster with AI and drone</a><span class="k">Siemens</span></li><li><a href="https://www.bloomberg.com/news/articles/2026-12-13/microsoft-president-calls-on-congress-to-move-faster-on-ai-rules">Microsoft President Calls on Congress to Move Faster on AI Rules</a><span class="k">Bloomberg</span></li><li><a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxQN3pOZDNnSzk2N2FGbS1nUVMzblBEUTlFZFl2ZGpPN1cxYkdvdHJtX2c1c1RzcnZoaDVsdHFEUHZVaFh2MjRFZ0JIOHE1WHdEWFVPRHBQX2RldjEyQS1OYUlCc3k5U2ttSHA4Wk1oZkVKUzUwaTh4SXNFUE9IcURHZEtFa2VTYkV1WkVwNDRuX2dDZ1FGU25DUlp3?oc=5">Nvidia Says It Can Track Its Chips. Can It Stop a Sale?</a><span class="k">The Wire China</span></li><li><a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxPbXcxMW1XU1lRVWhTbk85S2ZaOEZhdjY4NlMtN2lTYWJCNTNiQVRxYUJKMmN4MUIyZDA1b1VhVThTNFNQSF9BR0NVeDZLYVRDUm5VT1IxakhFTTBmSlhNMHdKRlduc05wVW9YOEdjUHRUWWlDOTVYVXFCVVVjRUdpV0VzQm5NVlc5d24zTnBEMNIBowFBVV95cUxPOWxGNi1FODRqSjdLNDdsZEZ2ank0ZnRVaEJYdk1GYnhFaEh2NDg1WDNIUWN1dDN2UXRHNVVLckU3d0ZPMkxCeEpRWjJfbk9yMHdJSXhmM2hzSkJKWDhBcjYzbDlfdjJldnFCQnVzSHpHUkcwSE5EN1pXYnBTd05FRnF0ZmQ4bU1wREVQd0lPRUFlc3hudk1fM1J3REFqT2l4NFNB?oc=5">Iowa’s prison system is using AI to try to reduce recidivism</a><span class="k">KWQC</span></li><li><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxNMTAxakVJenk1bmFwa05ELU5tb3BjVVU4Y3lyY1lQUVRoWDZTaVhMUld2Z0lKREhaV21wZUd4bzR0Mnh3TFVrazloRHFpSUVqYXEzd1FmUWdXalJFVDZVRlBHWHlyZWNsSEp4VDBGWnZ0ZkJwcEZVMTlGV3dlQ3NObWplVWswZFRQQy1TVWx3?oc=5">If a Crash Hits in 2027, These 2 AI Stocks Are the First I&#x27;d Buy</a><span class="k">Nasdaq</span></li><li><a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13258">llama.cpp b13258</a><span class="k">GitHub · llama.cpp</span></li><li><a href="https://www.sid.ai/research/llm-output-vs-human-text">AI is writing the equivalent of the public internet every 15 days</a><span class="k">Hacker News</span></li><li><a href="https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md">Deterministic BitTorrent Infohashes for Open-Weight Models</a><span class="k">Hacker News</span></li><li><a href="https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/">First steps on a new server</a><span class="k">Hacker News</span></li><li><a href="https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/">As medical bills crush Americans, healthcare CEOs take home $4.3B</a><span class="k">Hacker News</span></li><li><a href="https://news.ycombinator.com/item?id=50872798">Ask HN: What are you optimistic about?</a><span class="k">Hacker News</span></li><li><a href="https://science.caseyhandmer.com/alzheimers/">I found re-used images in Alzheimer&#x27;s papers</a><span class="k">Hacker News</span></li><li><a href="https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/">There’s more to the AI viking slop that’s circulating the internet</a><span class="k">TechCrunch</span></li><li><a href="https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/">I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here</a><span class="k">Wired</span></li><li><a href="https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/">Nvidia&#x27;s Nanolize uses AI agents to rebuild bloated codebases from scratch</a><span class="k">The Decoder</span></li><li><a href="https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/">Messy, open-ended tasks might not be the permanent wall for AI that critics expect</a><span class="k">The Decoder</span></li><li><a href="https://www.scmp.com/tech/tech-trends/article/3377814/how-chinese-firms-breathed-life-dancing-robots-will-they-ever-outperform-humans">How Chinese firms breathed life into dancing robots: will they ever outperform humans?</a><span class="k">SCMP</span></li><li><a href="https://www.scmp.com/opinion/world-opinion/article/3377696/was-industrial-revolution-good-ordinary-people-it-depends">Was the Industrial Revolution good for ordinary people? It depends</a><span class="k">SCMP</span></li><li><a href="https://www.scmp.com/tech/tech-trends/article/3377792/cant-beat-retry-tax-real-economics-cheap-chinese-ai-video-generators">Can’t beat the retry tax: the real economics of cheap Chinese AI video generators</a><span class="k">SCMP</span></li><li><a href="https://www.bloomberg.com/news/videos/2026-12-14/anthropic-s-amodei-says-us-must-overtake-china-on-ai-video">Anthropic’s Amodei Says US Must Overtake China on AI</a><span class="k">Bloomberg</span></li><li><a href="https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release">Anthropic CEO Says None of Its Models Too Dangerous to Release</a><span class="k">Bloomberg</span></li><li><a href="https://www.bloomberg.com/news/articles/2026-12-14/tycoon-premji-s-family-office-bets-on-infrastructure-assets">Tycoon Premji’s Family Office Bets on Infrastructure Assets</a><span class="k">Bloomberg</span></li><li><a href="https://www.bloomberg.com/news/newsletters/2026-12-13/comcast-weighs-changing-name-of-its-peacock-streaming-service">Comcast Weighs Changing Name Of Its Peacock Streaming Service</a><span class="k">Bloomberg</span></li><li><a href="https://www.bloomberg.com/news/videos/2026-12-13/rep-quigley-seeks-nvidia-national-security-assessment-video">Rep Quigley Seeks Nvidia National Security Assessment</a><span class="k">Bloomberg</span></li><li><a href="https://www.bloomberg.com/news/videos/2026-12-13/disney-s-gaming-ambitions-raise-child-safety-concerns-video">Disney’s Gaming Ambitions Raise Child Safety Concerns</a><span class="k">Bloomberg</span></li><li><a href="https://www.bloomberg.com/news/articles/2026-12-13/samsung-eyes-226-million-investment-in-rebellions-yonhap-says">Samsung Eyes $226 Million Investment in Rebellions, Yonhap Says</a><span class="k">Bloomberg</span></li><li><a href="https://www.bloomberg.com/news/articles/2026-12-13/wisetech-s-white-says-plan-in-place-but-he-s-not-retiring-soon">WiseTech’s White Says Plan in Place But He’s Not Retiring Soon</a><span class="k">Bloomberg</span></li><li><a href="https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1">Chip-backed AI debt deals surpass $200bn</a><span class="k">Financial Times</span></li><li><a href="https://www.ft.com/content/39f01a38-644d-4765-bfff-d9949eb7c6a6?syn-25a6b1a6=1">How AI is helping bosses hack Christmas</a><span class="k">Financial Times</span></li><li><a href="https://www.ft.com/content/bd09e4b6-1927-4538-9ed1-687f71405348?syn-25a6b1a6=1">Reform starts spending its £72mn war chest — on Christmas cards</a><span class="k">Financial Times</span></li><li><a href="https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06?syn-25a6b1a6=1">AI boom drives record rise in computer prices</a><span class="k">Financial Times</span></li><li><a href="https://simonwillison.net/2026/Dec/13/shot-scraper-video/">shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)</a><span class="k">Simon Willison</span></li><li><a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/">GPT-6.3 Astra is a beast at video creation and 3D modeling</a><span class="k">Simon Willison</span></li><li><a href="https://habr.com/ru/articles/1119590/?utm_campaign=1119590&amp;utm_source=habrahabr&amp;utm_medium=rss">На что способна расцензуренная AI ОПГ?</a><span class="k">Хабр · ИБ</span></li><li><a href="https://habr.com/ru/articles/1119518/?utm_campaign=1119518&amp;utm_source=habrahabr&amp;utm_medium=rss">Свой ларёк за забором App Store: отвязываем.ipa от DRM и собираем народный стор для iOS без джейлбрейка</a><span class="k">Хабр · ИБ</span></li><li><a href="https://habr.com/ru/articles/1116698/?utm_campaign=1116698&amp;utm_source=habrahabr&amp;utm_medium=rss">[Перевод] STARKs, Глава 1: Доказательства через полиномы (перевод)</a><span class="k">Хабр · ИБ</span></li><li><a href="https://habr.com/ru/articles/1119580/?utm_campaign=1119580&amp;utm_source=habrahabr&amp;utm_medium=rss">Ловушка парольных ключей доступа</a><span class="k">Хабр · ИБ</span></li><li><a href="https://habr.com/ru/articles/1119486/?utm_campaign=1119486&amp;utm_source=habrahabr&amp;utm_medium=rss">Почта, IPv6, хостинг и реальный TTFB Рунета: прогнали 2,25 млн живых сайтов (.RU /.РФ /.SU) через DNS, MX и ASN</a><span class="k">Хабр · ИБ</span></li><li><a href="https://habr.com/ru/articles/1119476/?utm_campaign=1119476&amp;utm_source=habrahabr&amp;utm_medium=rss">Куда стучится твой комп, пока ты ничего не делаешь?</a><span class="k">Хабр · ИБ</span></li><li><a href="https://habr.com/ru/articles/1119624/?utm_campaign=1119624&amp;utm_source=habrahabr&amp;utm_medium=rss">Кибербез в эпоху ИИ: как случится кибергеддон</a><span class="k">Хабр · ИБ</span></li><li><a href="https://isc.sans.edu/diary/rss/33620">ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)</a><span class="k">SANS ISC</span></li><li><a href="https://isc.sans.edu/diary/rss/33618">ArtexPot: Defensive Deception, (Sun, Dec 13th)</a><span class="k">SANS ISC</span></li></ul></details><div class="meta rv" style="--d:2"><span>собрано 14.12 в 08:07</span><span class="fail">Не собрались: reddit, the_guardian, reddit_tips</span></div><div class="reader" id="reader" hidden></div><div class="act rv" style="--d:3"><a class="btn" href="#cover">К началу ↑</a><a class="lnk" href="2026-12-13.html">← Прошлый выпуск</a><a class="lnk" href="archive.html">Архив</a><a class="lnk" href="tips.html">Арсенал фишек</a><a class="lnk" href="health.html">Здоровье</a></div></div></div></section>
+</main>
+<div class="scrim" id="scrim" hidden></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-t" tabindex="-1" hidden>
+  <div class="sh-head"><div class="label" id="sh-k"></div><h2 id="sh-t"></h2><button type="button" id="sh-x" aria-label="Закрыть">×</button></div>
+  <div class="sh-body" id="sh-b"></div>
+</div>
+<div class="tt" id="tip" role="tooltip" hidden></div>
+<script>
+(() => {
+  const root = document.documentElement, themeBtn = document.getElementById("theme");
+  root.classList.add("js");
+  const dark = () => root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  const paintTheme = () => { themeBtn.textContent = dark() ? "день" : "ночь"; };
+  if (themeBtn) {
+    themeBtn.hidden = false; paintTheme();
+    themeBtn.addEventListener("click", () => {
+      root.dataset.theme = dark() ? "light" : "dark"; paintTheme();
+      // Хранилище браузера бывает закрыто (частный режим): тема сменится, но в следующий раз вернётся системная
+      try { localStorage.setItem("theme", root.dataset.theme); } catch (e) { return; }
+    });
+  }
+  document.addEventListener("click", e => {
+    const b = e.target.closest(".copy"); if (!b) return;
+    const code = b.closest(".term").querySelector("code");
+    const ok = () => { b.textContent = "Скопировано"; setTimeout(() => { b.textContent = "Скопировать"; }, 1600); };
+    // Буфер обмена закрыт (встроенный браузер, нет разрешения): выделяем текст, чтобы его можно было скопировать руками
+    const select = () => { const r = document.createRange(); r.selectNodeContents(code); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); b.textContent = "Выделено"; };
+    try { navigator.clipboard.writeText(code.textContent).then(ok, select); } catch (err) { select(); }
+  });
+})();
+</script><script>
+(() => {
+  const FB = "https://ai-digest-feedback.versage1998.workers.dev", box = document.getElementById("reader");
+  const KEY_RE = /^[oc]_[A-Za-z0-9_-]{32,128}$/, NAMES = {owner: "владелец", colleague: "коллега"};
+  const known = r => r === "owner" || r === "colleague" ? r : null;
+  const get = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+  const put = (k, v) => { try { if (v) localStorage.setItem(k, v); else localStorage.removeItem(k); return true; } catch (e) { return false; } };
+  let key = get("reader:key"), role = key ? known(get("reader:role")) : null, editing = false, note = "";
+  // Без принятого ключа о ключах на странице ни следа (решение владельца 2026-11-19: коллега и гость видят обычный
+  // выпуск). Поле открывается только по адресу с #ключ на конце — так владелец ставит ключ в новом браузере
+  const entry = (() => { try { return decodeURIComponent(location.hash) === "#ключ"; } catch (e) { return false; } })();
+  // Строка в теле уходит как text/plain — простой запрос без preflight, поэтому keepalive у «прочитано» работает
+  const ask = (path, k, extra) => fetch(FB + path, {method: "POST", body: k, ...extra});
+  function show() {
+    // Пальцы и галочки — только тому, чей ключ принят
+    document.querySelectorAll(".vote,.tried").forEach(el => { el.hidden = !role; });
+    document.querySelectorAll("[data-reader-only]").forEach(el => { el.hidden = !role; });
+    if (!box) return;
+    const text = document.createElement("span");
+    if (role && !editing) {
+      text.textContent = "Отметки: " + NAMES[role];
+      const change = document.createElement("button");
+      change.type = "button"; change.className = "lnk sm"; change.textContent = "Сменить ключ";
+      change.addEventListener("click", () => { editing = true; note = ""; show(); });
+      box.replaceChildren(text, change);
+    } else {
+      text.textContent = note || (editing ? "Новый личный ключ" : "В этом браузере отметки не сохраняются — нужен личный ключ");
+      const form = document.createElement("form"), input = document.createElement("input"), save = document.createElement("button");
+      input.type = "password"; input.autocomplete = "off"; input.placeholder = "Личный ключ"; input.setAttribute("aria-label", "Личный ключ");
+      save.type = "submit"; save.className = "btn"; save.textContent = "Сохранить";
+      form.append(input, save);
+      form.addEventListener("submit", e => { e.preventDefault(); adopt(input.value.trim()); });
+      box.replaceChildren(text, form);
+    }
+    box.hidden = !role && !entry;
+  }
+  function adopt(k) {
+    if (!KEY_RE.test(k)) { note = "Это не личный ключ — проверь, что он скопирован целиком"; show(); return; }
+    ask("/r/who", k).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(({reader}) => {
+      // Другой читатель в этом браузере: оценки, «прочитано» и галочки прежнего ключа не его
+      if (k !== key) {
+        try { Object.keys(localStorage).filter(n => /^[vrt]:/.test(n)).forEach(n => localStorage.removeItem(n)); }
+        catch (e) { /* хранилище закрыто — чистить нечего */ }
+      }
+      if (!put("reader:key", k) || !put("reader:role", known(reader))) { note = "Браузер не даёт сохранить ключ"; show(); return; }
+      // Адрес с #ключ не остаётся в истории и не уйдёт дальше, если ссылку скопируют
+      if (entry) history.replaceState(null, "", location.pathname + location.search);
+      location.reload();
+    }).catch(status => { note = status === 401 ? "Ключ не принят" : "Воркер не ответил — попробуй ещё раз"; show(); });
+  }
+  // Подпись — сразу по последнему ответу воркера, затем ключ проверяется заново: отозванный перестаёт работать
+  if (key) ask("/r/who", key).then(r => {
+    if (r.status === 401) { role = null; note = "Ключ больше не принимается — нужен новый"; put("reader:role", ""); show(); return; }
+    if (r.ok) return r.json().then(({reader}) => { if (known(reader) !== role) { role = known(reader); put("reader:role", role); show(); } });
+  }).catch(() => { /* сеть недоступна: остаётся последняя подтверждённая роль */ });
+  show();
+  window.reader = {can: () => Boolean(key && role), post: (path, extra) => ask(path, key, extra)};
+})();
+</script><script>
+(() => {
+  const R = window.reader, can = () => Boolean(R && R.can());
+  const root = document.documentElement, $ = id => document.getElementById(id);
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const deck = $("deck"), hdr = $("hdr"), sheet = $("sheet"), scrim = $("scrim"), shBody = $("sh-b"), tip = $("tip");
+  const slides = [...document.querySelectorAll(".slide")], stories = slides.filter(s => s.classList.contains("st"));
+  const N = stories.length, progs = [...document.querySelectorAll(".prog")];
+  const nn = i => String(i + 1).padStart(2, "0");
+  // Хранилище браузера бывает закрыто (частный режим, запрет для сайта): страница работает и без памяти о выборе
+  const recall = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+  const remember = (k, v) => { try { localStorage.setItem(k, v); } catch (e) { return; } };
+  const go = (el, now) => el.scrollIntoView({block: "start", behavior: now || reduced ? "instant" : "smooth"});
+  hdr.hidden = false;
+
+  // Прочитано: задержался на новости, открыл разбор или ушёл к первоисточнику. Круг закрашивается сразу,
+  // а в браузере отметка запоминается только после ответа воркера: при сбое сети следующий раз отправит её снова
+  const read = new Set(), verdict = $("verdict");
+  const count = () => { if (verdict && N) verdict.textContent = read.size === N ? "Сигнал принят" : "Прочитано " + read.size + " из " + N; };
+  function paint(i) {
+    read.add(i);
+    progs.forEach(p => p.children[i].classList.add("on"));
+    document.querySelectorAll('[data-toc="' + i + '"]').forEach(a => a.classList.add("read"));
+    if (read.size === N) progs.forEach(p => p.classList.add("done"));
+    count();
+  }
+  function markRead(s) {
+    const i = +s.dataset.i, id = s.dataset.entry;
+    if (!read.has(i)) paint(i);
+    if (!can() || !id || recall("r:" + id)) return;
+    // keepalive: клик по первоисточнику уводит со страницы, и без него браузер оборвал бы запрос
+    R.post("/r/read?e=" + encodeURIComponent(id), {keepalive: true})
+      .then(r => { if (r.ok) remember("r:" + id, "1"); })
+      .catch(() => { /* сеть недоступна: отметки в браузере нет, следующая задержка или клик отправит её снова */ });
+  }
+  stories.forEach(s => { if (s.dataset.entry && recall("r:" + s.dataset.entry)) paint(+s.dataset.i); });
+  count();
+
+  if ("IntersectionObserver" in window) {
+    root.classList.add("anim");
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add("in"); }), {threshold: .01, rootMargin: "0px 0px 12% 0px"});
+    slides.forEach(s => io.observe(s));
+  }
+
+  // Дата: один элемент поверх страницы. Пока обложка уезжает, он сжимается и встаёт в шапку — и остаётся там
+  const fly = $("fly"), ph = document.querySelector(".cover .ph"), anchor = $("hdr-date"), cover = $("cover");
+  let P0, T, sEnd, D;
+  function measure() {
+    const r = ph.getBoundingClientRect();
+    hdr.style.transform = "none";
+    const a = anchor.getBoundingClientRect();
+    P0 = {x: r.left, y: r.top + scrollY}; T = {x: a.left, y: a.top}; sEnd = a.height / r.height;
+    D = Math.max(240, cover.offsetHeight - a.bottom - 8);
+    root.style.setProperty("--date-w", Math.ceil(r.width * sEnd) + "px");
+  }
+  // Дата всегда во всю ширину колонки: кегль считается от ширины набранной строки
+  function fitDate() {
+    root.style.removeProperty("--date-size");
+    const box = ph.closest(".content").clientWidth - 30, w = ph.getBoundingClientRect().width, fs = parseFloat(getComputedStyle(ph).fontSize);
+    root.style.setProperty("--date-size", Math.min(fs * box / w, innerHeight * .36, 400) + "px");
+  }
+  function place() {
+    const y = scrollY, p = Math.min(1, Math.max(0, y / D)), e = reduced ? (p < 1 ? 0 : 1) : p * p * (3 - 2 * p);
+    const fromY = P0.y - y;
+    fly.style.transform = "translate(" + (P0.x + (T.x - P0.x) * e) + "px," + (fromY + (T.y - fromY) * e) + "px) scale(" + (1 + (sEnd - 1) * e) + ")";
+    hdr.style.transform = "translateY(" + (Math.min(1, Math.max(0, (p - .72) / .28)) - 1) * 102 + "%)";
+  }
+
+  // Текущий плакат — тот, что лежит на линии в 40% высоты экрана. Новость прочитана, если на ней задержались
+  // дольше DWELL_MS (решение владельца 2026-11-10: 6–7 секунд, секунды из макета мало — так считается и пролистанное)
+  const DWELL_MS = 6500;
+  let cur = -1, dwell = 0;
+  function arm() {
+    clearTimeout(dwell);
+    const s = slides[cur];
+    if (!s || !s.classList.contains("st") || document.hidden || sheet.classList.contains("open")) return;
+    dwell = setTimeout(() => { if (!document.hidden && !sheet.classList.contains("open")) markRead(s); }, DWELL_MS);
+  }
+  function setCur(i) {
+    if (i === cur) return;
+    cur = i; const s = slides[i], st = s.classList.contains("st");
+    $("hdr-sec").textContent = s.dataset.label || ""; $("hdr-n").textContent = st ? nn(+s.dataset.i) + " / " + N : "";
+    arm();
+  }
+  function onScroll() {
+    place();
+    const line = innerHeight * .4;
+    for (let i = 0; i < slides.length; i++) { const r = slides[i].getBoundingClientRect(); if (r.top <= line && r.bottom > line) { setCur(i); break; } }
+  }
+  function refit() { fitDate(); measure(); onScroll(); }
+  // Под открытым листом страница стоит на месте: на касаниях html не запирается (см. page.html), а прокрутить её
+  // можно и без жеста — тап по строке состояния iPhone возвращает страницу к началу. Чужую прокрутку откатываем
+  // Держим не число пикселей, а новость: поворот телефона или смена ширины окна перевёрстывают страницу,
+  // и прежняя позиция пришлась бы на другую новость
+  let tick = false, held = null, heldEl = null, heldOff = 0;
+  const hold = el => { heldEl = el; heldOff = el.getBoundingClientRect().top; held = scrollY; };
+  addEventListener("scroll", () => {
+    if (held !== null && Math.abs(scrollY - held) > 1) { scrollTo({top: held, behavior: "instant"}); return; }
+    hideTip(); if (tick) return; tick = true; requestAnimationFrame(() => { tick = false; onScroll(); });
+  }, {passive: true});
+  addEventListener("resize", () => {
+    refit();
+    if (held !== null) { held = scrollY + heldEl.getBoundingClientRect().top - heldOff; scrollTo({top: held, behavior: "instant"}); }
+  });
+  document.addEventListener("visibilitychange", arm);
+  root.classList.add("fly"); refit();
+  document.fonts.ready.then(refit);
+  document.fonts.addEventListener("loadingdone", refit);
+
+  // Лист снизу. Пока он открыт, страница под ним не листается: прокрутка заперта и жесты мимо текста листа гасятся
+  let opener = null, hiddenHl = null, sheetStory = null;
+  function showSheet(kicker, title, nodes, from) {
+    const t = $("sh-t");
+    $("sh-k").textContent = kicker; if (from) t.innerHTML = from.innerHTML; else t.textContent = title;
+    t.style.cssText = ""; shBody.replaceChildren(...nodes); shBody.scrollTop = 0;
+    opener = document.activeElement;
+    sheet.hidden = scrim.hidden = false; root.classList.add("locked"); deck.inert = true; hold(slides[cur] || deck);
+    if (from && !reduced) {
+      // Заголовок в листе — точная уменьшенная копия заголовка плаката (те же переносы), поэтому перелёт заканчивается без скачка
+      const r = from.getBoundingClientRect(), cs = getComputedStyle(from), fs = parseFloat(cs.fontSize), k = Math.min(.72, 30 / fs);
+      t.style.cssText = "font-size:" + fs * k + "px;line-height:" + parseFloat(cs.lineHeight) / fs + ";max-width:" + Math.ceil(r.width * k) + "px;opacity:0";
+      sheet.style.transition = "none"; sheet.style.transform = "none";
+      const tr = t.getBoundingClientRect(), css = getComputedStyle(root);
+      sheet.style.transform = ""; void sheet.offsetHeight; sheet.style.transition = "";
+      const c = from.cloneNode(true);
+      c.className = "hl flight";
+      c.style.cssText = "left:" + r.left + "px;top:" + r.top + "px;width:" + r.width + "px;font-size:" + fs + "px";
+      document.body.append(c);
+      from.style.visibility = "hidden"; hiddenHl = from;
+      c.animate([{transform: "none", color: css.getPropertyValue("--ink")}, {transform: "translate(" + (tr.left - r.left) + "px," + (tr.top - r.top) + "px) scale(" + k + ")", color: css.getPropertyValue("--paper")}],
+        {duration: 520, easing: "cubic-bezier(.22,1,.36,1)", fill: "forwards"}).onfinish = () => { t.style.opacity = 1; c.remove(); };
+    }
+    void sheet.offsetHeight; void scrim.offsetHeight;
+    sheet.classList.add("open"); scrim.classList.add("open");
+    sheet.focus({preventScroll: true});
+    clearTimeout(dwell);
+  }
+  function closeSheet() {
+    sheet.style.transition = ""; sheet.style.transform = "";
+    sheet.classList.remove("open"); scrim.classList.remove("open"); root.classList.remove("locked"); deck.inert = false; held = null;
+    if (hiddenHl) { hiddenHl.style.visibility = ""; hiddenHl = null; }
+    sheetStory = null;
+    setTimeout(() => { if (!sheet.classList.contains("open")) sheet.hidden = scrim.hidden = true; }, 480);
+    if (opener) opener.focus({preventScroll: true});
+    arm();
+  }
+  // Текст разбора лежит в разметке новости: лист показывает его копию. Разборы можно читать подряд, не закрывая лист
+  const withMore = stories.filter(s => s.querySelector(".more-body"));
+  const kicker = s => "Разбор · " + nn(+s.dataset.i) + " / " + N;
+  function breakdown(s) {
+    const at = withMore.indexOf(s), prev = withMore[at - 1], next = withMore[at + 1];
+    const nav = document.createElement("div");
+    nav.className = "sh-nav";
+    nav.innerHTML = (prev ? '<button type="button" class="lnk" data-more-go="' + prev.dataset.i + '">← Предыдущий</button>' : "<span></span>")
+      + (next ? '<button type="button" class="btn" data-more-go="' + next.dataset.i + '">Следующий разбор →</button>' : '<button type="button" class="btn" data-close>Закрыть</button>');
+    return [...s.querySelector(".more-body").cloneNode(true).childNodes, nav];
+  }
+  function openBreakdown(s) {
+    showSheet(kicker(s), "", breakdown(s), s.querySelector(".hl"));
+    sheetStory = s; markRead(s);
+  }
+  function swapBreakdown(s) {
+    if (hiddenHl) { hiddenHl.style.visibility = ""; hiddenHl = null; }
+    const t = $("sh-t");
+    t.style.cssText = ""; t.innerHTML = s.querySelector(".hl").innerHTML;
+    $("sh-k").textContent = kicker(s);
+    shBody.replaceChildren(...breakdown(s)); shBody.scrollTop = 0;
+    go(s, true); hold(s); onScroll(); clearTimeout(dwell);
+    sheetStory = s; markRead(s);
+    if (!reduced) shBody.animate([{opacity: 0, transform: "translateY(10px)"}, {opacity: 1, transform: "none"}], {duration: 260, easing: "ease-out"});
+  }
+  // Содержание из любого места: нажатие на верхнюю строку
+  function openToc() {
+    const toc = document.querySelector("#index .toc");
+    if (toc) showSheet(N ? "Прочитано " + read.size + " из " + N : "", "Содержание", [toc.cloneNode(true)]);
+  }
+  function openThread(tag) {
+    const box = tag.closest(".thread"), s = tag.closest(".st"), list = box.querySelector(".tl").cloneNode(true), name = box.querySelector("b");
+    const title = s.querySelector(".hl").cloneNode(true);
+    title.querySelector(".idx")?.remove();
+    const now = document.createElement("li"), time = document.createElement("time"), text = document.createElement("span");
+    now.className = "now"; time.textContent = "сегодня"; text.textContent = title.textContent;
+    now.append(time, text); list.append(now);
+    const nodes = [list];
+    if (tag.href) { const all = document.createElement("a"); all.className = "lnk"; all.href = tag.href; all.textContent = "Вся хронология →"; nodes.push(all); }
+    showSheet(tag.textContent.replace(" →", ""), name ? name.textContent : "Сюжет", nodes);
+  }
+  function showTip(el) {
+    const b = document.createElement("b");
+    b.textContent = el.textContent;
+    tip.replaceChildren(b, el.dataset.def); tip.hidden = false;
+    const r = el.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.max(12, Math.min(innerWidth - w - 12, r.left + r.width / 2 - w / 2)) + "px";
+    tip.style.top = (r.bottom + 10 + h < innerHeight ? r.bottom + 10 : r.top - h - 10) + "px";
+  }
+  function hideTip() { tip.hidden = true; }
+
+  // Смахивание листа вниз закрывает его; текст разбора при этом прокручивается как обычно
+  let drag = null;
+  sheet.addEventListener("touchstart", e => { drag = {y: e.touches[0].clientY, at: Date.now(), on: false, dy: 0}; }, {passive: true});
+  sheet.addEventListener("touchmove", e => {
+    if (!drag) return;
+    const dy = e.touches[0].clientY - drag.y, scrolls = shBody.contains(e.target) && shBody.scrollHeight > shBody.clientHeight;
+    if (!drag.on) {
+      if (scrolls && !(shBody.scrollTop <= 0 && dy > 0)) return;
+      if (dy <= 0) { e.preventDefault(); return; }
+      drag.on = true; sheet.style.transition = "none";
+    }
+    e.preventDefault(); drag.dy = dy;
+    sheet.style.transform = "translateY(" + Math.max(0, dy) + "px)";
+  }, {passive: false});
+  sheet.addEventListener("touchend", () => {
+    const d = drag; drag = null;
+    if (!d || !d.on) return;
+    if (d.dy > 110 || d.dy / (Date.now() - d.at) > .6) closeSheet(); else { sheet.style.transition = ""; sheet.style.transform = ""; }
+  });
+  scrim.addEventListener("touchmove", e => e.preventDefault(), {passive: false});
+  scrim.addEventListener("click", closeSheet);
+  document.addEventListener("click", e => { if (!e.target.closest(".tw,.tt")) hideTip(); }, true);
+
+  // Оценка уходит в воркер; палец закрашивается сразу, а при сбое возвращается прежний выбор
+  const setVote = (box, v) => box.querySelectorAll("button").forEach(b => b.classList.toggle("on", b.dataset.v === v));
+  document.querySelectorAll(".vote").forEach(box => { const saved = recall("v:" + box.dataset.id); if (saved) setVote(box, saved); });
+  function vote(b) {
+    const box = b.closest(".vote"), id = box.dataset.id, v = b.dataset.v, was = box.querySelector(".on")?.dataset.v || "";
+    if (v === was || !can()) return;
+    box.classList.remove("err"); setVote(box, v);
+    if (v === "up" && !reduced) {
+      const el = document.createElement("span");
+      el.className = "burst";
+      el.innerHTML = "<b></b><b></b>" + Array.from({length: 8}, (x, k) => '<i style="--a:' + k * 45 + 'deg"></i>').join("");
+      b.append(el); setTimeout(() => el.remove(), 800);
+      // Вибрации нет на iPhone и в части встроенных окон — эффект остаётся только зрительным
+      if (navigator.vibrate) navigator.vibrate(12);
+    }
+    R.post("/r/vote?e=" + encodeURIComponent(id) + "&v=" + v)
+      .then(r => { if (!r.ok) throw new Error(r.status); remember("v:" + id, v); })
+      .catch(() => { setVote(box, was); box.classList.add("err"); });
+  }
+
+  document.addEventListener("click", e => {
+    const t = e.target.closest("button,a,summary"); if (!t) return;
+    const s = t.closest(".st") || sheetStory;
+    if (t.classList.contains("tw")) { e.preventDefault(); showTip(t); }
+    else if (t.matches(".more>summary")) { e.preventDefault(); openBreakdown(t.closest(".st")); }
+    else if (t.dataset.moreGo) swapBreakdown(stories[+t.dataset.moreGo]);
+    else if ("close" in t.dataset || t.id === "sh-x") closeSheet();
+    else if (t.matches(".thread .tag") && t.parentElement.querySelector(".tl")) { e.preventDefault(); openThread(t); }
+    else if (t.id === "hdr-btn") openToc();
+    else if (t.matches(".vote button")) vote(t);
+    else if (t.matches('a[href^="#"]')) {
+      const to = $(decodeURIComponent(t.getAttribute("href").slice(1)));
+      if (!to) return;
+      e.preventDefault();
+      if (sheet.classList.contains("open")) closeSheet();
+      go(to); history.replaceState(null, "", t.getAttribute("href"));
+    }
+    else if (s && t.matches('a[href^="http"]')) markRead(s);
+  });
+  // Esc закрывает лист; j и k листают плакаты, o открывает разбор текущей новости
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape") hideTip();
+    if (sheet.classList.contains("open")) { if (e.key === "Escape") closeSheet(); return; }
+    if (e.metaKey || e.ctrlKey || e.altKey || /input|textarea/i.test(e.target.tagName)) return;
+    const step = e.key === "j" ? 1 : e.key === "k" ? -1 : 0;
+    // За краем — к началу текущего слайда: k на прокрученной обложке возвращает наверх
+    if (step) go(slides[cur + step] || slides[Math.max(cur, 0)]);
+    else if (e.key === "o" && slides[cur]?.querySelector(".more-body")) openBreakdown(slides[cur]);
+  });
+})();
+</script>
+</body>
+</html>
