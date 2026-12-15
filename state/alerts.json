@@ -149,14 +149,6 @@
   {
    "at": "2026-12-15T19:18:15.639052+00:00",
    "keys": [
-    "github.com/lostfnm/hotd0g",
-    "title:researcher releases ios zero day after no response from apple"
-   ],
-   "strength": 9
-  },
-  {
-   "at": "2026-12-15T19:18:15.639052+00:00",
-   "keys": [
     "openai.com/index/the-judgement-bubble",
     "title:the judgement bubble"
    ],
@@ -177,6 +169,14 @@
     "title:a more helpful creative agent in google flow"
    ],
    "strength": 1
+  },
+  {
+   "at": "2026-12-15T20:18:16.002617+00:00",
+   "keys": [
+    "github.com/lostfnm/hotd0g",
+    "title:researcher releases ios zero day after no response from apple"
+   ],
+   "strength": 11
   }
  ],
  "undated": {
