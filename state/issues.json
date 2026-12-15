@@ -1,5 +1,86 @@
 [
  {
+  "date": "2026-12-15",
+  "headline": "Skydive от OpenAI, бесплатный Gemini-агент и волна взломов",
+  "page": "2026-12-15.html",
+  "entries": [
+   {
+    "id": "20261215-0",
+    "title": "OpenAI выкатила Skydive: ChatGPT управляет Mac голосом по живому видео экрана",
+    "section": "product",
+    "source": "openai",
+    "url": "https://openai.com/index/meet-skydive",
+    "story": "s463"
+   },
+   {
+    "id": "20261215-1",
+    "title": "Через дыру NemesIIS в Microsoft атаковали 80+ госведомств США, включая NASA",
+    "section": "security",
+    "source": "techmeme",
+    "url": "https://www.politico.com/news/2026/12/14/hackers-microsoft-nemesiis-vulnerability-01210254",
+    "story": "s449"
+   },
+   {
+    "id": "20261215-2",
+    "title": "Google выкатила бесплатного Gemini-агента, который живёт в одном чате",
+    "section": "product",
+    "source": "ars_ai",
+    "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+    "story": "s464"
+   },
+   {
+    "id": "20261215-3",
+    "title": "Через свежую дыру в Vite воруют токены Claude Code и Codex",
+    "section": "security",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+    "story": "s465"
+   },
+   {
+    "id": "20261215-4",
+    "title": "Крупнейший ритейлер Австралии потерял $117 млн продаж из-за серии взломов",
+    "section": "security",
+    "source": "ft_tech",
+    "url": "https://www.ft.com/content/82fca8ee-ecdf-4170-a78f-896cda73e5d0?syn-25a6b1a6=1",
+    "story": "s458"
+   },
+   {
+    "id": "20261215-5",
+    "title": "OpenAI и Anthropic закрывают криптографию в моделях под давлением NSA",
+    "section": "business",
+    "source": "the_decoder",
+    "url": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
+    "story": "s421"
+   },
+   {
+    "id": "20261215-6",
+    "title": "Заблокированную команду разрешаешь одним сочетанием: ctrl+x y навсегда, ctrl+x o один раз",
+    "section": "tips",
+    "source": "gh_claude_code",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+    "story": "",
+    "summary": "Когда Claude останавливается и просит разрешить действие, которое заблокировал auto mode, в терминале нажми ctrl+x y (разрешить всегда) или ctrl+x o (разрешить один раз).",
+    "why": "Разрешить заблокированную команду можно прямо в терминале одним сочетанием клавиш; фича добавлена в v2.1.347.",
+    "copy": "ctrl+x y",
+    "copy_untrusted": false,
+    "topic": "claude_code",
+    "steps": [
+     "Дождаться, когда Claude остановится и покажет запрос на разрешение действия, которое заблокировал auto mode.",
+     "Для команды в терминале нажать ctrl+x y, чтобы разрешить её всегда.",
+     "Или нажать ctrl+x o, чтобы разрешить её один раз."
+    ]
+   },
+   {
+    "id": "20261215-7",
+    "title": "Sarah Drasner: ИИ сделал WASM выгоднее для плагинов и песочниц",
+    "section": "voices",
+    "source": "simon_willison",
+    "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+    "story": ""
+   }
+  ]
+ },
+ {
   "date": "2026-12-14",
   "headline": "Атаки в Австралии и сбой Azure",
   "page": "2026-12-14.html",
