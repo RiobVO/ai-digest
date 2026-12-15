@@ -12,22 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-14T17:18:13.671856+00:00",
-   "keys": [
-    "tadhglewis.dev/github-sponsors-not-paid",
-    "title:github sponsors is still not paying thousands of dollars to open source devs"
-   ],
-   "strength": 12
-  },
-  {
-   "at": "2026-12-14T17:18:13.671856+00:00",
-   "keys": [
-    "blogs.nvidia.com/blog/investing-when-models-keep-getting-better",
-    "title:what should companies invest in when ai models keep getting better"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-14T18:18:24.532334+00:00",
    "keys": [
     "api-docs.deepseek.com/zh-cn/updates",
@@ -156,16 +140,33 @@
   {
    "at": "2026-12-15T17:18:13.383453+00:00",
    "keys": [
+    "anthropic.com/news/disrupting-deceptive-recruitment-russia",
+    "title:how a russia based operation misused claude to deceptively recruit foreign nationals for the war in ukraine and how we disrupted it"
+   ],
+   "strength": 1
+  },
+  {
+   "at": "2026-12-15T18:18:14.878426+00:00",
+   "keys": [
     "github.com/lostfnm/hotd0g",
     "title:researcher releases ios zero day after no response from apple"
    ],
-   "strength": 4
+   "strength": 7
   },
   {
-   "at": "2026-12-15T17:18:13.383453+00:00",
+   "at": "2026-12-15T18:18:14.878426+00:00",
    "keys": [
-    "anthropic.com/news/disrupting-deceptive-recruitment-russia",
-    "title:how a russia based operation misused claude to deceptively recruit foreign nationals for the war in ukraine and how we disrupted it"
+    "blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+    "deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+    "title:how gemini 4 is helping scientists accelerate their research"
+   ],
+   "strength": 2
+  },
+  {
+   "at": "2026-12-15T18:18:14.878426+00:00",
+   "keys": [
+    "deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+    "title:lyria 4 evolving music generation into co production"
    ],
    "strength": 1
   }
