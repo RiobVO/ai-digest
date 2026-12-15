@@ -12,30 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-14T22:18:13.965219+00:00",
-   "keys": [
-    "osaidefense.org/campaigns/stop-the-trace-act",
-    "title:tell congress no id checks for open models"
-   ],
-   "strength": 3
-  },
-  {
-   "at": "2026-12-14T22:18:13.965219+00:00",
-   "keys": [
-    "openai.com/index/is-insurance-the-answer",
-    "title:is insurance the answer"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-14T22:18:13.965219+00:00",
-   "keys": [
-    "gemini.google/overview/agent",
-    "title:gemini agent"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-14T23:18:13.092170+00:00",
    "keys": [
     "bloomberg.com/news/videos/2026-12-14/zscaler-ceo-chaudhry-on-crowdstrike-deal-video",
@@ -177,10 +153,17 @@
     "title:researcher releases ios zero day after no response from apple"
    ],
    "strength": 13
+  },
+  {
+   "at": "2026-12-15T22:18:17.575898+00:00",
+   "keys": [
+    "anthropic.com/news/policy-principles-embedded-evaluators",
+    "title:seven principles for laws that would embed independent evaluators inside frontier ai companies covering access independence public reporting and government action"
+   ],
+   "strength": 1
   }
  ],
  "undated": {
-  "https://www.anthropic.com/news/cyber-verification-program": "2026-10-16T05:13:46.112322+00:00",
   "https://www.anthropic.com/news/an-update-on-independent-evaluators": "2026-10-16T05:13:46.112322+00:00",
   "https://www.anthropic.com/news/2026-us-midterms": "2026-10-16T05:13:46.112322+00:00",
   "https://www.anthropic.com/news/singapore-office-opening": "2026-10-16T05:13:46.112322+00:00",
@@ -215,7 +198,8 @@
   "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": "2026-12-03T04:18:10.946796+00:00",
   "https://www.anthropic.com/news/joint-statement-cryptography": "2026-12-05T18:18:11.532665+00:00",
   "https://www.anthropic.com/news/risk-report-updates": "2026-12-11T01:18:19.062881+00:00",
-  "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": "2026-12-15T17:18:13.383453+00:00"
+  "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": "2026-12-15T17:18:13.383453+00:00",
+  "https://www.anthropic.com/news/policy-principles-embedded-evaluators": "2026-12-15T22:18:17.575898+00:00"
  },
  "primed": true
 }
