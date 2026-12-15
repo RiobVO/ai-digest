@@ -12,22 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-14T18:18:24.532334+00:00",
-   "keys": [
-    "api-docs.deepseek.com/zh-cn/updates",
-    "title:deepseek v4 1 flash 1214"
-   ],
-   "strength": 13
-  },
-  {
-   "at": "2026-12-14T18:18:24.532334+00:00",
-   "keys": [
-    "news.ycombinator.com/item?id=50890747",
-    "title:ask hn how do you deal with ai anxiety"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-14T21:18:13.443072+00:00",
    "keys": [
     "openai.com/index/meet-skydive",
@@ -148,14 +132,6 @@
   {
    "at": "2026-12-15T18:18:14.878426+00:00",
    "keys": [
-    "github.com/lostfnm/hotd0g",
-    "title:researcher releases ios zero day after no response from apple"
-   ],
-   "strength": 7
-  },
-  {
-   "at": "2026-12-15T18:18:14.878426+00:00",
-   "keys": [
     "blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
     "deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
     "title:how gemini 4 is helping scientists accelerate their research"
@@ -167,6 +143,38 @@
    "keys": [
     "deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
     "title:lyria 4 evolving music generation into co production"
+   ],
+   "strength": 1
+  },
+  {
+   "at": "2026-12-15T19:18:15.639052+00:00",
+   "keys": [
+    "github.com/lostfnm/hotd0g",
+    "title:researcher releases ios zero day after no response from apple"
+   ],
+   "strength": 9
+  },
+  {
+   "at": "2026-12-15T19:18:15.639052+00:00",
+   "keys": [
+    "openai.com/index/the-judgement-bubble",
+    "title:the judgement bubble"
+   ],
+   "strength": 1
+  },
+  {
+   "at": "2026-12-15T19:18:15.639052+00:00",
+   "keys": [
+    "openai.com/index/dynamic-weird-machine-programming",
+    "title:dynamic weird machine programming"
+   ],
+   "strength": 1
+  },
+  {
+   "at": "2026-12-15T19:18:15.639052+00:00",
+   "keys": [
+    "blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+    "title:a more helpful creative agent in google flow"
    ],
    "strength": 1
   }
