@@ -12,32 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-14T23:18:13.092170+00:00",
-   "keys": [
-    "bloomberg.com/news/videos/2026-12-14/zscaler-ceo-chaudhry-on-crowdstrike-deal-video",
-    "title:zscaler ceo chaudhry on crowdstrike deal"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-14T23:18:13.092170+00:00",
-   "keys": [
-    "arm.jonpalmisc.com?date=20261214",
-    "title:permission received from arm to keep running this site"
-   ],
-   "strength": 6
-  },
-  {
-   "at": "2026-12-14T23:18:13.092170+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMiqwFBVV95cUxNNG9Kc2ZvcE5QTUVUZko0VVBNcW9LeTR2aFlmOTNkOFZhcmtDUHV1WVRnRU1BblNJaDNPR2VsSEpCUnFCeWNTUHYyb1BlVEE0cU9sWENEdlItWXE4RWlESW5zZGtucjlBNW9rNkljYUY3bnpMSGYtckF3VENLdC0xTUplZlhSTFYtZW9jNUYzVU1rV1BmMDhxMjgtSjQtSVl1R2RQdjVjUXlPNlU?oc=5",
-    "news.google.com/rss/articles/CBMirwFBVV95cUxNTHhKcFhYWVQ1N2ZNQXZmdEM1NDcwR0NWaTdsenF0enRrdmlwYTFHS1VrU0xGaGFoTnpWRUVnTU1XdXRhRDRwQkxKM3VuTlhlVHZoc1J3M2JGS0Z6YWpVQXRjQk5nNUZ5RzJGSF9raUNNYm4wazlxcmJTZVZfMjZycHE3QXZoMjhSa3I2WjFMZEt1QUFsQkwtbDNvTkRfLWxzMHZmSllIdWo0d2ppOVZN?oc=5",
-    "news.google.com/rss/articles/CBMiwgFBVV95cUxNcWVrNE5TaTJYMndBTEVUeVFHMjNzSHFnaXZTdlpIbjZKWFpIWG9ZNnVGcFF6TFUzV0JrZ1FqMmlCenp5TzdRVkNkS1ZsQVhRRGJ2LWpxVTJzVEd1YnF1SElxanhnaGtwRTZhZWk2MWllNkc1Tm9TRHd4VVpSUXI4T0YxdkVHMWctOHRvUVJQR2EwXzhieGlUQXVuejVPN05sMXpNTGFOMDl5bVlTNFlVT19NeDBDNjhoOVFaV2tTOHdwZw?oc=5",
-    "title:taiwan semiconductor manufacturing vs asml which ai stock will outperform in 2027"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-15T00:18:25.467240+00:00",
    "keys": [
     "openai.com/index/norad-tracks-santa-2026",
@@ -161,6 +135,14 @@
     "title:seven principles for laws that would embed independent evaluators inside frontier ai companies covering access independence public reporting and government action"
    ],
    "strength": 1
+  },
+  {
+   "at": "2026-12-15T23:18:21.048169+00:00",
+   "keys": [
+    "blog.comma.ai/openpilot1.0",
+    "title:openpilot 1 0"
+   ],
+   "strength": 4
   }
  ],
  "undated": {
