@@ -8,26 +8,18 @@
     "openai.com/index/meet-skydive",
     "title:meet skydive"
    ]
+  },
+  {
+   "at": "2026-12-16T19:18:11.651578+00:00",
+   "day": "2026-12-17",
+   "title": "Google заплатит FTC $1 млрд и даст родителям и школам поиск без AI Mode",
+   "keys": [
+    "reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
+    "title:the ftc says google agreed to pay 1b and let parents and schools use search without ai mode marking the largest coppa settlement to date jody godoy reuters"
+   ]
   }
  ],
  "rejected": [
-  {
-   "at": "2026-12-15T18:18:14.878426+00:00",
-   "keys": [
-    "blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
-    "deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
-    "title:how gemini 4 is helping scientists accelerate their research"
-   ],
-   "strength": 2
-  },
-  {
-   "at": "2026-12-15T18:18:14.878426+00:00",
-   "keys": [
-    "deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
-    "title:lyria 4 evolving music generation into co production"
-   ],
-   "strength": 1
-  },
   {
    "at": "2026-12-15T19:18:15.639052+00:00",
    "keys": [
@@ -127,13 +119,13 @@
    "strength": 1
   },
   {
-   "at": "2026-12-16T17:18:15.976670+00:00",
+   "at": "2026-12-16T19:18:11.651578+00:00",
    "keys": [
     "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
     "deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
     "title:advancing frontier cyber defense with gemini titanium"
    ],
-   "strength": 4
+   "strength": 6
   }
  ],
  "undated": {
