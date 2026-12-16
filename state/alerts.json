@@ -30,14 +30,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-15T23:18:21.048169+00:00",
-   "keys": [
-    "blog.comma.ai/openpilot1.0",
-    "title:openpilot 1 0"
-   ],
-   "strength": 4
-  },
-  {
    "at": "2026-12-16T06:18:13.949265+00:00",
    "keys": [
     "openintelligence.foundation/protect-open-models",
