@@ -12,14 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-15T14:18:16.109823+00:00",
-   "keys": [
-    "blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
-    "title:3 things we learned from 60 million ai interactions"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-15T15:18:14.986433+00:00",
    "keys": [
     "blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
@@ -145,12 +137,12 @@
    "strength": 3
   },
   {
-   "at": "2026-12-16T13:18:12.275614+00:00",
+   "at": "2026-12-16T15:18:13.563841+00:00",
    "keys": [
     "radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
     "title:10 years after stop training radiologists ai fails 81 93 of full ct reports"
    ],
-   "strength": 3
+   "strength": 5
   }
  ],
  "undated": {
