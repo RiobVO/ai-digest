@@ -17,33 +17,18 @@
     "reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
     "title:the ftc says google agreed to pay 1b and let parents and schools use search without ai mode marking the largest coppa settlement to date jody godoy reuters"
    ]
+  },
+  {
+   "at": "2026-12-16T20:18:12.619988+00:00",
+   "day": "2026-12-17",
+   "title": "Anna's Archive: серверы заблокированы, проект, похоже, закрывается",
+   "keys": [
+    "annas-archive.gl",
+    "title:the end of anna s archive"
+   ]
   }
  ],
  "rejected": [
-  {
-   "at": "2026-12-15T19:18:15.639052+00:00",
-   "keys": [
-    "openai.com/index/the-judgement-bubble",
-    "title:the judgement bubble"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-15T19:18:15.639052+00:00",
-   "keys": [
-    "openai.com/index/dynamic-weird-machine-programming",
-    "title:dynamic weird machine programming"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-15T19:18:15.639052+00:00",
-   "keys": [
-    "blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
-    "title:a more helpful creative agent in google flow"
-   ],
-   "strength": 1
-  },
   {
    "at": "2026-12-15T21:18:13.463177+00:00",
    "keys": [
