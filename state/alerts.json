@@ -12,14 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-15T15:18:14.986433+00:00",
-   "keys": [
-    "blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
-    "title:how scientists really use ai according to new data"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-15T16:18:15.505032+00:00",
    "keys": [
     "news.google.com/rss/articles/CBMi-wFBVV95cUxPTG1VMzJZeHNTRjhDMHFydGtLaC1RWGZYamtiQzFVYnJ5RGJmS2JOU1BSbnh1VUxMckdkZ21DSWVlSXpNQXJYNHZmOW9mVUJFZVQ1ZFVzWlRfRFZ4aGd0Yl81S2VJWGh0ZGF0d3J5OUh1dEExR2JpMVczOG5ZOGxES1FCbzZCZUctNDM5QXRZamUxcFIwYjNpd0cza1pQUDN3M3dZZE9lb0pjVDlMQl9xOF8zNEluYXUxMDNMemZ4TGhpRmtvd1pXLTlfaEJ2eHliX1JHQ2VoRWNOTUdUU0hKdnAzeHhwejd5b19sRXJqMERnbjY0RThvS29Ibw?oc=5",
@@ -143,6 +135,23 @@
     "title:10 years after stop training radiologists ai fails 81 93 of full ct reports"
    ],
    "strength": 5
+  },
+  {
+   "at": "2026-12-16T16:18:10.173098+00:00",
+   "keys": [
+    "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+    "deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+    "title:advancing frontier cyber defense with gemini titanium"
+   ],
+   "strength": 2
+  },
+  {
+   "at": "2026-12-16T16:18:10.173098+00:00",
+   "keys": [
+    "anthropic.com/news/model-hardware-standard-arm",
+    "title:we re working with arm and hhmi janelia to expand the range of physical devices ai agents can operate through the model hardware standard"
+   ],
+   "strength": 1
   }
  ],
  "undated": {
@@ -181,7 +190,8 @@
   "https://www.anthropic.com/news/joint-statement-cryptography": "2026-12-05T18:18:11.532665+00:00",
   "https://www.anthropic.com/news/risk-report-updates": "2026-12-11T01:18:19.062881+00:00",
   "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": "2026-12-15T17:18:13.383453+00:00",
-  "https://www.anthropic.com/news/policy-principles-embedded-evaluators": "2026-12-15T22:18:17.575898+00:00"
+  "https://www.anthropic.com/news/policy-principles-embedded-evaluators": "2026-12-15T22:18:17.575898+00:00",
+  "https://www.anthropic.com/news/model-hardware-standard-arm": "2026-12-16T16:18:10.173098+00:00"
  },
  "primed": true
 }
