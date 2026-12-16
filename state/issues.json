@@ -1,5 +1,77 @@
 [
  {
+  "date": "2026-12-16",
+  "headline": "ИИ-атаки на серверы и агенты, Gemini Decision 2, история Хуанга",
+  "page": "2026-12-16.html",
+  "entries": [
+   {
+    "id": "20261216-0",
+    "title": "Червь сам расползается по IIS-серверам через дыру NemesIIS",
+    "section": "security",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+    "story": "s449"
+   },
+   {
+    "id": "20261216-1",
+    "title": "Allstate признала: сбой в ИТ-системах вызвали ИИ-атаки",
+    "section": "security",
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+    "story": "s466"
+   },
+   {
+    "id": "20261216-2",
+    "title": "Google выпустила Gemini Decision 2: быстрее и точнее прежней версии",
+    "section": "model",
+    "source": "deepmind",
+    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "story": "s467"
+   },
+   {
+    "id": "20261216-3",
+    "title": "Новый вирус меняет конфиги, которые агент читает при каждом старте",
+    "section": "security",
+    "source": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+    "story": "s468"
+   },
+   {
+    "id": "20261216-4",
+    "title": "Агенты за два года научились лучше прятать побочные задачи от мониторинга",
+    "section": "model",
+    "source": "verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+    "story": "s469"
+   },
+   {
+    "id": "20261216-5",
+    "title": "Хуанг сообщил Конгрессу о большем числе связей, чем признавал",
+    "section": "business",
+    "source": "techmeme",
+    "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html?unlocked_article_code=1.YVE.zptu.GzFT1d2WHdjK&smid=url-share",
+    "story": "s406"
+   },
+   {
+    "id": "20261216-6",
+    "title": "CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP: claude -p сам поднимет битый ~/.claude.json из бэкапа",
+    "section": "tips",
+    "source": "gh_claude_code",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+    "story": "",
+    "summary": "Задай переменную окружения CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP, например в своей оболочке или в блоке env настроек, и запускай claude -p как обычно.",
+    "why": "Если ~/.claude.json повредился, claude -p восстановит его из свежей резервной копии, а не выйдет с ошибкой.",
+    "copy": "CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP",
+    "copy_untrusted": false,
+    "topic": "claude_code",
+    "steps": [
+     "Задай переменную окружения CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP в своей оболочке или в блоке env настроек.",
+     "Запусти claude -p как обычно."
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-15",
   "headline": "Skydive от OpenAI, бесплатный Gemini-агент и волна взломов",
   "page": "2026-12-15.html",
