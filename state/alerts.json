@@ -12,14 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-15T00:18:25.467240+00:00",
-   "keys": [
-    "openai.com/index/norad-tracks-santa-2026",
-    "title:openai and norad bring more holiday magic to norad tracks santa"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-15T05:18:13.956449+00:00",
    "keys": [
     "simonwillison.net/2026/Dec/13/astra-is-a-beast",
