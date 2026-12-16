@@ -30,22 +30,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-15T21:18:13.463177+00:00",
-   "keys": [
-    "news.ycombinator.com/item?id=50906074",
-    "title:ask hn how do i stop getting dumber"
-   ],
-   "strength": 4
-  },
-  {
-   "at": "2026-12-15T21:18:13.463177+00:00",
-   "keys": [
-    "github.com/lostfnm/hotd0g",
-    "title:researcher releases ios zero day after no response from apple"
-   ],
-   "strength": 13
-  },
-  {
    "at": "2026-12-15T22:18:17.575898+00:00",
    "keys": [
     "anthropic.com/news/policy-principles-embedded-evaluators",
