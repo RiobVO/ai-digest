@@ -30,14 +30,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-15T22:18:17.575898+00:00",
-   "keys": [
-    "anthropic.com/news/policy-principles-embedded-evaluators",
-    "title:seven principles for laws that would embed independent evaluators inside frontier ai companies covering access independence public reporting and government action"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-15T23:18:21.048169+00:00",
    "keys": [
     "blog.comma.ai/openpilot1.0",
