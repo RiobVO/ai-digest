@@ -12,24 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-15T16:18:15.505032+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMi-wFBVV95cUxPTG1VMzJZeHNTRjhDMHFydGtLaC1RWGZYamtiQzFVYnJ5RGJmS2JOU1BSbnh1VUxMckdkZ21DSWVlSXpNQXJYNHZmOW9mVUJFZVQ1ZFVzWlRfRFZ4aGd0Yl81S2VJWGh0ZGF0d3J5OUh1dEExR2JpMVczOG5ZOGxES1FCbzZCZUctNDM5QXRZamUxcFIwYjNpd0cza1pQUDN3M3dZZE9lb0pjVDlMQl9xOF8zNEluYXUxMDNMemZ4TGhpRmtvd1pXLTlfaEJ2eHliX1JHQ2VoRWNOTUdUU0hKdnAzeHhwejd5b19sRXJqMERnbjY0RThvS29Ibw?oc=5",
-    "news.google.com/rss/articles/CBMipwFBVV95cUxPcFQya3E1OXN0TzBQSjRNTWRlRFlnWFFUaF8wY2RmN2tkT2JjZkhqN3U0aEQtQktlbmFfaE9ncnJLZ3pCWXVuaWZDWU1EaWJ5QnZ5a1pjZjlQcU9qMzRHdkNZVUN4bU50QXdlcmE4dDdKY2E3aEVUejNJTDQySF9hbmFjVE5qTkZOVE9jWTRFcGpWbGhkd3NqdTFTMFdHbVc1Ym5VN2ZPdw?oc=5",
-    "news.google.com/rss/articles/CBMisAFBVV95cUxPOXdmazk5dmU2T2xEbFRGZ0xGM1VQMzYteDVtRTNlMWRKSnNTZll0eTJOLXhUSjI4Z2dBdXZUakFTVTYyN0xuOXRIdVUxNS00YzQwbjdVVUQ3aWxSWWFQa2MwQmdSdUlCM1RZSDN2TEIyeWpRMDI1R2FKeVpQNkJnanZER3ViUzdqa3hhbm1JM3NHU3FIZHZJa2NocXBoRDMtSjBiMVJPY2xKQTRFQVgtMw?oc=5",
-    "title:openai s leaders are pushing for a new federal agency to regulate ai tech"
-   ],
-   "strength": 3
-  },
-  {
-   "at": "2026-12-15T17:18:13.383453+00:00",
-   "keys": [
-    "anthropic.com/news/disrupting-deceptive-recruitment-russia",
-    "title:how a russia based operation misused claude to deceptively recruit foreign nationals for the war in ukraine and how we disrupted it"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-15T18:18:14.878426+00:00",
    "keys": [
     "blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
@@ -139,19 +121,19 @@
   {
    "at": "2026-12-16T16:18:10.173098+00:00",
    "keys": [
-    "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
-    "deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
-    "title:advancing frontier cyber defense with gemini titanium"
-   ],
-   "strength": 2
-  },
-  {
-   "at": "2026-12-16T16:18:10.173098+00:00",
-   "keys": [
     "anthropic.com/news/model-hardware-standard-arm",
     "title:we re working with arm and hhmi janelia to expand the range of physical devices ai agents can operate through the model hardware standard"
    ],
    "strength": 1
+  },
+  {
+   "at": "2026-12-16T17:18:15.976670+00:00",
+   "keys": [
+    "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+    "deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+    "title:advancing frontier cyber defense with gemini titanium"
+   ],
+   "strength": 4
   }
  ],
  "undated": {
