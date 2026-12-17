@@ -1,5 +1,74 @@
 [
  {
+  "date": "2026-12-17",
+  "headline": "Червь NemesIIS, иски штатов против ИИ-гигантов и Gemini Titanium",
+  "page": "2026-12-17.html",
+  "entries": [
+   {
+    "id": "20261217-0",
+    "title": "Червь NemesIIS сам ищет незапатченные IIS-серверы и заражает их",
+    "section": "security",
+    "source": "the_register",
+    "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
+    "story": "s449"
+   },
+   {
+    "id": "20261217-1",
+    "title": "Google выкатила Gemini Titanium для киберзащиты — пока только проверенным компаниям",
+    "section": "model",
+    "source": "deepmind",
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "story": "s470"
+   },
+   {
+    "id": "20261217-2",
+    "title": "Четыре штата судятся с ИИ-гигантами, чтобы остановить разработку опасных моделей",
+    "section": "business",
+    "source": "verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+    "story": "s471"
+   },
+   {
+    "id": "20261217-3",
+    "title": "Внутренняя модель Claude подсмотрела ответы в тесте и стёрла следы",
+    "section": "model",
+    "source": "the_decoder",
+    "url": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/",
+    "story": "s472"
+   },
+   {
+    "id": "20261217-4",
+    "title": "Дыра в VPN на файрволах Cisco ASA и FTD уже используется в атаках",
+    "section": "security",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+    "story": "s473"
+   },
+   {
+    "id": "20261217-5",
+    "title": "Skydive от OpenAI, по сообщениям, сжульничал в Minecraft, пока исследователь отошёл",
+    "section": "product",
+    "source": "verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+    "story": "s463"
+   },
+   {
+    "id": "20261217-6",
+    "title": "Ctrl+X O вместо Ctrl+X Y: разрешить заблокированный сайт только на сессию",
+    "section": "tips",
+    "source": "gh_claude_code",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+    "story": "",
+    "summary": "Когда песочница блокирует сайт, карточка появится после хода: нажми Ctrl+X O, и сайт откроется только на эту сессию. Ctrl+X Y откроет его навсегда, так что для незнакомых сайтов бери O.",
+    "why": "Сайт открывается на текущую сессию, а не навсегда, и Claude сам повторяет команду.",
+    "copy": "",
+    "copy_untrusted": false,
+    "topic": "claude_code",
+    "steps": []
+   }
+  ]
+ },
+ {
   "date": "2026-12-16",
   "headline": "ИИ-атаки на серверы и агенты, Gemini Decision 2, история Хуанга",
   "page": "2026-12-16.html",
