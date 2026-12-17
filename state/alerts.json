@@ -30,14 +30,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-16T16:18:10.173098+00:00",
-   "keys": [
-    "anthropic.com/news/model-hardware-standard-arm",
-    "title:we re working with arm and hhmi janelia to expand the range of physical devices ai agents can operate through the model hardware standard"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-16T19:18:11.651578+00:00",
    "keys": [
     "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",

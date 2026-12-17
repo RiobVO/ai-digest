@@ -1,5 +1,4 @@
 [
-{"at": "2026-11-17T15:18:28Z", "kind": "alert", "slot": "", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
 {"at": "2026-11-17T16:18:37Z", "kind": "alert", "slot": "", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
 {"at": "2026-11-17T17:18:26Z", "kind": "alert", "slot": "", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
 {"at": "2026-11-17T18:18:25Z", "kind": "alert", "slot": "", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
@@ -716,5 +715,6 @@
 {"at": "2026-12-17T12:18:27Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {"the_register": "ValueError"}, "sources": {}, "events": {}},
 {"at": "2026-12-17T13:18:36Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
 {"at": "2026-12-17T14:18:31Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {"the_register": "ValueError"}, "sources": {}, "events": {}},
-{"at": "2026-12-17T15:18:25Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}}
+{"at": "2026-12-17T15:18:25Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
+{"at": "2026-12-17T16:18:20Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}}
 ]
