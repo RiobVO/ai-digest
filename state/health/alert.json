@@ -715,5 +715,6 @@
 {"at": "2026-12-16T21:18:28Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {"the_register": "ValueError"}, "sources": {}, "events": {}},
 {"at": "2026-12-16T22:18:28Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {"the_register": "ValueError"}, "sources": {}, "events": {}},
 {"at": "2026-12-16T23:18:33Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
-{"at": "2026-12-17T00:19:12Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {"the_decoder": "ConnectTimeout", "the_record": "HTTPStatusError"}, "sources": {}, "events": {}}
+{"at": "2026-12-17T00:19:12Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {"the_decoder": "ConnectTimeout", "the_record": "HTTPStatusError"}, "sources": {}, "events": {}},
+{"at": "2026-12-17T01:18:20Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}}
 ]
