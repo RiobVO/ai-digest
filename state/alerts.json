@@ -1,15 +1,6 @@
 {
  "sent": [
   {
-   "at": "2026-12-14T22:18:13.965219+00:00",
-   "day": "2026-12-15",
-   "title": "OpenAI дала ChatGPT на Mac управлять компьютером в реальном времени",
-   "keys": [
-    "openai.com/index/meet-skydive",
-    "title:meet skydive"
-   ]
-  },
-  {
    "at": "2026-12-16T19:18:11.651578+00:00",
    "day": "2026-12-17",
    "title": "Google заплатит FTC $1 млрд и даст родителям и школам поиск без AI Mode",
@@ -103,20 +94,20 @@
    "strength": 1
   },
   {
-   "at": "2026-12-17T20:18:12.551157+00:00",
-   "keys": [
-    "mistral.ai/news/mistral-5",
-    "title:mistral launches a preview of open weight models mistral 5 nano and flash dubbed nemochonks and developed with nvidia claiming flash beats us open models mistral blog"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-17T21:18:14.107504+00:00",
    "keys": [
     "anthropic.com/conjectures",
     "title:anthropic launches claude conjectures an open catalog of hundreds of candidate biology discoveries made using claude agents and offers up to 100m in grants anthropic"
    ],
    "strength": 3
+  },
+  {
+   "at": "2026-12-17T22:18:19.453615+00:00",
+   "keys": [
+    "mistral.ai/news/mistral-5",
+    "title:mistral launches a preview of open weight models mistral 5 nano and flash dubbed nemochonks and developed with nvidia claiming flash beats us open models mistral blog"
+   ],
+   "strength": 6
   }
  ],
  "undated": {
