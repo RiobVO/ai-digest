@@ -69,6 +69,46 @@
     "title:global post election report"
    ],
    "strength": 1
+  },
+  {
+   "at": "2026-12-17T20:18:12.551157+00:00",
+   "keys": [
+    "canarics.com/blog/google-suspended-our-gcp-project",
+    "title:google suspended our whole gcp project on a suspected gemini terms violation"
+   ],
+   "strength": 3
+  },
+  {
+   "at": "2026-12-17T20:18:12.551157+00:00",
+   "keys": [
+    "blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+    "title:introducing embeddinggemma for biomedicine"
+   ],
+   "strength": 1
+  },
+  {
+   "at": "2026-12-17T20:18:12.551157+00:00",
+   "keys": [
+    "blog.google/products-and-platforms/products/search/google-finance-ios-app",
+    "title:try the new google finance app on ios for real time market data and instant insights"
+   ],
+   "strength": 1
+  },
+  {
+   "at": "2026-12-17T20:18:12.551157+00:00",
+   "keys": [
+    "blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
+    "title:into the omniverse how developers turn ideas into simulations with frontier ai agents"
+   ],
+   "strength": 1
+  },
+  {
+   "at": "2026-12-17T20:18:12.551157+00:00",
+   "keys": [
+    "mistral.ai/news/mistral-5",
+    "title:mistral launches a preview of open weight models mistral 5 nano and flash dubbed nemochonks and developed with nvidia claiming flash beats us open models mistral blog"
+   ],
+   "strength": 3
   }
  ],
  "undated": {
