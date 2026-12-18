@@ -26,41 +26,18 @@
     "huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
     "title:mistral 5 flash and nano"
    ]
+  },
+  {
+   "at": "2026-12-18T19:18:16.850967+00:00",
+   "day": "2026-12-19",
+   "title": "Google выкатила Gemini Helium — быструю и дешёвую модель для массовых задач",
+   "keys": [
+    "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+    "title:gemini helium"
+   ]
   }
  ],
  "rejected": [
-  {
-   "at": "2026-12-17T19:18:13.988387+00:00",
-   "keys": [
-    "openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-    "title:bill c 22 s passage is a generational mistake"
-   ],
-   "strength": 8
-  },
-  {
-   "at": "2026-12-17T19:18:13.988387+00:00",
-   "keys": [
-    "opencode.ai/changelog/v2.6.0",
-    "title:opencode ditches electron for native rust up to 100x faster 40 mb ram"
-   ],
-   "strength": 5
-  },
-  {
-   "at": "2026-12-17T19:18:13.988387+00:00",
-   "keys": [
-    "news.ycombinator.com/item?id=50936177",
-    "title:ask hn google disabled my company s billing mail out of the blue"
-   ],
-   "strength": 4
-  },
-  {
-   "at": "2026-12-17T19:18:13.988387+00:00",
-   "keys": [
-    "openai.com/index/global-post-election-report",
-    "title:global post election report"
-   ],
-   "strength": 1
-  },
   {
    "at": "2026-12-17T20:18:12.551157+00:00",
    "keys": [
@@ -155,6 +132,14 @@
     "title:long live anna s archive"
    ],
    "strength": 8
+  },
+  {
+   "at": "2026-12-18T19:18:16.850967+00:00",
+   "keys": [
+    "github.com/anthropics/rattle",
+    "title:anthropic s rattle language"
+   ],
+   "strength": 3
   }
  ],
  "undated": {
