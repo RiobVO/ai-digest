@@ -102,14 +102,6 @@
    "strength": 3
   },
   {
-   "at": "2026-12-17T22:18:19.453615+00:00",
-   "keys": [
-    "mistral.ai/news/mistral-5",
-    "title:mistral launches a preview of open weight models mistral 5 nano and flash dubbed nemochonks and developed with nvidia claiming flash beats us open models mistral blog"
-   ],
-   "strength": 6
-  },
-  {
    "at": "2026-12-17T23:18:20.177076+00:00",
    "keys": [
     "news.google.com/rss/articles/CBMiiwFBVV95cUxOSGVPRWFsWHVxem5vbXA2QW9waTluOXZ4cTN6T0liM0M4dEJVUEtSZ3ZJZ2FRa2RNd0tBb2tCNVBJVkVFWTVreThaWHAxV3FCS3V0eFlKU1h2VlV2SF9Ycmd1WjNPblJkSUhPcm1SNWJlQ1lOaGJpU1RhYVIwZnZTZFoydkRBNkxkeDhJ?oc=5",
@@ -119,6 +111,14 @@
     "title:consumer watch how ai is changing the way we shop"
    ],
    "strength": 4
+  },
+  {
+   "at": "2026-12-18T00:18:14.491969+00:00",
+   "keys": [
+    "mistral.ai/news/mistral-5",
+    "title:mistral launches a preview of open weight models mistral 5 nano and flash dubbed nemochonks and developed with nvidia claiming flash beats us open models mistral blog"
+   ],
+   "strength": 8
   }
  ],
  "undated": {
