@@ -35,41 +35,18 @@
     "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
     "title:gemini helium"
    ]
+  },
+  {
+   "at": "2026-12-18T20:18:16.553980+00:00",
+   "day": "2026-12-19",
+   "title": "OpenAI выпустила GPT-Live-1.2: голосовой ИИ, который видит камеру и экран",
+   "keys": [
+    "openai.com/index/introducing-gpt-live-1-2",
+    "title:openai launches gpt live 1 2 a voice model with native full duplex video letting it listen speak and see at the same time in chatgpt and the api openai"
+   ]
   }
  ],
  "rejected": [
-  {
-   "at": "2026-12-17T20:18:12.551157+00:00",
-   "keys": [
-    "canarics.com/blog/google-suspended-our-gcp-project",
-    "title:google suspended our whole gcp project on a suspected gemini terms violation"
-   ],
-   "strength": 3
-  },
-  {
-   "at": "2026-12-17T20:18:12.551157+00:00",
-   "keys": [
-    "blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
-    "title:introducing embeddinggemma for biomedicine"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-17T20:18:12.551157+00:00",
-   "keys": [
-    "blog.google/products-and-platforms/products/search/google-finance-ios-app",
-    "title:try the new google finance app on ios for real time market data and instant insights"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-17T20:18:12.551157+00:00",
-   "keys": [
-    "blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
-    "title:into the omniverse how developers turn ideas into simulations with frontier ai agents"
-   ],
-   "strength": 1
-  },
   {
    "at": "2026-12-17T21:18:14.107504+00:00",
    "keys": [
@@ -140,6 +117,22 @@
     "title:anthropic s rattle language"
    ],
    "strength": 3
+  },
+  {
+   "at": "2026-12-18T20:18:16.553980+00:00",
+   "keys": [
+    "project-elyx.github.io/ATor",
+    "title:anna s archive torrent swarm triage"
+   ],
+   "strength": 4
+  },
+  {
+   "at": "2026-12-18T20:18:16.553980+00:00",
+   "keys": [
+    "blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+    "title:google s 2026 year in review research breakthroughs for the agentic era"
+   ],
+   "strength": 1
   }
  ],
  "undated": {
