@@ -1,5 +1,77 @@
 [
  {
+  "date": "2026-12-18",
+  "headline": "Дыры в Cisco и IIS, взлом Redis и ИИ-гипотезы Anthropic",
+  "page": "2026-12-18.html",
+  "entries": [
+   {
+    "id": "20261218-0",
+    "title": "Cisco ASA и FTD: дыра с максимальной оценкой уже используется в атаках",
+    "section": "security",
+    "source": "securityweek",
+    "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+    "story": "s473"
+   },
+   {
+    "id": "20261218-1",
+    "title": "Минюст США: взломщики через IIS добрались до системы экстренных оповещений",
+    "section": "security",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+    "story": "s449"
+   },
+   {
+    "id": "20261218-2",
+    "title": "Взломщики украли креды Redis и загрузили вредоносные workflow в репозитории",
+    "section": "security",
+    "source": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+    "story": "s474"
+   },
+   {
+    "id": "20261218-3",
+    "title": "Google заплатит $1 млрд FTC за Gemini для детей",
+    "section": "business",
+    "source": "the_record",
+    "url": "https://therecord.media/google-ai-overview-ftc",
+    "story": "s475"
+   },
+   {
+    "id": "20261218-4",
+    "title": "Anthropic выложила сотни биогипотез, которые придумали ИИ-агенты",
+    "section": "model",
+    "source": "the_decoder",
+    "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+    "story": "s476"
+   },
+   {
+    "id": "20261218-5",
+    "title": "Claude научили диктовать текст прямо в любую программу",
+    "section": "product",
+    "source": "verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+    "story": "s477"
+   },
+   {
+    "id": "20261218-6",
+    "title": "/code-review --stack: проверка ветки вместе с наложенными ветками за один запуск",
+    "section": "tips",
+    "source": "gh_claude_code",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+    "story": "",
+    "summary": "Открой Claude Code в репозитории, переключись на ветку, которая стоит поверх других веток, и выполни команду /code-review --stack. Если хочешь, чтобы замечания уходили в PR своей ветки, добавь флаг --comment.",
+    "why": "Одним запуском получаешь замечания сразу по всей цепочке веток, сгруппированные по веткам.",
+    "copy": "/code-review --stack",
+    "copy_untrusted": false,
+    "topic": "claude_code",
+    "steps": [
+     "Замечания в отчёте сгруппированы по веткам, так что видно, какая ветка что получила.",
+     "Фича вышла в релизе v2.1.352 от 17 декабря."
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-17",
   "headline": "Червь NemesIIS, иски штатов против ИИ-гигантов и Gemini Titanium",
   "page": "2026-12-17.html",
