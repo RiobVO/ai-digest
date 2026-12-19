@@ -38,12 +38,20 @@
    "strength": 11
   },
   {
-   "at": "2026-12-19T20:18:18.585266+00:00",
+   "at": "2026-12-19T21:18:15.116778+00:00",
    "keys": [
     "github.com/the-shop/mitnc",
     "title:mit no claude license mitnc 1 0"
    ],
-   "strength": 11
+   "strength": 13
+  },
+  {
+   "at": "2026-12-19T21:18:15.116778+00:00",
+   "keys": [
+    "news.ycombinator.com/item?id=50968353",
+    "title:tell hn opus 5 5 refuses to work on any biology adjacent code"
+   ],
+   "strength": 5
   }
  ],
  "undated": {
