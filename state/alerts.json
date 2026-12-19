@@ -112,7 +112,6 @@
   "https://www.anthropic.com/news/an-update-on-independent-evaluators": "2026-10-16T05:13:46.112322+00:00",
   "https://www.anthropic.com/news/2026-us-midterms": "2026-10-16T05:13:46.112322+00:00",
   "https://www.anthropic.com/news/singapore-office-opening": "2026-10-16T05:13:46.112322+00:00",
-  "https://www.anthropic.com/news/2026-usage-policy-update": "2026-10-16T05:13:46.112322+00:00",
   "https://www.anthropic.com/news/anthropic-cyber-mission": "2026-10-16T05:13:46.112322+00:00",
   "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/": "2026-10-16T05:13:46.112322+00:00",
   "https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/": "2026-10-16T05:13:46.112322+00:00",
@@ -144,7 +143,8 @@
   "https://www.anthropic.com/news/risk-report-updates": "2026-12-11T01:18:19.062881+00:00",
   "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": "2026-12-15T17:18:13.383453+00:00",
   "https://www.anthropic.com/news/policy-principles-embedded-evaluators": "2026-12-15T22:18:17.575898+00:00",
-  "https://www.anthropic.com/news/model-hardware-standard-arm": "2026-12-16T16:18:10.173098+00:00"
+  "https://www.anthropic.com/news/model-hardware-standard-arm": "2026-12-16T16:18:10.173098+00:00",
+  "https://www.anthropic.com/news/expanding-safeguards-ai-research": "2026-12-19T02:18:15.967364+00:00"
  },
  "primed": true
 }
