@@ -1,5 +1,4 @@
 [
-{"at": "2026-11-19T08:18:33Z", "kind": "alert", "slot": "", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
 {"at": "2026-11-19T09:18:24Z", "kind": "alert", "slot": "", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
 {"at": "2026-11-19T10:18:16Z", "kind": "alert", "slot": "", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
 {"at": "2026-11-19T11:18:21Z", "kind": "alert", "slot": "", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
@@ -715,5 +714,6 @@
 {"at": "2026-12-19T04:18:40Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {"the_register": "ValueError"}, "sources": {}, "events": {}},
 {"at": "2026-12-19T05:18:19Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
 {"at": "2026-12-19T06:19:10Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {"the_decoder": "ConnectTimeout"}, "sources": {}, "events": {}},
-{"at": "2026-12-19T07:18:21Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}}
+{"at": "2026-12-19T07:18:21Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
+{"at": "2026-12-19T08:19:07Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {"the_decoder": "ConnectTimeout", "the_register": "HTTPStatusError"}, "sources": {}, "events": {}}
 ]
