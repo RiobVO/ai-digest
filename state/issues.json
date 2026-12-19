@@ -1,5 +1,78 @@
 [
  {
+  "date": "2026-12-19",
+  "headline": "Anthropic, Gemini Helium и взломы: 1Password и Минюст США",
+  "page": "2026-12-19.html",
+  "entries": [
+   {
+    "id": "20261219-0",
+    "title": "Anthropic запретит Claude помогать с претрейном следующей Opus",
+    "section": "model",
+    "source": "anthropic",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "story": "s478"
+   },
+   {
+    "id": "20261219-1",
+    "title": "Google выкатила Gemini Helium вместо месячного Gemini 4 Hydrogen",
+    "section": "model",
+    "source": "hn",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "story": "s479"
+   },
+   {
+    "id": "20261219-2",
+    "title": "Взломщики в Минюсте США использовали NemesIIS и ИИ-фреймворк ARTEX",
+    "section": "security",
+    "source": "xakep",
+    "url": "https://xakep.ru/2026/12/18/doj-attack/",
+    "story": "s449"
+   },
+   {
+    "id": "20261219-3",
+    "title": "Взломщики 1Password начали с фейкового собеседования и вынесли данные клиентов",
+    "section": "security",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+    "story": "s480"
+   },
+   {
+    "id": "20261219-4",
+    "title": "OpenAI дала GPT-Live-1.2 видео: видит, что ты показываешь, и говорит одновременно",
+    "section": "product",
+    "source": "openai",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "story": "s481"
+   },
+   {
+    "id": "20261219-5",
+    "title": "Нил Нанда ушёл из DeepMind в METR и призывает притормозить разработку ИИ",
+    "section": "business",
+    "source": "techmeme",
+    "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+    "story": "s482"
+   },
+   {
+    "id": "20261219-6",
+    "title": "Ctrl+X, затем D — отказать заблокированному сайту или команде и сразу идти дальше",
+    "section": "tips",
+    "source": "gh_claude_code",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+    "story": "",
+    "summary": "Когда Claude упирается в заблокированный сайт или команду, нажми Ctrl+X, затем D: запрет отклонится, и можно сразу дать следующий промпт.",
+    "why": "Сессия не встаёт на заблокированной команде и переходит к следующему промпту сразу.",
+    "copy": "ctrl+x d",
+    "copy_untrusted": false,
+    "topic": "claude_code",
+    "steps": [
+     "Нажать Ctrl+X.",
+     "Нажать D: запрет на заблокированный сайт или команду отклоняется.",
+     "Дать следующий промпт."
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-18",
   "headline": "Дыры в Cisco и IIS, взлом Redis и ИИ-гипотезы Anthropic",
   "page": "2026-12-18.html",

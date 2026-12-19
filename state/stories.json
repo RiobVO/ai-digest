@@ -1,5 +1,5 @@
 {
- "next": 478,
+ "next": 483,
  "stories": {
   "s282": {
    "name": "IPO Anthropic",
@@ -374,35 +374,6 @@
     }
    ]
   },
-  "s378": {
-   "name": "Взлом Optimizely",
-   "events": [
-    {
-     "date": "2026-11-17",
-     "title": "Через сервис Optimizely на сайты 178 организаций подсунули вредоносный JavaScript",
-     "entry": "20261117-0",
-     "issue": "2026-11-17.html"
-    },
-    {
-     "date": "2026-11-17",
-     "title": "Через Optimizely на сайты CNN, BBC и Zoom подсунули скиммер и эксплойты для iOS",
-     "entry": "20261117-9",
-     "issue": "2026-11-17-evening.html"
-    },
-    {
-     "date": "2026-11-18",
-     "title": "Через Optimizely на сайты BBC, CNN и Zoom подсунули вредонос",
-     "entry": "20261118-1",
-     "issue": "2026-11-18.html"
-    },
-    {
-     "date": "2026-11-18",
-     "title": "Malware через Optimizely уже на 178 сайтах: CNN, BBC, Zoom",
-     "entry": "20261118-9",
-     "issue": "2026-11-18-evening.html"
-    }
-   ]
-  },
   "s379": {
    "name": "Иск Калифорнии против OpenAI",
    "events": [
@@ -552,17 +523,6 @@
      "title": "В OpenJDK нашли RCE Java4Shell: через неё берут Jenkins, Jira и Confluence",
      "entry": "20261119-10",
      "issue": "2026-11-19-evening.html"
-    }
-   ]
-  },
-  "s384": {
-   "name": "Java4Shell в OpenJDK",
-   "events": [
-    {
-     "date": "2026-11-18",
-     "title": "Java4Shell: в OpenJDK дыра, через которую берут Jenkins и Jira",
-     "entry": "20261118-8",
-     "issue": "2026-11-18-evening.html"
     }
    ]
   },
@@ -1692,6 +1652,12 @@
      "title": "Минюст США: взломщики через IIS добрались до системы экстренных оповещений",
      "entry": "20261218-1",
      "issue": "2026-12-18.html"
+    },
+    {
+     "date": "2026-12-19",
+     "title": "Взломщики в Минюсте США использовали NemesIIS и ИИ-фреймворк ARTEX",
+     "entry": "20261219-2",
+     "issue": "2026-12-19.html"
     }
    ]
   },
@@ -2030,6 +1996,61 @@
      "title": "Claude научили диктовать текст прямо в любую программу",
      "entry": "20261218-5",
      "issue": "2026-12-18.html"
+    }
+   ]
+  },
+  "s478": {
+   "name": "Ограничения ИИ-исследований",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "title": "Anthropic запретит Claude помогать с претрейном следующей Opus",
+     "entry": "20261219-0",
+     "issue": "2026-12-19.html"
+    }
+   ]
+  },
+  "s479": {
+   "name": "Линейка Gemini Helium",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "title": "Google выкатила Gemini Helium вместо месячного Gemini 4 Hydrogen",
+     "entry": "20261219-1",
+     "issue": "2026-12-19.html"
+    }
+   ]
+  },
+  "s480": {
+   "name": "Взлом 1Password",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "title": "Взломщики 1Password начали с фейкового собеседования и вынесли данные клиентов",
+     "entry": "20261219-3",
+     "issue": "2026-12-19.html"
+    }
+   ]
+  },
+  "s481": {
+   "name": "Видео-режим GPT-Live",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "title": "OpenAI дала GPT-Live-1.2 видео: видит, что ты показываешь, и говорит одновременно",
+     "entry": "20261219-4",
+     "issue": "2026-12-19.html"
+    }
+   ]
+  },
+  "s482": {
+   "name": "Уход Нанды из DeepMind",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "title": "Нил Нанда ушёл из DeepMind в METR и призывает притормозить разработку ИИ",
+     "entry": "20261219-5",
+     "issue": "2026-12-19.html"
     }
    ]
   }
