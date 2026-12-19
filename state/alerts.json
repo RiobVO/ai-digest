@@ -1,15 +1,6 @@
 {
  "sent": [
   {
-   "at": "2026-12-16T19:18:11.651578+00:00",
-   "day": "2026-12-17",
-   "title": "Google заплатит FTC $1 млрд и даст родителям и школам поиск без AI Mode",
-   "keys": [
-    "reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
-    "title:the ftc says google agreed to pay 1b and let parents and schools use search without ai mode marking the largest coppa settlement to date jody godoy reuters"
-   ]
-  },
-  {
    "at": "2026-12-16T20:18:12.619988+00:00",
    "day": "2026-12-17",
    "title": "Anna's Archive: серверы заблокированы, проект, похоже, закрывается",
@@ -48,14 +39,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-18T18:18:20.300783+00:00",
-   "keys": [
-    "murugappan.com/long-live-annas-archive",
-    "title:long live anna s archive"
-   ],
-   "strength": 8
-  },
-  {
    "at": "2026-12-18T19:18:16.850967+00:00",
    "keys": [
     "github.com/anthropics/rattle",
@@ -78,6 +61,22 @@
     "title:google s 2026 year in review research breakthroughs for the agentic era"
    ],
    "strength": 1
+  },
+  {
+   "at": "2026-12-19T19:18:16.121789+00:00",
+   "keys": [
+    "title:anthropic is becoming one of the greatest threats to scientific freedom",
+    "twitter.com/mark_k/status/2134189805395120497"
+   ],
+   "strength": 11
+  },
+  {
+   "at": "2026-12-19T19:18:16.121789+00:00",
+   "keys": [
+    "github.com/the-shop/mitnc",
+    "title:mit no claude license mitnc 1 0"
+   ],
+   "strength": 8
   }
  ],
  "undated": {
