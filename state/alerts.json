@@ -64,14 +64,6 @@
    "strength": 3
   },
   {
-   "at": "2026-12-20T01:18:28.968974+00:00",
-   "keys": [
-    "lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-    "title:don t pay claude api rates"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-20T03:18:13.112649+00:00",
    "keys": [
     "news.google.com/rss/articles/CBMimAFBVV95cUxNb2lpVld3WEFTdGNrUnFsbmtiVXFnZS01V1FSLUN0NmsxVlBzSkstRDMtWUx6cldFN0dLOGxmRWFlSVBVOVliLWowS2lkZ092Y3JQam9PNTdPbzN1YWFraHQyZ1hiSFlVVnRQbEUySjNUbUxpX2tYSGs5VlZGVlgyUEp6UUVxdFg3V0sxTmdZQ2tzNXkzRUUxTQ?oc=5",
@@ -113,6 +105,14 @@
     "title:faa officials push for ai to take over some air traffic controller duties"
    ],
    "strength": 36
+  },
+  {
+   "at": "2026-12-20T04:18:15.199926+00:00",
+   "keys": [
+    "lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "title:don t pay claude api rates"
+   ],
+   "strength": 5
   }
  ],
  "undated": {
