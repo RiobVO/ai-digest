@@ -1,6 +1,4 @@
 [
-{"at": "2026-11-20T14:18:24Z", "kind": "alert", "slot": "", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
-{"at": "2026-11-20T15:18:23Z", "kind": "alert", "slot": "", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
 {"at": "2026-11-20T16:18:26Z", "kind": "alert", "slot": "", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
 {"at": "2026-11-20T17:18:21Z", "kind": "alert", "slot": "", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
 {"at": "2026-11-20T18:18:24Z", "kind": "alert", "slot": "", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
@@ -716,5 +714,6 @@
 {"at": "2026-12-20T11:18:25Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
 {"at": "2026-12-20T12:18:23Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
 {"at": "2026-12-20T13:19:06Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {"the_decoder": "ConnectTimeout", "the_register": "HTTPStatusError"}, "sources": {}, "events": {}},
-{"at": "2026-12-20T14:18:24Z", "kind": "alert", "outcome": "ok", "calls": [{"at": "2026-12-20T14:18:21Z", "call": "triage", "asked": "gemini-3.5-flash-lite", "served": "gemini-3.5-flash-lite", "status": 200, "seconds": 2.5, "thinking": 0, "error": ""}], "failed": {}, "sources": {}, "events": {}}
+{"at": "2026-12-20T14:18:24Z", "kind": "alert", "outcome": "ok", "calls": [{"at": "2026-12-20T14:18:21Z", "call": "triage", "asked": "gemini-3.5-flash-lite", "served": "gemini-3.5-flash-lite", "status": 200, "seconds": 2.5, "thinking": 0, "error": ""}], "failed": {}, "sources": {}, "events": {}},
+{"at": "2026-12-20T15:30:26Z", "kind": "alert", "outcome": "ok", "calls": [{"at": "2026-12-20T15:30:22Z", "call": "triage", "asked": "gemini-3.5-flash-lite", "served": "gemini-3.5-flash-lite", "status": 200, "seconds": 3.7, "thinking": 0, "error": ""}], "failed": {}, "sources": {}, "events": {}}
 ]
