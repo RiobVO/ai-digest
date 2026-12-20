@@ -1,5 +1,52 @@
 [
  {
+  "date": "2026-12-20",
+  "headline": "Anthropic закрывает претрейн, фальшивые фиксы с вредоносом, взломы",
+  "page": "2026-12-20.html",
+  "entries": [
+   {
+    "id": "20261220-0",
+    "title": "Anthropic закроет публичный Claude от помощи с претрейном, свои лаборатории останутся",
+    "section": "business",
+    "source": "the_decoder",
+    "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+    "story": "s478"
+   },
+   {
+    "id": "20261220-1",
+    "title": "В issues Codex и Claude Code подкидывают фальшивые фиксы с вредоносом",
+    "section": "security",
+    "source": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+    "story": "s483"
+   },
+   {
+    "id": "20261220-2",
+    "title": "HMRC знала о дыре почти шесть лет, её использовали, 8,5 млн человек не уведомлены",
+    "section": "security",
+    "source": "habr_infosec",
+    "url": "https://habr.com/ru/articles/1122338/?utm_campaign=1122338&utm_source=habrahabr&utm_medium=rss",
+    "story": "s484"
+   },
+   {
+    "id": "20261220-3",
+    "title": "В App Store нашли пять фейковых приложений Meta Muse, которые угоняли Facebook",
+    "section": "security",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+    "story": "s485"
+   },
+   {
+    "id": "20261220-4",
+    "title": "Нил Нанда ушёл из DeepMind и предупредил: ИИ могут потерять из-под контроля",
+    "section": "model",
+    "source": "the_decoder",
+    "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+    "story": "s482"
+   }
+  ]
+ },
+ {
   "date": "2026-12-19",
   "headline": "Anthropic, Gemini Helium и взломы: 1Password и Минюст США",
   "page": "2026-12-19.html",
