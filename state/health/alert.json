@@ -1,5 +1,4 @@
 [
-{"at": "2026-11-20T08:18:20Z", "kind": "alert", "slot": "", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
 {"at": "2026-11-20T09:18:23Z", "kind": "alert", "slot": "", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
 {"at": "2026-11-20T10:18:19Z", "kind": "alert", "slot": "", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
 {"at": "2026-11-20T11:18:18Z", "kind": "alert", "slot": "", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
@@ -715,5 +714,6 @@
 {"at": "2026-12-20T04:18:24Z", "kind": "alert", "outcome": "ok", "calls": [{"at": "2026-12-20T04:18:23Z", "call": "triage", "asked": "gemini-3.5-flash-lite", "served": "gemini-3.5-flash-lite", "status": 200, "seconds": 0.8, "thinking": 0, "error": ""}], "failed": {"the_register": "ValueError"}, "sources": {}, "events": {}},
 {"at": "2026-12-20T05:19:09Z", "kind": "alert", "outcome": "ok", "calls": [{"at": "2026-12-20T05:19:09Z", "call": "triage", "asked": "gemini-3.5-flash-lite", "served": "gemini-3.5-flash-lite", "status": 200, "seconds": 0.8, "thinking": 0, "error": ""}], "failed": {"the_decoder": "ConnectTimeout"}, "sources": {}, "events": {}},
 {"at": "2026-12-20T06:18:25Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
-{"at": "2026-12-20T07:18:23Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}}
+{"at": "2026-12-20T07:18:23Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
+{"at": "2026-12-20T08:18:24Z", "kind": "alert", "outcome": "ok", "calls": [{"at": "2026-12-20T08:18:23Z", "call": "triage", "asked": "gemini-3.5-flash-lite", "served": "gemini-3.5-flash-lite", "status": 200, "seconds": 0.9, "thinking": 0, "error": ""}], "failed": {}, "sources": {}, "events": {}}
 ]
