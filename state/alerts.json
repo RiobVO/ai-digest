@@ -1,15 +1,6 @@
 {
  "sent": [
   {
-   "at": "2026-12-18T19:18:16.850967+00:00",
-   "day": "2026-12-19",
-   "title": "Google выкатила Gemini Helium — быструю и дешёвую модель для массовых задач",
-   "keys": [
-    "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
-    "title:gemini helium"
-   ]
-  },
-  {
    "at": "2026-12-18T20:18:16.553980+00:00",
    "day": "2026-12-19",
    "title": "OpenAI выпустила GPT-Live-1.2: голосовой ИИ, который видит камеру и экран",
@@ -137,14 +128,6 @@
    "strength": 7
   },
   {
-   "at": "2026-12-21T16:18:18.262932+00:00",
-   "keys": [
-    "openai.com/index/voyager",
-    "title:introducing openai voyager"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-21T17:18:19.977226+00:00",
    "keys": [
     "simmsreeve.com/blog/lucky",
@@ -159,6 +142,14 @@
     "title:we ve updated claude s constitution which describes the character and behavior we re aiming for in training claude"
    ],
    "strength": 1
+  },
+  {
+   "at": "2026-12-21T19:18:18.516498+00:00",
+   "keys": [
+    "openai.com/index/voyager",
+    "title:introducing openai voyager"
+   ],
+   "strength": 5
   }
  ],
  "undated": {
