@@ -21,14 +21,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-20T08:18:13.919657+00:00",
-   "keys": [
-    "compute.cheap/models/deepseek-v4-1-flash",
-    "title:cheapest fastest uncensored deepseek v4 1 1214 flash 812 token s"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-20T17:18:16.571901+00:00",
    "keys": [
     "github.com/LEXUGE/robotic",
@@ -121,6 +113,16 @@
    "keys": [
     "cnbc.com/2026/12/20/anthropic-ai-claude.html",
     "title:anthropic to block claude from being used to pretrain new ai models"
+   ],
+   "strength": 3
+  },
+  {
+   "at": "2026-12-21T08:18:17.925287+00:00",
+   "keys": [
+    "news.google.com/rss/articles/CBMiakFVX3lxTE5SN2twNEFMWE9Gb1JYSm5McmpCNkNaLU5sZ3Fnek5nQU9fLUVKZzdiVUpUXzEzUE9WdEVIemROWEFGcHNmR2dVc281QkNzYkhMYzBzYS00THluaVFPalExN19YUzRJOHJoNlE?oc=5",
+    "news.google.com/rss/articles/CBMibkFVX3lxTE5kUko1V2x4SXUzTVAwaklMVHFwQUQxV1BiN1FJSmxqWmdVbnRLeDZYeXN0alRfM1N1bFFRY0RGb0VHSXZ4eHlsWkJMdGMyYWFRRk1XMnZOVm5DdzU0d25KN09abk1VV1Vvc1d3OWJn?oc=5",
+    "news.google.com/rss/articles/CBMizgFBVV95cUxPek81QTNkQmlPY3pEV2FLM0QyS2xidENNLW4xYUN0QjVGbkRsR2twRktSZy00NHhOb3VQUUw5c3Z2ZlUxY2ZQeXQ2V0g1WHMwUHFvWjEwTXdjMmJPa3hfc2ctM19aTmdjQjJjXzlncVRBVUZFa0FIcHdEU0ZzbG5OVktEOThFWk5iTEF2SndCMGNlenZYM1gtZ01LVTZZenZubXl6OHdKMEloWFg1RzQzLU55d2hwSmtzZHhpNGhXSnlRZDBWUURHTjVKNTFWZw?oc=5",
+    "title:microsoft s nadella warns ai is making cyberattacks easier urges cheaper defences"
    ],
    "strength": 3
   }
