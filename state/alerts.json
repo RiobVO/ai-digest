@@ -1,15 +1,5 @@
 {
- "sent": [
-  {
-   "at": "2026-12-18T20:18:16.553980+00:00",
-   "day": "2026-12-19",
-   "title": "OpenAI выпустила GPT-Live-1.2: голосовой ИИ, который видит камеру и экран",
-   "keys": [
-    "openai.com/index/introducing-gpt-live-1-2",
-    "title:openai launches gpt live 1 2 a voice model with native full duplex video letting it listen speak and see at the same time in chatgpt and the api openai"
-   ]
-  }
- ],
+ "sent": [],
  "rejected": [
   {
    "at": "2026-12-20T21:18:19.087826+00:00",
@@ -128,14 +118,6 @@
    "strength": 7
   },
   {
-   "at": "2026-12-21T17:18:19.977226+00:00",
-   "keys": [
-    "simmsreeve.com/blog/lucky",
-    "title:anthropic wants to end humanity s good fortunes"
-   ],
-   "strength": 6
-  },
-  {
    "at": "2026-12-21T18:18:33.637018+00:00",
    "keys": [
     "anthropic.com/news/updating-claudes-constitution",
@@ -150,6 +132,30 @@
     "title:introducing openai voyager"
    ],
    "strength": 5
+  },
+  {
+   "at": "2026-12-21T20:18:21.823377+00:00",
+   "keys": [
+    "simmsreeve.com/blog/lucky",
+    "title:i hope anthropic don t bring an end to our luck"
+   ],
+   "strength": 8
+  },
+  {
+   "at": "2026-12-21T20:18:21.823377+00:00",
+   "keys": [
+    "micjm.com/blog/fable-5-2-and-opus-5-5",
+    "title:there s currently no reason to use fable 5 2 or opus 5 5"
+   ],
+   "strength": 4
+  },
+  {
+   "at": "2026-12-21T20:18:21.823377+00:00",
+   "keys": [
+    "pi.dev/roam",
+    "title:pi roam"
+   ],
+   "strength": 4
   }
  ],
  "undated": {
@@ -169,7 +175,6 @@
   "https://www.anthropic.com/news/public-benefit-fund": "2026-10-18T18:18:06.256261+00:00",
   "https://www.anthropic.com/news/partnerships": "2026-10-20T17:18:08.547990+00:00",
   "https://www.anthropic.com/news/safeguards": "2026-10-20T17:18:08.547990+00:00",
-  "https://www.anthropic.com/news/distillation-defenses": "2026-10-20T17:18:08.547990+00:00",
   "https://www.anthropic.com/news/security": "2026-10-20T17:18:08.547990+00:00",
   "https://www.anthropic.com/news/features": "2026-10-21T02:18:11.473261+00:00",
   "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust": "2026-10-21T18:18:06.410033+00:00",
