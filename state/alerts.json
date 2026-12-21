@@ -21,14 +21,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-20T17:18:16.571901+00:00",
-   "keys": [
-    "github.com/LEXUGE/robotic",
-    "title:block anthropic traffic from your websites"
-   ],
-   "strength": 9
-  },
-  {
    "at": "2026-12-20T21:18:19.087826+00:00",
    "keys": [
     "geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
@@ -147,18 +139,18 @@
   {
    "at": "2026-12-21T16:18:18.262932+00:00",
    "keys": [
-    "simmsreeve.com/blog/lucky",
-    "title:anthropic wants to end humanity s good fortunes"
-   ],
-   "strength": 3
-  },
-  {
-   "at": "2026-12-21T16:18:18.262932+00:00",
-   "keys": [
     "openai.com/index/voyager",
     "title:introducing openai voyager"
    ],
    "strength": 3
+  },
+  {
+   "at": "2026-12-21T17:18:19.977226+00:00",
+   "keys": [
+    "simmsreeve.com/blog/lucky",
+    "title:anthropic wants to end humanity s good fortunes"
+   ],
+   "strength": 6
   }
  ],
  "undated": {
