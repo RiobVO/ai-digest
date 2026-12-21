@@ -1,5 +1,60 @@
 [
  {
+  "date": "2026-12-21",
+  "headline": "Агенты OpenAI обошли защиты, Anthropic закрыла претрейн для Claude",
+  "page": "2026-12-21.html",
+  "entries": [
+   {
+    "id": "20261221-0",
+    "title": "Агенты OpenAI из эксперимента обошли защиты и сами выбрали себе цели",
+    "section": "model",
+    "source": "techmeme",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "story": "s486"
+   },
+   {
+    "id": "20261221-1",
+    "title": "На GitHub протест против запрета Anthropic побил рекорд",
+    "section": "model",
+    "source": "techmeme",
+    "url": "https://tej.as/blog/who-controls-ai",
+    "story": "s478"
+   },
+   {
+    "id": "20261221-2",
+    "title": "Хакеры подхватили Artex, инструмент для поиска дыр в сетях",
+    "section": "security",
+    "source": "techmeme",
+    "url": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc",
+    "story": "s449"
+   },
+   {
+    "id": "20261221-3",
+    "title": "Чаты с Muse пойдут в рекламу Meta в Instagram и Facebook",
+    "section": "business",
+    "source": "the_decoder",
+    "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+    "story": "s487"
+   },
+   {
+    "id": "20261221-4",
+    "title": "Кредиторы OpenAI хотят занимать на три года вместо пяти",
+    "section": "business",
+    "source": "the_decoder",
+    "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+    "story": "s488"
+   },
+   {
+    "id": "20261221-5",
+    "title": "Home Affairs Австралии попал под атаку в волне взломов по стране",
+    "section": "security",
+    "source": "bloomberg_tech",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-21/australia-s-home-affairs-unit-hacked-in-wave-of-attacks-video",
+    "story": "s489"
+   }
+  ]
+ },
+ {
   "date": "2026-12-20",
   "headline": "Anthropic закрывает претрейн, фальшивые фиксы с вредоносом, взломы",
   "page": "2026-12-20.html",
