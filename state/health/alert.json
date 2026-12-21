@@ -1,5 +1,4 @@
 [
-{"at": "2026-11-21T22:18:16Z", "kind": "alert", "slot": "", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
 {"at": "2026-11-21T23:18:16Z", "kind": "alert", "slot": "", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
 {"at": "2026-11-22T00:18:24Z", "kind": "alert", "slot": "", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
 {"at": "2026-11-22T01:18:22Z", "kind": "alert", "slot": "", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
@@ -715,5 +714,6 @@
 {"at": "2026-12-21T18:19:17Z", "kind": "alert", "outcome": "ok", "calls": [{"at": "2026-12-21T18:19:16Z", "call": "triage", "asked": "gemini-3.5-flash-lite", "served": "gemini-3.5-flash-lite", "status": 200, "seconds": 1.2, "thinking": 0, "error": ""}], "failed": {"gnews_ai": "HTTPStatusError", "the_decoder": "ConnectTimeout"}, "sources": {}, "events": {}},
 {"at": "2026-12-21T19:18:32Z", "kind": "alert", "outcome": "ok", "calls": [{"at": "2026-12-21T19:18:30Z", "call": "triage", "asked": "gemini-3.5-flash-lite", "served": "gemini-3.5-flash-lite", "status": 200, "seconds": 0.8, "thinking": 0, "error": ""}, {"at": "2026-12-21T19:18:30Z", "call": "alert", "asked": "claude-haiku-5-5", "served": "claude-haiku-5-5", "status": 200, "seconds": 2.0, "thinking": 0, "error": ""}], "failed": {}, "sources": {}, "events": {}},
 {"at": "2026-12-21T20:18:37Z", "kind": "alert", "outcome": "ok", "calls": [{"at": "2026-12-21T20:18:33Z", "call": "triage", "asked": "gemini-3.5-flash-lite", "served": "gemini-3.5-flash-lite", "status": 200, "seconds": 4.2, "thinking": 0, "error": ""}], "failed": {}, "sources": {}, "events": {}},
-{"at": "2026-12-21T21:18:33Z", "kind": "alert", "outcome": "ok", "calls": [{"at": "2026-12-21T21:18:23Z", "call": "triage", "asked": "gemini-3.5-flash-lite", "served": "gemini-3.5-flash-lite", "status": 200, "seconds": 3.9, "thinking": 0, "error": ""}, {"at": "2026-12-21T21:18:27Z", "call": "alert", "asked": "claude-haiku-5-5", "served": "claude-haiku-5-5", "status": 200, "seconds": 5.4, "thinking": 0, "error": ""}], "failed": {}, "sources": {}, "events": {}}
+{"at": "2026-12-21T21:18:33Z", "kind": "alert", "outcome": "ok", "calls": [{"at": "2026-12-21T21:18:23Z", "call": "triage", "asked": "gemini-3.5-flash-lite", "served": "gemini-3.5-flash-lite", "status": 200, "seconds": 3.9, "thinking": 0, "error": ""}, {"at": "2026-12-21T21:18:27Z", "call": "alert", "asked": "claude-haiku-5-5", "served": "claude-haiku-5-5", "status": 200, "seconds": 5.4, "thinking": 0, "error": ""}], "failed": {}, "sources": {}, "events": {}},
+{"at": "2026-12-21T22:18:29Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}}
 ]

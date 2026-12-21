@@ -12,24 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-20T21:18:19.087826+00:00",
-   "keys": [
-    "geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-    "title:it s already too late"
-   ],
-   "strength": 6
-  },
-  {
-   "at": "2026-12-20T21:18:19.087826+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMi4AFBVV95cUxPMGpuZmhoTUR0ZThIaFNkdEk4R19aQ3Q1Mkg3XzRWYjROZ1dObVhyZkdFZUg2NERCa1dhWDdtb2NDQmw4SmhyX0hOc3R5TXZiaFA1c0h3eGVLUDhFOERfV2tNcXFYRVZudjVRYy03UW1IZ2tWOWpmOFp1SWZKUkYwSHRZVEZWRm1rRFdQTnY3SUNVeTNldUJORUZpcTk3ZmplYXNsMUd0cWNBY1pKZFlGd1JpeHJZeHFJanoyNzlOY2c2NjdKOW9jNW13Ul9tRkVXOGhBal90SktRcjBfbEkwcw?oc=5",
-    "news.google.com/rss/articles/CBMiqAFBVV95cUxQNW5VN3ZqeTdXMGRSVzBwMV94VG55ZVVpWEZJZ3MxajZ1c2NmcjlVOVFzWktCb241Vm5UbXJZREk1aXhidWEwM29GRFAydUlZSVZvQzk3aUhMeklldjNabkZWRWZod1lhTlE2aHdWbF9oQzRxdTBZQVdLQktwdjUzR2dDUWItSlhhQ3FLM3RzUEZGRjVua1NWbnRVc3BYX1o0Y2loS1otVHc?oc=5",
-    "news.google.com/rss/articles/CBMiyAFBVV95cUxQNk0xbE9ueW9TWDRyekVrdXBibDUxM3k2dUtVTmdSMlVITDFqcWhFYmY0UWpRTjVNc2hpMU1weFpXSHdtVm4zU2Nsck9PdEYwd1JnYkF1NDZjZ0l2VWhRc2pTU1dpOXo2bDRPRlhxMUtqbGJUd3FfTnMwR3VOWXh2OXMtRnFvSTRqYmc2Z05NeXVlSmdxU1JveHo5a3hLWENvWm1Vckl5R0YzR3NvWmZ1UkdTTzNKcUJ5RXJYWVZSRzZqdFE3OEZzVg?oc=5",
-    "title:congress rushes to tighten ai export controls in aftermath of nvidia investigations"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-21T00:18:16.742944+00:00",
    "keys": [
     "paul.koeck.dev/writeups/gemini-chat-titles",
