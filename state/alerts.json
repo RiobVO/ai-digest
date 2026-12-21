@@ -21,16 +21,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-20T01:18:28.968974+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMifEFVX3lxTE9WUmUyNnZTMHE0aHd4aXJFZ2gwbmNCT0tBN3o5cUdKRTc5a0gtcDZ3NE1kSkxnNkZkbDBWTER0VE44dEFUSHRMYjhTOVZ5aHNmSGM2dlhDci1EaUFOcVh3c0hTTmxpcVZ2cjc5SUhsOUZTVy1DQ0Q5eF9xVlk?oc=5",
-    "news.google.com/rss/articles/CBMikAFBVV95cUxPRDhVZW11UU1zWkpzNlY2dFU2VUwtZ3VubTl3ZUFfNXVQa3RxT2RYZklpbEpVTEdpMmJxNnNHWDZnaU1fS0Q0bnIzZ3ZEaURjT2Y1VnJBNEs2RE4tTmJTeVBwR0tnUmYxNjlHWmphLVJETEtIb21Jc1FIbGJaQm9RMFExX3VyemM1cExidTBCYkw?oc=5",
-    "news.google.com/rss/articles/CBMilwFBVV95cUxOZGFmNF95MnZiQll4WDJaeFJEQkxKVUg0VmVxTTh1cDZvVWNQUkZjdFdpeEZnUjFTdWdMUkxXczM4T2dMUlo4cnFHRlhQYU10ZHNkMllBNmQ5b1VycVN0NEpwTktPUWxTc21kOWpGMVlZUXRsZFU0UmRwdHJqY1hjY2h1U1Njb2RRVzhrb1l1bklJc3gxNTlF?oc=5",
-    "title:better ai stock for 2027 nvidia vs anthropic"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-20T04:18:15.199926+00:00",
    "keys": [
     "lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
@@ -132,6 +122,16 @@
     "news.google.com/rss/articles/CBMif0FVX3lxTE9uME1NVURLazlDeTNjNk41NFFUeDhkUEs2MTNoZ2hraXF2S1EzTUV0LUM1RHF5R3haUG0wakU4YWFDRUpJbUt4dFA0aGRwbFFWTW02VWlIR1NCeEJRalNJUm1LNGtxSm5YSGtBNDh5dHI4d1FzQWpBMFl0TTZqamc?oc=5",
     "news.google.com/rss/articles/CBMitgFBVV95cUxNaF9Id0F1cHVlTHIyZ1lGR2RxNFFQX0pXOVNBWXdmdzNsX1QteUNmSEdQdnpTajRheWZ6Smd6d3ppMEQ0V3BDRFFGelVENmFBcG4yQUtlNXByWjdOR2Y5QkxwN2JXUkpPdmVoNWxub1duWm9iZG4tRmFTSFF6RUU3MW5Bai1ZbXdlTWZnUkFUUDVlUmdDdTNRRmxLcEhUUWswd1dhMlZqc0d1eFhBclV4aHNmT1NlZw?oc=5",
     "title:openai halts experimental ai after agents pursue their own goals"
+   ],
+   "strength": 3
+  },
+  {
+   "at": "2026-12-21T02:18:17.148384+00:00",
+   "keys": [
+    "news.google.com/rss/articles/CBMi_gFBVV95cUxPZUx2aUxRb3Q2YzJBVjhhTVdjRXN5Sk51VkhKYWIzV05jVzgyYWVKR2pKeTNIS25RNmdNVE9aWWJaWEgyb05TY0EyTjF0UDdZV3pXTS1IYllBaFVNVU01aVE5b3B6UlNNdFNQUXhFdHNFV0FDZjRUM28zSUhfcVRNVlBSa1RLcDVyVU5xNkZfYUlBMXVPM3R5UFFNbXp3dzZXQ1VTN0JYRWRYRXNZZHdKQnRXS2ZuRFU1c3ltejNFT0l5cXNOXzFDREpHUGRXc3FaVEVEMVNhRVBjaG5QSEVRbWYzZk1LMlMyaFE1dzktS1p0VVNlRUJqZ0RITks4Zw?oc=5",
+    "news.google.com/rss/articles/CBMihwJBVV95cUxPUlZtVTBPZWJ0MVYxSWxKSlBQcVV3NVg1YjQ2S09hU3RsSVR0dFFUb2ZqVUR5QzRzX0h6RkVhOWVyWkdkS01ra0k3U0U0V3Zpei1SZlA1Sk1pRW5UWDZxQ2R6VnVnUS1lVTQ5Y19WZ0hmaW9zNlBYR05jTWF4X25wTjJBZENsSERNS2l0MHVaeXlLU0pzMk9Nb2F1TW5yZDdObzFndjgyU1BCa2RqQkRheXBpWUR2ZENyT3dKUE9kaThxREx3V1hXVW5tVFNiRGNVS0s2UUlXT3oyVkY4R01IQUE3UERuVHRuNFZKRHhZZW1DaUZ4bzFMbVBVYXB3UzRJQ3I1NjhZVQ?oc=5",
+    "news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxWlI0MnpHaTVGcFBBckpfNy1FS3JObDl5M3ZVeWJ5b2xEVHM5Z1ZGMTRvTzl3a0tSUWJiY19oa1QyOWd2anlnOHZDa3FOdHdKZGcwcU1iUU82Tmx5UzhlTGVPanQ0NTZGNGNVdkg0aU5ERk5Jc1I3TzVEUk1uOHJGckNoRkwzOWo0OGRXdko2N2NWMUo?oc=5",
+    "title:microsoft ceo satya nadella takes aim at ai labs pricing for cyber defense"
    ],
    "strength": 3
   }
