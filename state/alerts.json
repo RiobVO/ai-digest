@@ -21,14 +21,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-20T00:18:16.866689+00:00",
-   "keys": [
-    "news.ycombinator.com/item?id=50968353",
-    "title:tell hn opus 5 5 refuses to work on any biology adjacent code"
-   ],
-   "strength": 9
-  },
-  {
    "at": "2026-12-20T01:18:28.968974+00:00",
    "keys": [
     "news.google.com/rss/articles/CBMifEFVX3lxTE9WUmUyNnZTMHE0aHd4aXJFZ2gwbmNCT0tBN3o5cUdKRTc5a0gtcDZ3NE1kSkxnNkZkbDBWTER0VE44dEFUSHRMYjhTOVZ5aHNmSGM2dlhDci1EaUFOcVh3c0hTTmxpcVZ2cjc5SUhsOUZTVy1DQ0Q5eF9xVlk?oc=5",
@@ -130,6 +122,16 @@
    "keys": [
     "paul.koeck.dev/writeups/gemini-chat-titles",
     "title:i got a live feed of everyone s gemini chat titles"
+   ],
+   "strength": 3
+  },
+  {
+   "at": "2026-12-21T01:18:18.815518+00:00",
+   "keys": [
+    "bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
+    "news.google.com/rss/articles/CBMif0FVX3lxTE9uME1NVURLazlDeTNjNk41NFFUeDhkUEs2MTNoZ2hraXF2S1EzTUV0LUM1RHF5R3haUG0wakU4YWFDRUpJbUt4dFA0aGRwbFFWTW02VWlIR1NCeEJRalNJUm1LNGtxSm5YSGtBNDh5dHI4d1FzQWpBMFl0TTZqamc?oc=5",
+    "news.google.com/rss/articles/CBMitgFBVV95cUxNaF9Id0F1cHVlTHIyZ1lGR2RxNFFQX0pXOVNBWXdmdzNsX1QteUNmSEdQdnpTajRheWZ6Smd6d3ppMEQ0V3BDRFFGelVENmFBcG4yQUtlNXByWjdOR2Y5QkxwN2JXUkpPdmVoNWxub1duWm9iZG4tRmFTSFF6RUU3MW5Bai1ZbXdlTWZnUkFUUDVlUmdDdTNRRmxLcEhUUWswd1dhMlZqc0d1eFhBclV4aHNmT1NlZw?oc=5",
+    "title:openai halts experimental ai after agents pursue their own goals"
    ],
    "strength": 3
   }
