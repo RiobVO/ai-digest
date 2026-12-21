@@ -145,12 +145,20 @@
    "strength": 7
   },
   {
-   "at": "2026-12-21T14:18:19.499053+00:00",
+   "at": "2026-12-21T16:18:18.262932+00:00",
+   "keys": [
+    "simmsreeve.com/blog/lucky",
+    "title:anthropic wants to end humanity s good fortunes"
+   ],
+   "strength": 3
+  },
+  {
+   "at": "2026-12-21T16:18:18.262932+00:00",
    "keys": [
     "openai.com/index/voyager",
     "title:introducing openai voyager"
    ],
-   "strength": 1
+   "strength": 3
   }
  ],
  "undated": {
