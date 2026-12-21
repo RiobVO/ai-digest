@@ -21,14 +21,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-20T04:18:15.199926+00:00",
-   "keys": [
-    "lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-    "title:don t pay claude api rates"
-   ],
-   "strength": 5
-  },
-  {
    "at": "2026-12-20T05:18:32.933870+00:00",
    "keys": [
     "news.google.com/rss/articles/CBMioAFBVV95cUxQREtkQTVQaWQzckxmQUZQVHVJVUluYzNldlBXZHBibDdEaWY2TmZncXlWMVhCZVdwakVBdFdaZVNCblkzWW5HZThSbDdNZDBnRVZqdkZDcVZUaWFzWnJPX041a0h1T2ZydkdjbWV1ZTE5QWdrd2lDdXZuRHlHZlQxeWtGUWt1R3VtQXBIWmNzMnpJa0V0MnpNbkFrbmU2bmJR0gG0AUFVX3lxTFBBQU5sNmdKYUhtaTZoQm1GMlFPaFdYMkxocEtaT2VyYjU5WWJGZ3dfNFd2b3hmVG5HRjFIc2kxMHZza1c1OGFjWUhMaEoydW5PVU4yT182ZEgyOWJXOTY0WnRZeXhUT2dMVmVYYlVERFY0X3VhczFQVDhWYUpZdDFjV25SS0VfNURtRmk3ZVJPbndpQkdoZ1lFRFhyaUg4eHBWMVpYQW5zc0dsNUtsUXdGR180OA?oc=5",
@@ -136,12 +128,12 @@
    "strength": 3
   },
   {
-   "at": "2026-12-21T03:18:12.735791+00:00",
+   "at": "2026-12-21T04:18:34.484783+00:00",
    "keys": [
     "title:goodbye anthropic",
     "verne.sh/goodbye-anthropic"
    ],
-   "strength": 3
+   "strength": 5
   }
  ],
  "undated": {
