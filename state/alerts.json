@@ -1,5 +1,15 @@
 {
- "sent": [],
+ "sent": [
+  {
+   "at": "2026-12-21T21:18:13.823043+00:00",
+   "day": "2026-12-22",
+   "title": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6: заметно умнее, цены прежние",
+   "keys": [
+    "anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "title:anthropic releases claude opus 5 6 and sonnet 5 6 calling them much more intelligent for coding analysis and design priced the same as their predecessors anthropic"
+   ]
+  }
+ ],
  "rejected": [
   {
    "at": "2026-12-20T21:18:19.087826+00:00",
@@ -156,6 +166,22 @@
     "title:pi roam"
    ],
    "strength": 4
+  },
+  {
+   "at": "2026-12-21T21:18:13.823043+00:00",
+   "keys": [
+    "nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+    "title:claude sabotaged latest strata release"
+   ],
+   "strength": 3
+  },
+  {
+   "at": "2026-12-21T21:18:13.823043+00:00",
+   "keys": [
+    "blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+    "title:70 of our most helpful tips and prompts of 2026"
+   ],
+   "strength": 1
   }
  ],
  "undated": {
