@@ -12,16 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-21T01:18:18.815518+00:00",
-   "keys": [
-    "bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
-    "news.google.com/rss/articles/CBMif0FVX3lxTE9uME1NVURLazlDeTNjNk41NFFUeDhkUEs2MTNoZ2hraXF2S1EzTUV0LUM1RHF5R3haUG0wakU4YWFDRUpJbUt4dFA0aGRwbFFWTW02VWlIR1NCeEJRalNJUm1LNGtxSm5YSGtBNDh5dHI4d1FzQWpBMFl0TTZqamc?oc=5",
-    "news.google.com/rss/articles/CBMitgFBVV95cUxNaF9Id0F1cHVlTHIyZ1lGR2RxNFFQX0pXOVNBWXdmdzNsX1QteUNmSEdQdnpTajRheWZ6Smd6d3ppMEQ0V3BDRFFGelVENmFBcG4yQUtlNXByWjdOR2Y5QkxwN2JXUkpPdmVoNWxub1duWm9iZG4tRmFTSFF6RUU3MW5Bai1ZbXdlTWZnUkFUUDVlUmdDdTNRRmxLcEhUUWswd1dhMlZqc0d1eFhBclV4aHNmT1NlZw?oc=5",
-    "title:openai halts experimental ai after agents pursue their own goals"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-21T02:18:17.148384+00:00",
    "keys": [
     "news.google.com/rss/articles/CBMi_gFBVV95cUxPZUx2aUxRb3Q2YzJBVjhhTVdjRXN5Sk51VkhKYWIzV05jVzgyYWVKR2pKeTNIS25RNmdNVE9aWWJaWEgyb05TY0EyTjF0UDdZV3pXTS1IYllBaFVNVU01aVE5b3B6UlNNdFNQUXhFdHNFV0FDZjRUM28zSUhfcVRNVlBSa1RLcDVyVU5xNkZfYUlBMXVPM3R5UFFNbXp3dzZXQ1VTN0JYRWRYRXNZZHdKQnRXS2ZuRFU1c3ltejNFT0l5cXNOXzFDREpHUGRXc3FaVEVEMVNhRVBjaG5QSEVRbWYzZk1LMlMyaFE1dzktS1p0VVNlRUJqZ0RITks4Zw?oc=5",
@@ -173,14 +163,6 @@
   {
    "at": "2026-12-22T00:18:13.974694+00:00",
    "keys": [
-    "jonat.li/writing/share-your-traces",
-    "title:don t cancel your subscriptions open source your traces"
-   ],
-   "strength": 4
-  },
-  {
-   "at": "2026-12-22T00:18:13.974694+00:00",
-   "keys": [
     "commontraces.org",
     "title:upload your agent logs to accelerate open source llm research"
    ],
@@ -195,12 +177,20 @@
    "strength": 1
   },
   {
-   "at": "2026-12-22T01:18:16.261076+00:00",
+   "at": "2026-12-22T02:18:12.584220+00:00",
    "keys": [
     "claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
     "title:opus 5 6 can t write a tokenizer"
    ],
-   "strength": 5
+   "strength": 8
+  },
+  {
+   "at": "2026-12-22T02:18:12.584220+00:00",
+   "keys": [
+    "jonat.li/writing/share-your-traces",
+    "title:don t cancel your subscriptions open source your traces"
+   ],
+   "strength": 6
   }
  ],
  "undated": {
