@@ -109,14 +109,6 @@
   {
    "at": "2026-12-22T19:18:41.351656+00:00",
    "keys": [
-    "mistral.ai/news/mistral-discovery",
-    "title:mistral announces mistral discovery an internal bell labs style research team of 12 focused on fundamental scientific problems physical simulations and more mistral blog"
-   ],
-   "strength": 7
-  },
-  {
-   "at": "2026-12-22T19:18:41.351656+00:00",
-   "keys": [
     "aurorasilicon.org",
     "title:linux on apple silicon m1 m6"
    ],
@@ -145,6 +137,22 @@
     "title:bringing real time security oversight to ai agents"
    ],
    "strength": 1
+  },
+  {
+   "at": "2026-12-22T20:18:18.339924+00:00",
+   "keys": [
+    "mistral.ai/news/mistral-discovery",
+    "title:mistral announces mistral discovery an internal bell labs style research team of 12 focused on fundamental scientific problems physical simulations and more mistral blog"
+   ],
+   "strength": 9
+  },
+  {
+   "at": "2026-12-22T20:18:18.339924+00:00",
+   "keys": [
+    "news.ycombinator.com/item?id=51010756",
+    "title:ask hn are you going to stop using claude at work"
+   ],
+   "strength": 3
   }
  ],
  "undated": {
