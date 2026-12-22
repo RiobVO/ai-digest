@@ -22,40 +22,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-21T05:18:15.854333+00:00",
-   "keys": [
-    "title:goodbye anthropic",
-    "verne.sh/goodbye-anthropic"
-   ],
-   "strength": 7
-  },
-  {
-   "at": "2026-12-21T05:18:15.854333+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMiiwFBVV95cUxPUG5FRzk4QTMtR1lteWxVV2I5bnVaWEZqdE9Za2t2WDdWVjN0Mk5kMlYybDFDUEZDa1lUVmpyQ0JBNjRXR2ctdlJxRVdfNVdJbWpTcjJkQU9vUzVsaVcta01oNHViS3BxMmgtV0hJUEViaVZaU29zVTNOR0JKN0RDM19wWHNPbS1nc3BR?oc=5",
-    "news.google.com/rss/articles/CBMiiwJBVV95cUxNRUlaRXo1U3loNDNaVEJIOXpMSmFxTDV6V29KdGdrMzVQYjYxeEc5cnNCY2NlZ3VHRUZrLUFOYmJFSWR2OWQwSU9fUXNHS0U1cTduWkxvSlVaa2h2blZtY3BHOFBVb0VEWnBRY1NtWWx3QzkzMXdlQUZWRHNEZ2dfYkQ5VW12Z2xHZTFDOV9lN0g3RXd6d0dMeTVOZDV6ZFhGcE9MUUFBd19UOVhJMjRxdTNHSmVRSV9iTU1YU0xYUjFlMWVOTFFRY1lISUtCMW1RVkE0Tld3eGhaeW5QMWFxdUFFcktna0FYUndWTmVRNWtfLTVZT2tKYzVQT0pkdENpaFFDa2s1YnNRam8?oc=5",
-    "news.google.com/rss/articles/CBMijAJBVV95cUxOa0Zsc2ZMVUpJNzVJR0lwYTZvWS14OWF4NTVKVjhrWVphRm81NXRNYWZsRHBYWFZGR0RtZ2h1NWRVdGx2YTlydHlEcElUWkFHeXBfUnVNRkRmMWlXX2JOcFJUOURRQlNnOUptM3FqWjJ5eTZzSVZtcG9ta09aS3h4akJjV2VzSUR2NEpuUVkxdVlpalY3TlBLYmVPQWF2c2gtOUhKdXRiWnVEMUZPOFZwREtzYndYNDNfcWJrZ3lkTDloSHE3eGJSYTFMMnpCUkdvdmZyM1p6aHlyZjdERE9ISUp0Q2ttZ3hFMkxpcERjaW9MWGw3UV9mYmZpNC1GMWlGRHA4T2l4Y09oTDND?oc=5",
-    "title:openai says it cut off an experimental ai model that prioritized self selected goals"
-   ],
-   "strength": 3
-  },
-  {
-   "at": "2026-12-21T05:18:15.854333+00:00",
-   "keys": [
-    "title:anthropic s developer backlash has officially broken a github record",
-    "twitter.com/hanoverr56/status/2134663585133412667"
-   ],
-   "strength": 3
-  },
-  {
-   "at": "2026-12-21T05:18:15.854333+00:00",
-   "keys": [
-    "danclark.org/blog/anthropic-verified-ai-guardrails",
-    "title:anthropic s endgame ai guardrails enforced by law verified by cryptography"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-21T06:18:15.744626+00:00",
    "keys": [
     "cnbc.com/2026/12/20/anthropic-ai-claude.html",
