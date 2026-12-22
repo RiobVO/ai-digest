@@ -164,12 +164,48 @@
     "title:70 of our most helpful tips and prompts of 2026"
    ],
    "strength": 1
+  },
+  {
+   "at": "2026-12-22T00:18:13.974694+00:00",
+   "keys": [
+    "news.google.com/rss/articles/CBMimwFBVV95cUxPM0lYX2RaRHpVRzhQOGs4TjlnZnEtUjRHd0MzT3p0UG5INjZyUDl5cXVkSG9ONFpjNXI5SzJMelM5Zm5xTTdlYVhlT0RFWWl4dDJlMkZKcWt1WUxVX2pSV3hXSE5Dd0VibGtta3FyR3c2ejI5MjFoRXBkbkFiWkRHUHNsaWRMcURvTXMyNjNwTktLUGh6VFg0YlJjQQ?oc=5",
+    "news.google.com/rss/articles/CBMimwFBVV95cUxQemxiMEV6SjVJTWZZdHJrMEZrVVBoQ1FhTm82Q25TaUN3NjFnOWJGR21pdGFYeTNTQ1pGUTdLU25EaEVBQy1oZVFXV0NlR1RZclViSThfMUhHbzB0eXRENVEzV2hCY0M4RWxPSlVFcGVoQjNuTDYxcVpTVUFDVXB2MjhWN0tSd3lFXzF0NEoyNHhMeWY4QnZXMFA0aw?oc=5",
+    "news.google.com/rss/articles/CBMinwFBVV95cUxQZVVWcDJrMkhqcUlrVTd2MDhoV2ZuLXlfTzVfMXpqQ1VJaEt2M21mV3pUMnc5QmpTQ1lqYzNEbFJEdTUtTDVDQUwwT1N3ZEM2MWNmV1lkWmtIS2h5cml6eDhHbi15cHdmT09LUEU4TnVROHlidUJiUWVBeG56Q0FOMUtZNUVkSFV3a29MbzNjTlgtaFRINmNkMjhLWEFFam8?oc=5",
+    "news.google.com/rss/articles/CBMiogFBVV95cUxPOU1uZUV3VVlic0FoZjlNNDhXWFFFdkpVUmJTOGxuZ0gxSEJjQ2ZoSzI1RU9KYWpxVV9QYTRiTXRBaGNKT1ZXYl9keHV4WUVCTHpjLXhxeTJDbkhFUVNveTdpZkdOWU5zNlpOYS01a0tSMzNqNDNtMVF3Y211QmpWOEc3aUUzTEdzOWtERGQ3N2tRUzVNelJZNUE1LW9kZ1pMZHc?oc=5",
+    "news.google.com/rss/articles/CBMiowFBVV95cUxQNEVzYTdrTGVJMFV4czg5akxFeHVRbzk2bi13VVdrY1ROdXFfS091QnA4enRUcW0yRlRCMTd1UmlhN1k0VGNNaWl2LUJuNjZVTXpFMGtWTEFOWG9NWWJUUUZCUlM2UEZ5dzZmRDR3YW1TQTNtSXdVZXIwLVB2ZTZGZFVXSXVHcExULVlnR1QzbXhDSzNVQkM1VjRyYWx1Sm56LW40?oc=5",
+    "news.google.com/rss/articles/CBMiqAFBVV95cUxOQ2NfX2ZrYWxMWjdBYTFueHItR0Q4VUg3WmJYRUhOQTRjUHR0Mk9MNzgzOG5DeHhWWFI5ZnpEODhQWlM1UUllSzUzb1dTNldMaUx4VEUzWFA0cmd4R2NSVE9aQ3ZXNWlucmdzZHNsUmg2aHpxd2ZTUm1mbHVHcmZOQlJ1VHRvRUYxcTJPS3Y0a0FlTTFRczVzZDJPRnVjN05oMmFmMGV2OHE?oc=5",
+    "title:cybersecurity expert discusses warnings about threats from ai"
+   ],
+   "strength": 6
+  },
+  {
+   "at": "2026-12-22T00:18:13.974694+00:00",
+   "keys": [
+    "jonat.li/writing/share-your-traces",
+    "title:don t cancel your subscriptions open source your traces"
+   ],
+   "strength": 4
+  },
+  {
+   "at": "2026-12-22T00:18:13.974694+00:00",
+   "keys": [
+    "commontraces.org",
+    "title:upload your agent logs to accelerate open source llm research"
+   ],
+   "strength": 3
+  },
+  {
+   "at": "2026-12-22T00:18:13.974694+00:00",
+   "keys": [
+    "anthropic.com/news/piloting-a-speed-limit",
+    "title:what we learned from holding a new frontier model back from capabilities research for 14 days"
+   ],
+   "strength": 1
   }
  ],
  "undated": {
   "https://www.anthropic.com/news/an-update-on-independent-evaluators": "2026-10-16T05:13:46.112322+00:00",
   "https://www.anthropic.com/news/2026-us-midterms": "2026-10-16T05:13:46.112322+00:00",
-  "https://www.anthropic.com/news/singapore-office-opening": "2026-10-16T05:13:46.112322+00:00",
   "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/": "2026-10-16T05:13:46.112322+00:00",
   "https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/": "2026-10-16T05:13:46.112322+00:00",
   "https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/": "2026-10-16T05:13:46.112322+00:00",
@@ -201,7 +237,8 @@
   "https://www.anthropic.com/news/policy-principles-embedded-evaluators": "2026-12-15T22:18:17.575898+00:00",
   "https://www.anthropic.com/news/model-hardware-standard-arm": "2026-12-16T16:18:10.173098+00:00",
   "https://www.anthropic.com/news/expanding-safeguards-ai-research": "2026-12-19T02:18:15.967364+00:00",
-  "https://www.anthropic.com/news/updating-claudes-constitution": "2026-12-21T18:18:33.637018+00:00"
+  "https://www.anthropic.com/news/updating-claudes-constitution": "2026-12-21T18:18:33.637018+00:00",
+  "https://www.anthropic.com/news/piloting-a-speed-limit": "2026-12-22T00:18:13.974694+00:00"
  },
  "primed": true
 }
