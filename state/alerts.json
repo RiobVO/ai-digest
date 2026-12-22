@@ -12,14 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-21T00:18:16.742944+00:00",
-   "keys": [
-    "paul.koeck.dev/writeups/gemini-chat-titles",
-    "title:i got a live feed of everyone s gemini chat titles"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-21T01:18:18.815518+00:00",
    "keys": [
     "bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
@@ -201,6 +193,14 @@
     "title:what we learned from holding a new frontier model back from capabilities research for 14 days"
    ],
    "strength": 1
+  },
+  {
+   "at": "2026-12-22T01:18:16.261076+00:00",
+   "keys": [
+    "claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+    "title:opus 5 6 can t write a tokenizer"
+   ],
+   "strength": 5
   }
  ],
  "undated": {
