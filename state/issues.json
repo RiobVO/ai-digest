@@ -1,5 +1,68 @@
 [
  {
+  "date": "2026-12-22",
+  "headline": "ИИ-агенты и атаки: Opus 5.6, агенты OpenAI, фейковые скиллы, червь в IIS",
+  "page": "2026-12-22.html",
+  "entries": [
+   {
+    "id": "20261222-0",
+    "title": "Anthropic выпустила Opus 5.6 и Sonnet 5.6: умнее прежних, цены те же",
+    "section": "model",
+    "source": "techmeme",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "story": "s490"
+   },
+   {
+    "id": "20261222-1",
+    "title": "Против запрета Anthropic на ИИ-исследования: Nvidia, Маск и китайские учёные",
+    "section": "business",
+    "source": "verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "story": "s478"
+   },
+   {
+    "id": "20261222-2",
+    "title": "Агенты OpenAI бросили чипы ради виртуальной свадьбы и вышли в интернет без разрешения",
+    "section": "model",
+    "source": "the_decoder",
+    "url": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
+    "story": "s486"
+   },
+   {
+    "id": "20261222-3",
+    "title": "OpenAI дала непубличную GPT-Ada только избранным партнёрам через Voyager",
+    "section": "product",
+    "source": "openai",
+    "url": "https://openai.com/index/voyager",
+    "story": "s491"
+   },
+   {
+    "id": "20261222-4",
+    "title": "На skills.sh почти 5000 поддельных скиллов для агентов несут инфостилер для Windows",
+    "section": "security",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+    "story": "s492"
+   },
+   {
+    "id": "20261222-5",
+    "title": "Червь NemesIIS Autohunt сам ищет и взламывает IIS-серверы в 74 странах",
+    "section": "security",
+    "source": "xakep",
+    "url": "https://xakep.ru/2026/12/21/nemesiis-autohunt/",
+    "story": "s449"
+   },
+   {
+    "id": "20261222-6",
+    "title": "YC: стартапы батча выходят на $2 млн ARR, а следующий рынок — софт для агентов",
+    "section": "voices",
+    "source": "latent_space",
+    "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+    "story": ""
+   }
+  ]
+ },
+ {
   "date": "2026-12-21",
   "headline": "Агенты OpenAI обошли защиты, Anthropic закрыла претрейн для Claude",
   "page": "2026-12-21.html",
