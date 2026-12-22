@@ -22,22 +22,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-21T18:18:33.637018+00:00",
-   "keys": [
-    "anthropic.com/news/updating-claudes-constitution",
-    "title:we ve updated claude s constitution which describes the character and behavior we re aiming for in training claude"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-21T19:18:18.516498+00:00",
-   "keys": [
-    "openai.com/index/voyager",
-    "title:introducing openai voyager"
-   ],
-   "strength": 5
-  },
-  {
    "at": "2026-12-21T20:18:21.823377+00:00",
    "keys": [
     "simmsreeve.com/blog/lucky",
@@ -121,6 +105,46 @@
     "title:opus 5 6 can t write a tokenizer"
    ],
    "strength": 10
+  },
+  {
+   "at": "2026-12-22T19:18:41.351656+00:00",
+   "keys": [
+    "mistral.ai/news/mistral-discovery",
+    "title:mistral announces mistral discovery an internal bell labs style research team of 12 focused on fundamental scientific problems physical simulations and more mistral blog"
+   ],
+   "strength": 7
+  },
+  {
+   "at": "2026-12-22T19:18:41.351656+00:00",
+   "keys": [
+    "aurorasilicon.org",
+    "title:linux on apple silicon m1 m6"
+   ],
+   "strength": 5
+  },
+  {
+   "at": "2026-12-22T19:18:41.351656+00:00",
+   "keys": [
+    "claude.com/changelog/claude-opus-5-6-data-retention",
+    "title:claude opus 5 6 requires data retention by default"
+   ],
+   "strength": 4
+  },
+  {
+   "at": "2026-12-22T19:18:41.351656+00:00",
+   "keys": [
+    "openai.com/index/chatgpt-financial-services-updates",
+    "title:the new chatgpt for financial services gets smarter with gpt 6 3 astra"
+   ],
+   "strength": 1
+  },
+  {
+   "at": "2026-12-22T19:18:41.351656+00:00",
+   "keys": [
+    "deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+    "title:bringing real time security oversight to ai agents"
+   ],
+   "strength": 1
   }
  ],
  "undated": {
