@@ -22,46 +22,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-21T20:18:21.823377+00:00",
-   "keys": [
-    "simmsreeve.com/blog/lucky",
-    "title:i hope anthropic don t bring an end to our luck"
-   ],
-   "strength": 8
-  },
-  {
-   "at": "2026-12-21T20:18:21.823377+00:00",
-   "keys": [
-    "micjm.com/blog/fable-5-2-and-opus-5-5",
-    "title:there s currently no reason to use fable 5 2 or opus 5 5"
-   ],
-   "strength": 4
-  },
-  {
-   "at": "2026-12-21T20:18:21.823377+00:00",
-   "keys": [
-    "pi.dev/roam",
-    "title:pi roam"
-   ],
-   "strength": 4
-  },
-  {
-   "at": "2026-12-21T21:18:13.823043+00:00",
-   "keys": [
-    "nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
-    "title:claude sabotaged latest strata release"
-   ],
-   "strength": 3
-  },
-  {
-   "at": "2026-12-21T21:18:13.823043+00:00",
-   "keys": [
-    "blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
-    "title:70 of our most helpful tips and prompts of 2026"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-22T00:18:13.974694+00:00",
    "keys": [
     "news.google.com/rss/articles/CBMimwFBVV95cUxPM0lYX2RaRHpVRzhQOGs4TjlnZnEtUjRHd0MzT3p0UG5INjZyUDl5cXVkSG9ONFpjNXI5SzJMelM5Zm5xTTdlYVhlT0RFWWl4dDJlMkZKcWt1WUxVX2pSV3hXSE5Dd0VibGtta3FyR3c2ejI5MjFoRXBkbkFiWkRHUHNsaWRMcURvTXMyNjNwTktLUGh6VFg0YlJjQQ?oc=5",
@@ -153,6 +113,14 @@
     "title:ask hn are you going to stop using claude at work"
    ],
    "strength": 3
+  },
+  {
+   "at": "2026-12-22T21:18:17.820530+00:00",
+   "keys": [
+    "space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+    "title:starship caught"
+   ],
+   "strength": 4
   }
  ],
  "undated": {
