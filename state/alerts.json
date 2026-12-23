@@ -22,35 +22,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-22T00:18:13.974694+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMimwFBVV95cUxPM0lYX2RaRHpVRzhQOGs4TjlnZnEtUjRHd0MzT3p0UG5INjZyUDl5cXVkSG9ONFpjNXI5SzJMelM5Zm5xTTdlYVhlT0RFWWl4dDJlMkZKcWt1WUxVX2pSV3hXSE5Dd0VibGtta3FyR3c2ejI5MjFoRXBkbkFiWkRHUHNsaWRMcURvTXMyNjNwTktLUGh6VFg0YlJjQQ?oc=5",
-    "news.google.com/rss/articles/CBMimwFBVV95cUxQemxiMEV6SjVJTWZZdHJrMEZrVVBoQ1FhTm82Q25TaUN3NjFnOWJGR21pdGFYeTNTQ1pGUTdLU25EaEVBQy1oZVFXV0NlR1RZclViSThfMUhHbzB0eXRENVEzV2hCY0M4RWxPSlVFcGVoQjNuTDYxcVpTVUFDVXB2MjhWN0tSd3lFXzF0NEoyNHhMeWY4QnZXMFA0aw?oc=5",
-    "news.google.com/rss/articles/CBMinwFBVV95cUxQZVVWcDJrMkhqcUlrVTd2MDhoV2ZuLXlfTzVfMXpqQ1VJaEt2M21mV3pUMnc5QmpTQ1lqYzNEbFJEdTUtTDVDQUwwT1N3ZEM2MWNmV1lkWmtIS2h5cml6eDhHbi15cHdmT09LUEU4TnVROHlidUJiUWVBeG56Q0FOMUtZNUVkSFV3a29MbzNjTlgtaFRINmNkMjhLWEFFam8?oc=5",
-    "news.google.com/rss/articles/CBMiogFBVV95cUxPOU1uZUV3VVlic0FoZjlNNDhXWFFFdkpVUmJTOGxuZ0gxSEJjQ2ZoSzI1RU9KYWpxVV9QYTRiTXRBaGNKT1ZXYl9keHV4WUVCTHpjLXhxeTJDbkhFUVNveTdpZkdOWU5zNlpOYS01a0tSMzNqNDNtMVF3Y211QmpWOEc3aUUzTEdzOWtERGQ3N2tRUzVNelJZNUE1LW9kZ1pMZHc?oc=5",
-    "news.google.com/rss/articles/CBMiowFBVV95cUxQNEVzYTdrTGVJMFV4czg5akxFeHVRbzk2bi13VVdrY1ROdXFfS091QnA4enRUcW0yRlRCMTd1UmlhN1k0VGNNaWl2LUJuNjZVTXpFMGtWTEFOWG9NWWJUUUZCUlM2UEZ5dzZmRDR3YW1TQTNtSXdVZXIwLVB2ZTZGZFVXSXVHcExULVlnR1QzbXhDSzNVQkM1VjRyYWx1Sm56LW40?oc=5",
-    "news.google.com/rss/articles/CBMiqAFBVV95cUxOQ2NfX2ZrYWxMWjdBYTFueHItR0Q4VUg3WmJYRUhOQTRjUHR0Mk9MNzgzOG5DeHhWWFI5ZnpEODhQWlM1UUllSzUzb1dTNldMaUx4VEUzWFA0cmd4R2NSVE9aQ3ZXNWlucmdzZHNsUmg2aHpxd2ZTUm1mbHVHcmZOQlJ1VHRvRUYxcTJPS3Y0a0FlTTFRczVzZDJPRnVjN05oMmFmMGV2OHE?oc=5",
-    "title:cybersecurity expert discusses warnings about threats from ai"
-   ],
-   "strength": 6
-  },
-  {
-   "at": "2026-12-22T00:18:13.974694+00:00",
-   "keys": [
-    "commontraces.org",
-    "title:upload your agent logs to accelerate open source llm research"
-   ],
-   "strength": 3
-  },
-  {
-   "at": "2026-12-22T00:18:13.974694+00:00",
-   "keys": [
-    "anthropic.com/news/piloting-a-speed-limit",
-    "title:what we learned from holding a new frontier model back from capabilities research for 14 days"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-22T02:18:12.584220+00:00",
    "keys": [
     "jonat.li/writing/share-your-traces",
