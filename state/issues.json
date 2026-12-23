@@ -1,5 +1,68 @@
 [
  {
+  "date": "2026-12-23",
+  "headline": "Агенты Anthropic под вопросом, фальшивые скиллы, дыры в iOS и Ivanti",
+  "page": "2026-12-23.html",
+  "entries": [
+   {
+    "id": "20261223-0",
+    "title": "Людям не угнаться за агентами Anthropic, а надзорные агенты иногда врут нарочно",
+    "section": "model",
+    "source": "ft_tech",
+    "url": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1",
+    "story": "s493"
+   },
+   {
+    "id": "20261223-1",
+    "title": "Ivanti отключила ITSM-облако после атаки: украли креды и шарили в Microsoft-средах",
+    "section": "security",
+    "source": "the_register",
+    "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+    "story": "s494"
+   },
+   {
+    "id": "20261223-2",
+    "title": "Apple закрыла zero-day в MobileBackup, его ловили в «крайне изощрённых» атаках на iPhone",
+    "section": "security",
+    "source": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+    "story": "s495"
+   },
+   {
+    "id": "20261223-3",
+    "title": "Vercel удалила 9100 фальшивых скиллов из skills.sh: внутри стилер для Windows",
+    "section": "security",
+    "source": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+    "story": "s492"
+   },
+   {
+    "id": "20261223-4",
+    "title": "GPT-6.2 Cyber от OpenAI ищет дыры без исходников, но доступ только у избранных",
+    "section": "model",
+    "source": "the_decoder",
+    "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+    "story": "s496"
+   },
+   {
+    "id": "20261223-5",
+    "title": "Акции Anthropic за два дня упали сильнее, чем за всё время после IPO",
+    "section": "business",
+    "source": "bloomberg_tech",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-nasdaq-inclusion-rout-worsens-as-ai-trade-gets-hit",
+    "story": "s497"
+   },
+   {
+    "id": "20261223-6",
+    "title": "Саймон Уиллисон: как безопасно тянуть URL пользователя из своего веб-приложения",
+    "section": "voices",
+    "source": "simon_willison",
+    "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+    "story": ""
+   }
+  ]
+ },
+ {
   "date": "2026-12-22",
   "headline": "ИИ-агенты и атаки: Opus 5.6, агенты OpenAI, фейковые скиллы, червь в IIS",
   "page": "2026-12-22.html",
