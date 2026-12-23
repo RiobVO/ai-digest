@@ -22,14 +22,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-22T23:18:11.989439+00:00",
-   "keys": [
-    "claude.com/changelog/claude-opus-5-6-data-retention",
-    "title:claude opus 5 6 requires data retention by default"
-   ],
-   "strength": 6
-  },
-  {
    "at": "2026-12-23T00:18:12.715037+00:00",
    "keys": [
     "space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
@@ -92,6 +84,14 @@
     "title:shellvetica"
    ],
    "strength": 7
+  },
+  {
+   "at": "2026-12-23T23:18:17.679354+00:00",
+   "keys": [
+    "news.google.com/rss/articles/CBMi6wFBVV95cUxQX1dGSDVHaHRWYlFMM3dBdHFlWUc0NGpxZW1haXlEWlpKWjFCemdCM0doeEd6WDJlck1oLWxXaWNBdnBBTnZFTzRibHhyZDg5eUdlcFRHVDBwN21KYl9Ec1VWRXI2dDhabm1tWlJ3M0tLWmZqcTFjMnhqZ2ZKWjJkRDBXSy1nX1NzVUdkRzFFSXhxTVhzSEJiTm5wa1ZlRVhacmd1Z2FScDlSZ1YyRjFUYUtyU3p6YXdDeFNJU09xT2x5UHQyRjdMYktRc1lDc3lwNS0tanJKaEZBTGZzVFZTNDZaTFlRMFNlZkFF?oc=5",
+    "title:crowdstrike falcon guardian securing ai agents at runtime video tech hub"
+   ],
+   "strength": 1
   }
  ],
  "undated": {
