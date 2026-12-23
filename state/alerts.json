@@ -22,30 +22,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-22T19:18:41.351656+00:00",
-   "keys": [
-    "aurorasilicon.org",
-    "title:linux on apple silicon m1 m6"
-   ],
-   "strength": 5
-  },
-  {
-   "at": "2026-12-22T19:18:41.351656+00:00",
-   "keys": [
-    "openai.com/index/chatgpt-financial-services-updates",
-    "title:the new chatgpt for financial services gets smarter with gpt 6 3 astra"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-22T19:18:41.351656+00:00",
-   "keys": [
-    "deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-    "title:bringing real time security oversight to ai agents"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-22T20:18:18.339924+00:00",
    "keys": [
     "mistral.ai/news/mistral-discovery",
@@ -124,6 +100,14 @@
     "title:undocumented hacker news features"
    ],
    "strength": 8
+  },
+  {
+   "at": "2026-12-23T20:18:16.054373+00:00",
+   "keys": [
+    "eieio.games/shellvetica",
+    "title:shellvetica"
+   ],
+   "strength": 5
   }
  ],
  "undated": {
