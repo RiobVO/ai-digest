@@ -22,22 +22,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-22T20:18:18.339924+00:00",
-   "keys": [
-    "mistral.ai/news/mistral-discovery",
-    "title:mistral announces mistral discovery an internal bell labs style research team of 12 focused on fundamental scientific problems physical simulations and more mistral blog"
-   ],
-   "strength": 9
-  },
-  {
-   "at": "2026-12-22T20:18:18.339924+00:00",
-   "keys": [
-    "news.ycombinator.com/item?id=51010756",
-    "title:ask hn are you going to stop using claude at work"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-22T23:18:11.989439+00:00",
    "keys": [
     "claude.com/changelog/claude-opus-5-6-data-retention",
