@@ -22,14 +22,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-23T06:18:18.085918+00:00",
-   "keys": [
-    "news.ycombinator.com/item?id=51016411",
-    "title:cloudflare s responsible ai page stops saying they don t train llms on your data"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-23T13:18:18.003756+00:00",
    "keys": [
     "news.ycombinator.com/item?id=51019938",
