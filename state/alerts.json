@@ -92,18 +92,26 @@
   {
    "at": "2026-12-24T14:18:38.675795+00:00",
    "keys": [
-    "thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-    "title:judge bans meta glasses effective immediately in the netherlands"
-   ],
-   "strength": 5
-  },
-  {
-   "at": "2026-12-24T14:18:38.675795+00:00",
-   "keys": [
     "title:jensen huang says nvidia will now be a frontier ai model company",
     "vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
    ],
    "strength": 3
+  },
+  {
+   "at": "2026-12-24T15:18:16.676228+00:00",
+   "keys": [
+    "title:meta glasses banned in the netherlands",
+    "uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3ARBAMS%3A2026%3A12602"
+   ],
+   "strength": 4
+  },
+  {
+   "at": "2026-12-24T15:18:16.676228+00:00",
+   "keys": [
+    "thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+    "title:judge bans meta glasses effective immediately in the netherlands"
+   ],
+   "strength": 7
   }
  ],
  "undated": {
