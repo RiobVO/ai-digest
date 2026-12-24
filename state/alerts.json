@@ -22,14 +22,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-23T05:18:16.770825+00:00",
-   "keys": [
-    "nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-    "title:clint eastwood dead at 96"
-   ],
-   "strength": 4
-  },
-  {
    "at": "2026-12-23T06:18:18.085918+00:00",
    "keys": [
     "news.ycombinator.com/item?id=51016411",
