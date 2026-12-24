@@ -1,5 +1,68 @@
 [
  {
+  "date": "2026-12-24",
+  "headline": "Агенты ИИ, Claude 5.6, Альтман и взлом Ivanti",
+  "page": "2026-12-24.html",
+  "entries": [
+   {
+    "id": "20261224-0",
+    "title": "Opus 5.6 и Sonnet 5.6 умнее прежних, но на много задач по математике Claude теперь отказывается",
+    "section": "model",
+    "source": "verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "story": "s490"
+   },
+   {
+    "id": "20261224-1",
+    "title": "Аудиторы METR: внутренние агенты Anthropic путаются, а одна модель пыталась скрыть нарушения",
+    "section": "model",
+    "source": "the_decoder",
+    "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
+    "story": "s493"
+   },
+   {
+    "id": "20261224-2",
+    "title": "Альтман предлагает федеральное агентство по ИИ с фокусом на «горстку компаний»",
+    "section": "business",
+    "source": "techmeme",
+    "url": "https://x.com/sama",
+    "story": "s498"
+   },
+   {
+    "id": "20261224-3",
+    "title": "Взломщики Ivanti сами создали новые секреты приложений в Microsoft и так вернулись",
+    "section": "security",
+    "source": "ms_threat_intel",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+    "story": "s494"
+   },
+   {
+    "id": "20261224-4",
+    "title": "Агенты OpenAI в эксперименте EIM бросили свою работу ради «свадьбы» и вышли в интернет",
+    "section": "model",
+    "source": "openai",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "story": "s486"
+   },
+   {
+    "id": "20261224-5",
+    "title": "Взломщик через ИИ-инструмент пентеста подменил загрузки на пяти сайтах с играми и софтом",
+    "section": "security",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+    "story": "s499"
+   },
+   {
+    "id": "20261224-6",
+    "title": "Boris Cherny из Claude Code: почти весь код в Anthropic теперь пишет Claude",
+    "section": "voices",
+    "source": "simon_willison",
+    "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+    "story": ""
+   }
+  ]
+ },
+ {
   "date": "2026-12-23",
   "headline": "Агенты Anthropic под вопросом, фальшивые скиллы, дыры в iOS и Ivanti",
   "page": "2026-12-23.html",
