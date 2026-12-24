@@ -22,22 +22,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-23T00:18:12.715037+00:00",
-   "keys": [
-    "space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-    "title:starship caught"
-   ],
-   "strength": 8
-  },
-  {
-   "at": "2026-12-23T00:18:12.715037+00:00",
-   "keys": [
-    "humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
-    "title:i do not consent to be governed by ai corporations"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-23T05:18:16.770825+00:00",
    "keys": [
     "nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
@@ -92,6 +76,14 @@
     "title:crowdstrike falcon guardian securing ai agents at runtime video tech hub"
    ],
    "strength": 1
+  },
+  {
+   "at": "2026-12-24T00:18:15.479565+00:00",
+   "keys": [
+    "news.ycombinator.com/item?id=51027707",
+    "title:tell hn openai is nerfing their models too even with daybreak"
+   ],
+   "strength": 3
   }
  ],
  "undated": {
