@@ -31,22 +31,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-23T19:18:15.470212+00:00",
-   "keys": [
-    "notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-    "title:claude 5 6 kills guaranteed json outputs and bills you when it fails"
-   ],
-   "strength": 5
-  },
-  {
-   "at": "2026-12-23T19:18:15.470212+00:00",
-   "keys": [
-    "github.com/minimaxir/hacker-news-undocumented",
-    "title:undocumented hacker news features"
-   ],
-   "strength": 8
-  },
-  {
    "at": "2026-12-23T22:18:17.370390+00:00",
    "keys": [
     "eieio.games/shellvetica",
