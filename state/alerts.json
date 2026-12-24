@@ -18,6 +18,15 @@
     "thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
     "title:microsoft links ivanti credential abuse to suspected ai assisted storm 3429 campaign"
    ]
+  },
+  {
+   "at": "2026-12-24T16:18:14.529124+00:00",
+   "day": "2026-12-24",
+   "title": "Суд в Нидерландах запретил очки Meta с немедленным вступлением в силу",
+   "keys": [
+    "thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+    "title:judge bans meta glasses effective immediately in the netherlands"
+   ]
   }
  ],
  "rejected": [
@@ -90,14 +99,6 @@
    "strength": 3
   },
   {
-   "at": "2026-12-24T14:18:38.675795+00:00",
-   "keys": [
-    "title:jensen huang says nvidia will now be a frontier ai model company",
-    "vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-24T15:18:16.676228+00:00",
    "keys": [
     "title:meta glasses banned in the netherlands",
@@ -112,6 +113,14 @@
     "title:judge bans meta glasses effective immediately in the netherlands"
    ],
    "strength": 7
+  },
+  {
+   "at": "2026-12-24T16:18:14.529124+00:00",
+   "keys": [
+    "title:jensen huang says nvidia will now be a frontier ai model company",
+    "vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+   ],
+   "strength": 6
   }
  ],
  "undated": {
