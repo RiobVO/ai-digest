@@ -1,15 +1,6 @@
 {
  "sent": [
   {
-   "at": "2026-12-21T21:18:13.823043+00:00",
-   "day": "2026-12-22",
-   "title": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6: заметно умнее, цены прежние",
-   "keys": [
-    "anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-    "title:anthropic releases claude opus 5 6 and sonnet 5 6 calling them much more intelligent for coding analysis and design priced the same as their predecessors anthropic"
-   ]
-  },
-  {
    "at": "2026-12-22T03:18:17.568948+00:00",
    "day": "2026-12-22",
    "title": "Атака на учётки приложений Ivanti в Entra ID: Microsoft раскрыла кампанию Storm-3429",
@@ -30,14 +21,6 @@
   }
  ],
  "rejected": [
-  {
-   "at": "2026-12-23T22:18:17.370390+00:00",
-   "keys": [
-    "eieio.games/shellvetica",
-    "title:shellvetica"
-   ],
-   "strength": 7
-  },
   {
    "at": "2026-12-23T23:18:17.679354+00:00",
    "keys": [
@@ -139,6 +122,14 @@
     "news.google.com/rss/articles/CBMirgFBVV95cUxQM19FcnJGWEM5TDNXaDZxOFJsQjh4aWJxeXFoRm9oNGdxSVNfanlJNTZqTUl4T21JV04yaGg1NjdXMmJOVVQzZFh6MHRPNG9zRi1ZQnVVTkwzcU1LWVFTNmRObjViZ212eVZxNWVVMnNwMlgwR3pTLTdXRkIxT2E5MkNkdWxPcFBmV1lGckhZSWxtZHJGVXQxZG1zYjVjTHF3dC1RdUo2UzZlZVR1YVE?oc=5",
     "news.google.com/rss/articles/CBMivwFBVV95cUxQTkpObXhtcDZqVGdiQ2NBcnc2ckZidk5PUHBkNG5IY0otRnNOZ2RQYkMtMEN0TDB5LWR1WEUza2pZMVJPOU9GYnZXc28xNUltaFpYbHpjMzVTWGEtSXAxSXhKVF9FNDZpZVAtSHdJYnJGY0Qta3lWSnpuTl9ib2VNdi1JTUZJNlpHbkFRTUN5VXlTRnotLV96SEdrc1hQMEkwaFBLWXMtSTgyVUFwUUpxaXBZZFhkUF9XUTJWQVpsMA?oc=5",
     "title:taiwan semiconductor manufacturing tsmc just posted another monster month of sales here s what it says about 2027"
+   ],
+   "strength": 3
+  },
+  {
+   "at": "2026-12-24T22:18:26.298281+00:00",
+   "keys": [
+    "github.com/openai/codex/issues/70477",
+    "title:openai codex now refuses to compose original music via midi notation and code"
    ],
    "strength": 3
   }
