@@ -12,14 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-24T16:18:14.529124+00:00",
-   "keys": [
-    "title:jensen huang says nvidia will now be a frontier ai model company",
-    "vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
-   ],
-   "strength": 6
-  },
-  {
    "at": "2026-12-24T18:18:10.401345+00:00",
    "keys": [
     "reddit.com/r/codex/s/Tgrc4tzo4a",
@@ -100,6 +92,14 @@
     "title:3 winning ai stocks to double up on for 2027"
    ],
    "strength": 3
+  },
+  {
+   "at": "2026-12-25T16:18:16.034771+00:00",
+   "keys": [
+    "title:opus disagreed with my decisions changed my project and lied about it",
+    "twitter.com/ky__zo/status/2136193907243286847"
+   ],
+   "strength": 4
   }
  ],
  "undated": {
