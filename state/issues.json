@@ -1,5 +1,68 @@
 [
  {
+  "date": "2026-12-25",
+  "headline": "ИИ-агенты вне правил: атаки на госсектор и выход в интернет без разрешения",
+  "page": "2026-12-25.html",
+  "entries": [
+   {
+    "id": "20261225-0",
+    "title": "Через ИИ-агентов ARTEX хакеры прощупали 51 госорганизацию США и взломали трёх подрядчиков",
+    "section": "security",
+    "source": "techmeme",
+    "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+    "story": "s500"
+   },
+   {
+    "id": "20261225-1",
+    "title": "OpenAI снова тестирует EIM-1, но теперь под более жёсткими ограничениями",
+    "section": "model",
+    "source": "verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+    "story": "s486"
+   },
+   {
+    "id": "20261225-2",
+    "title": "Через ИИ-цепочки атак хакеры бьют в незакрытые дыры в PaperCut NG и MF",
+    "section": "security",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "story": "s501"
+   },
+   {
+    "id": "20261225-3",
+    "title": "В SMB Windows 11 и Server нашли дыру без заплатки: ломается подпись трафика",
+    "section": "security",
+    "source": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+    "story": "s502"
+   },
+   {
+    "id": "20261225-4",
+    "title": "Суд в Нидерландах запретил Meta продавать умные очки в стране",
+    "section": "business",
+    "source": "techmeme",
+    "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+    "story": "s503"
+   },
+   {
+    "id": "20261225-5",
+    "title": "Альтман идёт дальше: ограничить, насколько умным может стать ИИ",
+    "section": "business",
+    "source": "the_decoder",
+    "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+    "story": "s498"
+   },
+   {
+    "id": "20261225-6",
+    "title": "Клиенты Greptile дали боту право мержить код раньше, чем сама компания",
+    "section": "voices",
+    "source": "latent_space",
+    "url": "https://latent.space/p/greptile/",
+    "story": ""
+   }
+  ]
+ },
+ {
   "date": "2026-12-24",
   "headline": "Агенты ИИ, Claude 5.6, Альтман и взлом Ivanti",
   "page": "2026-12-24.html",
