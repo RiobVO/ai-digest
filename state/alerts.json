@@ -90,6 +90,14 @@
     "title:found a backdoor on my nixos laptop"
    ],
    "strength": 4
+  },
+  {
+   "at": "2026-12-25T22:18:14.743288+00:00",
+   "keys": [
+    "freenet.org/about/news/freenet-1-0",
+    "title:freenet 1 0"
+   ],
+   "strength": 4
   }
  ],
  "undated": {
