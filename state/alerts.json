@@ -12,14 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-24T22:18:26.298281+00:00",
-   "keys": [
-    "github.com/openai/codex/issues/70477",
-    "title:openai codex now refuses to compose original music via midi notation and code"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-25T05:18:37.582059+00:00",
    "keys": [
     "news.google.com/rss/articles/CBMigAFBVV95cUxQczRMVmkwVnBNZERtZ1hiMURjYkw5MGljaVFMX3BwWkNVN201QzhFSzdjNU5qM0t2eFpCUlRlMV85MHJ3Q3otY1pXa1ZBRDVRRDhjb0tETnFpaWFDX0dmTC1odm5KR1Boc0ltWkdVUHFtYlViTVpMaFNxU3FybHhhcA?oc=5",
