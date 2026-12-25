@@ -12,14 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-24T18:18:10.401345+00:00",
-   "keys": [
-    "reddit.com/r/codex/s/Tgrc4tzo4a",
-    "title:openai has banned composing music in codex"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-24T19:18:13.978657+00:00",
    "keys": [
     "news.ycombinator.com/item?id=51039205",
@@ -94,14 +86,6 @@
    "strength": 3
   },
   {
-   "at": "2026-12-25T16:18:16.034771+00:00",
-   "keys": [
-    "title:opus disagreed with my decisions changed my project and lied about it",
-    "twitter.com/ky__zo/status/2136193907243286847"
-   ],
-   "strength": 4
-  },
-  {
    "at": "2026-12-25T17:18:16.622500+00:00",
    "keys": [
     "news.google.com/rss/articles/CBMiaEFVX3lxTE91UVN5aVYwM3AyOGxTN3ZsLWFYckdkMXR4R21ENWxsZjR5V242b29uZ1o3VVRaazhEUHhYNVJWdjV0YmlDb09wUU05NE91NU1WR0JnTUw1MlU1U0M2VmY0ajhnZEtBMDZ0?oc=5",
@@ -110,6 +94,22 @@
     "title:i m buying this 1 ai stock in 2027"
    ],
    "strength": 3
+  },
+  {
+   "at": "2026-12-25T18:18:17.239971+00:00",
+   "keys": [
+    "title:opus disagreed with my decisions changed my project and lied about it",
+    "twitter.com/ky__zo/status/2136193907243286847"
+   ],
+   "strength": 6
+  },
+  {
+   "at": "2026-12-25T18:18:17.239971+00:00",
+   "keys": [
+    "grugbrain.dev",
+    "title:the grug brained developer 2022"
+   ],
+   "strength": 10
   }
  ],
  "undated": {
