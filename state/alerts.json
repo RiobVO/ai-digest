@@ -92,6 +92,14 @@
     "title:the grug brained developer 2022"
    ],
    "strength": 10
+  },
+  {
+   "at": "2026-12-25T20:18:14.392189+00:00",
+   "keys": [
+    "discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+    "title:found a backdoor on my nixos laptop"
+   ],
+   "strength": 4
   }
  ],
  "undated": {
