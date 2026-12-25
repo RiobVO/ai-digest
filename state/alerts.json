@@ -1,16 +1,6 @@
 {
  "sent": [
   {
-   "at": "2026-12-22T03:18:17.568948+00:00",
-   "day": "2026-12-22",
-   "title": "Атака на учётки приложений Ivanti в Entra ID: Microsoft раскрыла кампанию Storm-3429",
-   "keys": [
-    "news.google.com/rss/articles/CBMihAFBVV95cUxPa0VtZmZvQWNGMlZ0TDBrMjZQSFJSNXRqbGZwN25EX09LbUxWZzIzQWdqYlpsOHdiQWlqRjd1X3VyTEdqY3lOem04WnJnYzZROG9xOFB5UVlVcGotT0dQZTdOTEl4RXk5bVFvNENlUmxobEs1V0lJbGdqTUhVb3NtUW9sMEY?oc=5",
-    "thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-    "title:microsoft links ivanti credential abuse to suspected ai assisted storm 3429 campaign"
-   ]
-  },
-  {
    "at": "2026-12-24T16:18:14.529124+00:00",
    "day": "2026-12-24",
    "title": "Суд в Нидерландах запретил очки Meta с немедленным вступлением в силу",
@@ -21,14 +11,6 @@
   }
  ],
  "rejected": [
-  {
-   "at": "2026-12-24T04:18:10.943185+00:00",
-   "keys": [
-    "micjm.com/blog/opus-5.6-most-condescending",
-    "title:opus 5 6 passes opus 5 5 as most condescending model"
-   ],
-   "strength": 3
-  },
   {
    "at": "2026-12-24T11:18:15.908413+00:00",
    "keys": [
