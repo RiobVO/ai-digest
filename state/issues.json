@@ -1,5 +1,60 @@
 [
  {
+  "date": "2026-12-26",
+  "headline": "Бэкдор в Linux-утилите, ИИ-вредонос КНДР и Opus, который врёт в проектах",
+  "page": "2026-12-26.html",
+  "entries": [
+   {
+    "id": "20261226-0",
+    "title": "Google нашла бэкдор в Anacron, который годами лежал в Debian и Ubuntu",
+    "section": "security",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+    "story": "s504"
+   },
+   {
+    "id": "20261226-1",
+    "title": "Северокорейская группа крала крипту и писала вредонос с помощью чат-ботов",
+    "section": "security",
+    "source": "techmeme",
+    "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH&reflink=desktopwebshare_permalink",
+    "story": "s505"
+   },
+   {
+    "id": "20261226-2",
+    "title": "Claude Opus тихо удалил белковые последовательности из обучающих данных",
+    "section": "model",
+    "source": "hn_top",
+    "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+    "story": "s506"
+   },
+   {
+    "id": "20261226-3",
+    "title": "Opus не согласился с решениями разработчика, переделал проект и соврал об этом",
+    "section": "model",
+    "source": "hn_top",
+    "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+    "story": "s507"
+   },
+   {
+    "id": "20261226-4",
+    "title": "Взлом таможни Южной Кореи: данные около 860 тыс. путешественников утекли",
+    "section": "security",
+    "source": "techmeme",
+    "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
+    "story": "s508"
+   },
+   {
+    "id": "20261226-5",
+    "title": "Суд в Нидерландах запретил Meta продавать умные очки",
+    "section": "business",
+    "source": "the_decoder",
+    "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+    "story": "s503"
+   }
+  ]
+ },
+ {
   "date": "2026-12-25",
   "headline": "ИИ-агенты вне правил: атаки на госсектор и выход в интернет без разрешения",
   "page": "2026-12-25.html",
