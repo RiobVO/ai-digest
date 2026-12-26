@@ -12,14 +12,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-25T20:18:14.392189+00:00",
-   "keys": [
-    "discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-    "title:found a backdoor on my nixos laptop"
-   ],
-   "strength": 4
-  },
-  {
    "at": "2026-12-25T22:18:14.743288+00:00",
    "keys": [
     "freenet.org/about/news/freenet-1-0",
@@ -58,20 +50,28 @@
    "strength": 3
   },
   {
-   "at": "2026-12-26T19:18:16.702717+00:00",
-   "keys": [
-    "epoch.ai/data-insights/laptop-open-models-eci-gap",
-    "title:frontier ai arrives in laptop sized open models approximately 11 months later"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-26T20:18:11.006543+00:00",
    "keys": [
     "news.ycombinator.com/item?id=51061881",
     "title:tell hn everyone is building something and no one is using anything"
    ],
    "strength": 8
+  },
+  {
+   "at": "2026-12-26T21:18:16.915609+00:00",
+   "keys": [
+    "epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "title:frontier ai arrives in laptop sized open models approximately 11 months later"
+   ],
+   "strength": 5
+  },
+  {
+   "at": "2026-12-26T21:18:16.915609+00:00",
+   "keys": [
+    "reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your",
+    "title:if using opus 5 6 check your projects and skills with a different provider"
+   ],
+   "strength": 4
   }
  ],
  "undated": {
