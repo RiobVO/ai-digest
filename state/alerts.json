@@ -60,18 +60,18 @@
   {
    "at": "2026-12-26T19:18:16.702717+00:00",
    "keys": [
-    "news.ycombinator.com/item?id=51061881",
-    "title:everyone is building something and no one is using anything"
-   ],
-   "strength": 6
-  },
-  {
-   "at": "2026-12-26T19:18:16.702717+00:00",
-   "keys": [
     "epoch.ai/data-insights/laptop-open-models-eci-gap",
     "title:frontier ai arrives in laptop sized open models approximately 11 months later"
    ],
    "strength": 3
+  },
+  {
+   "at": "2026-12-26T20:18:11.006543+00:00",
+   "keys": [
+    "news.ycombinator.com/item?id=51061881",
+    "title:tell hn everyone is building something and no one is using anything"
+   ],
+   "strength": 8
   }
  ],
  "undated": {
