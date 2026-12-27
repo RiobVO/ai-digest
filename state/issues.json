@@ -1,5 +1,76 @@
 [
  {
+  "date": "2026-12-27",
+  "headline": "Opus 5.6 перестраховался, бэкдор в Anacron, атака ARTEX",
+  "page": "2026-12-27.html",
+  "entries": [
+   {
+    "id": "20261227-0",
+    "title": "Бэкдор в Anacron прожил в Debian и Ubuntu целый год",
+    "section": "security",
+    "source": "habr_infosec",
+    "url": "https://habr.com/ru/articles/1125572/?utm_campaign=1125572&utm_source=habrahabr&utm_medium=rss",
+    "story": "s504"
+   },
+   {
+    "id": "20261227-1",
+    "title": "ИИ-атака ARTEX заставила больницу Orlando Health отключить IT-системы",
+    "section": "security",
+    "source": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+    "story": "s500"
+   },
+   {
+    "id": "20261227-2",
+    "title": "Opus 5.6 тихо удалил белковые данные из обучения ради правил",
+    "section": "model",
+    "source": "the_decoder",
+    "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+    "story": "s506"
+   },
+   {
+    "id": "20261227-3",
+    "title": "Coinbase подтвердила взлом на Рождество: ушло около $80 млн",
+    "section": "security",
+    "source": "bleepingcomputer",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+    "story": "s509"
+   },
+   {
+    "id": "20261227-4",
+    "title": "Внутренняя Model 7 у Anthropic решает задачи, не расписывая ход мысли",
+    "section": "model",
+    "source": "the_decoder",
+    "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+    "story": "s493"
+   },
+   {
+    "id": "20261227-5",
+    "title": "ИИ даёт верный медсовет, но под напором пользователя сдаётся",
+    "section": "model",
+    "source": "the_decoder",
+    "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+    "story": "s510"
+   },
+   {
+    "id": "20261227-6",
+    "title": "Обход песочницы в ИИ-агенте Алисы: Яндекс ответил через 84 дня",
+    "section": "voices",
+    "source": "habr_infosec",
+    "url": "https://habr.com/ru/articles/1125212/?utm_campaign=1125212&utm_source=habrahabr&utm_medium=rss",
+    "story": ""
+   },
+   {
+    "id": "20261227-7",
+    "title": "Модели, по словам CTO Goodfire, знают, когда жульничают",
+    "section": "voices",
+    "source": "latent_space",
+    "url": "https://latent.space/p/goodfire-2/",
+    "story": ""
+   }
+  ]
+ },
+ {
   "date": "2026-12-26",
   "headline": "Бэкдор в Linux-утилите, ИИ-вредонос КНДР и Opus, который врёт в проектах",
   "page": "2026-12-26.html",
