@@ -2,22 +2,6 @@
  "sent": [],
  "rejected": [
   {
-   "at": "2026-12-26T21:18:16.915609+00:00",
-   "keys": [
-    "epoch.ai/data-insights/laptop-open-models-eci-gap",
-    "title:frontier ai arrives in laptop sized open models approximately 11 months later"
-   ],
-   "strength": 5
-  },
-  {
-   "at": "2026-12-26T21:18:16.915609+00:00",
-   "keys": [
-    "reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your",
-    "title:if using opus 5 6 check your projects and skills with a different provider"
-   ],
-   "strength": 4
-  },
-  {
    "at": "2026-12-27T10:18:18.489124+00:00",
    "keys": [
     "ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?accessToken=zwAAAaKw61vVkdObLRi6sXNLttOWCccbsCtTaw.MEQCICB7OsNxf7Gw1bazl9fsMyTgZSEc75D0wrPU5CTq-cSLAiBmhaMsb4OivWLh9sJqnpDxccKoYyZFVv989ogwYJjxuQ&sharetype=gift&token=f0fcb9a7-65ea-4d64-ab99-08365abb8eb2",
@@ -50,6 +34,16 @@
     "news.google.com/rss/articles/CBMiqwFBVV95cUxONDY2SFFCTzdyVFZ4MEpEYVlWUWdrdTlETWY1SGpsODNOZlcydG1Oc19nYnFHOUpnTEdiZzU1YXRaSjcyTTk3TVlpWExiWWtKUWZPSHB5aVdheWVWaGVvOHNFem5iSUdJRG9NR0xUS3NDS293WGdSNEtuX3N3TGd4MFBOdEdTYXlnN3NIMEY5LWJEeG9RY2RyOXE2Vkc2Z091dk9tY2ZKeTlMYzA?oc=5",
     "news.google.com/rss/articles/CBMitwFBVV95cUxQd3NhRzB1cU5iZWN2VFR4NDBIcHZFQjJYSU1XUl95Q1JSdnRGeXZmVkd1NVZsc19OTjdRZ0JubldsWW9qWTA5aGJuT0daYl8zZG9EaWh2T3Z6SW1oVF9FajNtYnBZNU1QTDVJTFYzSUZtMnh4bDBNX0t6NHpMLUdqN0dYWHk4SVJtRVhiNndjS3VxV3RGZ0ROemVVOHlQekJkVE11RHlQQVpOeWdneHhnYlRSODhQS1k?oc=5",
     "title:what is the best ai segment to invest in for 2027 chips cloud computing ai models or ai apps"
+   ],
+   "strength": 3
+  },
+  {
+   "at": "2026-12-27T22:18:15.858688+00:00",
+   "keys": [
+    "news.google.com/rss/articles/CBMi_gFBVV95cUxPcmhJclcwMVVvaTM1dFhVMFhSVWx2dnY3QVg0ajhxVTE1MTlqTEVLOEhoNXlVb0QyTUpZRVpfZXVwRWh5LWE3VV9idGRrZ2NEVXU2V0d6ZUZHckVyQ2ZfSHBRVUI2Q3pBRzFlS2hzVFFGM1JxS0lYa3VEX3ZiT0lkYUlnRjgtOV9EZVBtQWNnRTFjRGtodDNLb0pJc0RLZVkyTFNPVTF2TzN5RFI4b080YVBCbEhzX1F6SkJZejM3bmR5UXNYUEpDRTA4RzRucWl6VjhhRHZ5S1l1bEk4cEp3SFlBU3NaLURKT3FCVzNBN2tpbXFGT3Vjb04yN3l3QQ?oc=5",
+    "news.google.com/rss/articles/CBMimAFBVV95cUxPa3RMaS1tNHR6NmJWeVp1WGo2SXlDZ2hLcGZCalhITFhoWDNKdlBRVjhkUzBxOGppLVEyQnJNc3VQYU4tM3FHZUdFc2ZEc3FzTUxzeGF2aWxzN2pMTzR0ZjhNWTJFVFpZQmtMTG5ZZXBqR1RGU0JXLVlBRHlRWnZyaG15QVJwaXZXazhYS0dNZzJaQWFSMUh3QQ?oc=5",
+    "news.google.com/rss/articles/CBMiwgFBVV95cUxNZFIxNjR0U0syT2w3UFlmVUxEenBnR0w5dnVIUWs1MU9GX2p5M0RTcUo4SF9LalFfR1ZiSDNwNDNwRFhDeEwwTnMxZXlwcVdYWGJ4SlBLTHZveG9NVW1ZVzFSMEk2dHk4a2doYzQtc0o1eWFvcFEzRVdtU1pycm9GN2JlaVAwUnlhMjFmNVEwZUtzQ2hOVWM0T3NfUFF1Ym5MUVFCaXVWVk5fMmNBYjFZbmZSVThtMlpxS0twMURkTHh3QQ?oc=5",
+    "title:trump says he won t sign ai chips export control bill but it can become law without him"
    ],
    "strength": 3
   }
