@@ -1,5 +1,17 @@
 {
- "sent": [],
+ "sent": [
+  {
+   "at": "2026-12-28T22:18:15.703543+00:00",
+   "day": "2026-12-29",
+   "title": "Трамп не подпишет законопроект о чипах ИИ для Китая, но и не остановит его",
+   "keys": [
+    "news.google.com/rss/articles/CBMiigFBVV95cUxOUUZKU3NQTi1Md01zN0tkVThqdzVLNGczdGtnVzUzNzZMZTk5cENTU29vSU1MMDFXMTdnYk9MWGdfLWVvOHpqM0E3NTV0LXhjUm5URGplRHZGQ3pKMV84ckJPRmI4amFtclEzSlpkU3R4cFN1TEZnTHRGSmQ5eXVxZVBqZTFaaDlZZ3c?oc=5",
+    "news.google.com/rss/articles/CBMilgFBVV95cUxQUVpaNWVLZGZZcnBWMUpIVzNScnR0Q2pieElwMVgzMl83OFNiTWh2WENQVTJVQmFfay01VGpRbjdjZldFMTRjUm9DZ09SNVZ3MGl3WFZZUkZpXzVfRkdlMFZkZmludEZwWW0tT2ZNRU5IUjl2ZlU5Y0V3MnRTYnlXR0M2Y2N6Y3ZHZVFtM01pSTBUdk0wa2c?oc=5",
+    "news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+    "title:trump will not sign china ai chip bill but will let it become law"
+   ]
+  }
+ ],
  "rejected": [
   {
    "at": "2026-12-27T23:18:15.445323+00:00",
@@ -119,6 +131,14 @@
     "title:claymation with three js"
    ],
    "strength": 4
+  },
+  {
+   "at": "2026-12-28T22:18:15.703543+00:00",
+   "keys": [
+    "de-claude.net",
+    "title:time to declaude"
+   ],
+   "strength": 5
   }
  ],
  "undated": {
