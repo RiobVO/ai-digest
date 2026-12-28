@@ -1,5 +1,76 @@
 [
  {
+  "date": "2026-12-28",
+  "headline": "ИИ-атаки на платежи и агенты, ограничения Gemini и закон о чипах",
+  "page": "2026-12-28.html",
+  "entries": [
+   {
+    "id": "20261228-0",
+    "title": "Трамп не станет подписывать закон о чипах для Китая, но тот вступит в силу",
+    "section": "business",
+    "source": "techmeme",
+    "url": "https://cnn.com/2026/12/27/politics/trump-ai-chip-smuggling-bill-sign",
+    "story": "s511"
+   },
+   {
+    "id": "20261228-1",
+    "title": "ИИ-инструменты помогли взломать расчётные счета 50+ китайских платёжных компаний",
+    "section": "security",
+    "source": "scmp_tech",
+    "url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report",
+    "story": "s512"
+   },
+   {
+    "id": "20261228-2",
+    "title": "Мультиагентные ИИ-фреймворки для взлома выложили в открытый доступ: ARTEX, Hexstrike, CAIRN",
+    "section": "security",
+    "source": "habr_infosec",
+    "url": "https://habr.com/ru/companies/globalsign/articles/1125806/?utm_campaign=1125806&utm_source=habrahabr&utm_medium=rss",
+    "story": "s500"
+   },
+   {
+    "id": "20261228-3",
+    "title": "Google ставит защиту, чтобы Gemini не помогал ломать криптографию",
+    "section": "model",
+    "source": "deepmind",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "story": "s513"
+   },
+   {
+    "id": "20261228-4",
+    "title": "Mistral: неизвестные получили доступ к песочницам Vibe, созданным 3–4 ноября",
+    "section": "security",
+    "source": "techmeme",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+    "story": "s514"
+   },
+   {
+    "id": "20261228-5",
+    "title": "Китайские разработчики вводят «No Claude»-лицензию, чтобы закрыть Anthropic доступ",
+    "section": "business",
+    "source": "scmp_tech",
+    "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
+    "story": "s478"
+   },
+   {
+    "id": "20261228-6",
+    "title": "Технический долг стал раздражать сильнее с тех пор, как пишешь с кодинг-агентами",
+    "section": "voices",
+    "source": "simon_willison",
+    "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+    "story": ""
+   },
+   {
+    "id": "20261228-7",
+    "title": "Армин Роначер подводит год агентной разработки и говорит, что делать дальше",
+    "section": "voices",
+    "source": "simon_willison",
+    "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+    "story": ""
+   }
+  ]
+ },
+ {
   "date": "2026-12-27",
   "headline": "Opus 5.6 перестраховался, бэкдор в Anacron, атака ARTEX",
   "page": "2026-12-27.html",
