@@ -2,16 +2,6 @@
  "sent": [],
  "rejected": [
   {
-   "at": "2026-12-27T14:18:16.320031+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMiggJBVV95cUxQeldfTzNjWGlvNW4xVTdseGhkZ2hUTW9TUUhaR0FacE15UGJFR3Jxd0dkcGV4ZVhhR0tfWDJkYmotaFdIYWI3NGlpbWp0SlVQYVppSlBQd0VJckh5aTFJRUtjM3lhMVk4eWV2UURHaDRPRUhZc290UElKb04wdWsyVnhHNDY3alpsUDFsOVVfc21JODkyQWhMeGQ2WmRGdnpLWVF5X0x3LW5IbXltRnNrc1dCTVVmaVJCSVlnbVFaZVFsaEJiMC03RG11cGR1MVp5WlA5TU45a1hQRUVPc1BZckJPLVBLamtfeTZWYTVGS0lHeWJPbWZQOVVmQVF4VWxobEE?oc=5",
-    "news.google.com/rss/articles/CBMioAFBVV95cUxOeEhqQzJzN3NjVmRiekxiVkFZTXNfQ19ITFNMd2FHNWNYR0k3RlhGY2NTVWJxWWlLSW8wbm9GUms3UlNLdncyTVc0OEFkSXJ2Unl0aXZoWk4tVVV5NjVmbHNYYzNpQU45dlVnTjhXQlFyc3FPbE15SnpJTTJIc0dSS29kZzNOUVh6RWU4b3JXQTBTSGNlZUFnMzR1SkwtN1Ix?oc=5",
-    "news.google.com/rss/articles/CBMiywFBVV95cUxPMzY4VjN6a2RiUmhFd3lEMkdlWVltb2Z4Rk90VVpveWd3MnIyakIwcGtvWS1nVEF0SE81NEYtUHQ4TEtCa2JxTnFLRk1vYTRGRGhJaktlREh0ZHBYZkdJeEhwWEZEdTkwVWZPT2w3a0dvWmVnd3RCaXFsNjZWeDFURDRjYmd6NkNjcEtTQ0JHNXVHQ0p4clVJX2VYaVhxaGk4SGFrLTFiUjR5ck5xNWxEWjg0UkVmUlZRSDBtdlJ6ZkY5VEVITDJFRVlDYw?oc=5",
-    "title:1 artificial intelligence ai stock that could be worth more than nvidia 5 years from now"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-27T15:18:17.736031+00:00",
    "keys": [
     "deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
