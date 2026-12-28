@@ -91,18 +91,26 @@
   {
    "at": "2026-12-28T16:18:34.848718+00:00",
    "keys": [
-    "title:anthropic is stealing researchers work worldwide and banning their accounts",
-    "twitter.com/centendwiz/status/2137249654743941211"
-   ],
-   "strength": 6
-  },
-  {
-   "at": "2026-12-28T16:18:34.848718+00:00",
-   "keys": [
     "blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
     "title:6 ways to stick to your 2027 resolutions with search"
    ],
    "strength": 1
+  },
+  {
+   "at": "2026-12-28T17:18:12.562121+00:00",
+   "keys": [
+    "title:anthropic is stealing researchers work and banning their accounts",
+    "twitter.com/centendwiz/status/2137249654743941211"
+   ],
+   "strength": 9
+  },
+  {
+   "at": "2026-12-28T17:18:12.562121+00:00",
+   "keys": [
+    "somebodygpt.com",
+    "title:somebodygpt humans replace ai"
+   ],
+   "strength": 3
   }
  ],
  "undated": {
