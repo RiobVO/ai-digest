@@ -68,20 +68,31 @@
   {
    "at": "2026-12-28T05:18:21.872078+00:00",
    "keys": [
-    "title:anthropic engineer confirms putting a trojan in claude desktop",
-    "twitter.com/addyosmani/status/2137276318526148657"
-   ],
-   "strength": 5
-  },
-  {
-   "at": "2026-12-28T05:18:21.872078+00:00",
-   "keys": [
     "news.google.com/rss/articles/CBMibkFVX3lxTFBTdnc4amV3bkN0MG90SVUtVG5RYXJxcDg4bHktekQzUFNkMWpiWjM1U3ZXZ1BhT1h0d0ZzaHlVcDRJNGx1LTJLMFFuYzBMWUl1ME4xSk52amxUbmMtelotVEhMYnFUek1xWUdLWTFR?oc=5",
     "news.google.com/rss/articles/CBMickFVX3lxTE1SQjFlRnFfRG1jS0U0SXpyWDFXeFJxbXd1STR2dWo3Qzc0NEJWZUVocWNRdngxNnI2VE9DbXJZNWdVSVp1RlhJaHdoMzRKWUlGWXJ5eVZrWlVLOTRSYnhrSFhrZk8xM2NRWnBUazdfZTVDdw?oc=5",
     "news.google.com/rss/articles/CBMiugFBVV95cUxPN3M0YlZWdWhPZEV4LVc5TUUxaC12THVZY3Y1c3lYS1dIaThpeXp4X2g0MHZ5S2JwZ0lrZ0t3dzI1NW81UEl1ZVBQSkxfOEE5WDc2MFFLUml1dVU4VlFXcm9ucmNWODRHQ0JqOHJWb0g1LTNVU0RvTm1iRUJpUHJlZDJqdUw1aVdhS3VySlJyVk9DR1l4bHRFWXRfY1BoWEZpOXVwSFcwbWVvRUptQ3JoVzRpeHl1bElBOUE?oc=5",
     "title:china submits draft ai bill to top legislature for first review xinhua reports"
    ],
    "strength": 3
+  },
+  {
+   "at": "2026-12-28T06:18:13.958692+00:00",
+   "keys": [
+    "title:anthropic engineer confirms putting a trojan in claude desktop",
+    "twitter.com/addyosmani/status/2137276318526148657"
+   ],
+   "strength": 7
+  },
+  {
+   "at": "2026-12-28T06:18:13.958692+00:00",
+   "keys": [
+    "news.google.com/rss/articles/CBMiggJBVV95cUxORldUVDFMTm1DaW9laW91bWM2b1lVbzdZQktiQjdmRzhrWFpEUzBOZG5Pb05GRjZ6Nk9IVFFmeUZsWGM0WVVlcFF0ZmUycFBrdXlMV1k3cWU3TWVucTYtZnV4T1dIMmxzczZFSEp2OFJwNzBKcnVRU3RxY3kwQ2lwWlV4NlhQU01xVHEtb3pIbHFDVzBkTFBXaUlxcjJLLW10UENDdlpONzNrZUhKWkFUZXhJRTh6bDNzaXAtbm9vYmM2aGhRVGE4ODYzWm1rV3pndXVqSTBOM1RUSWR3THJPZ0cxNl9nNlZPX29kemZPelRnMHluZXkwSUxPWnJmVldyeHc?oc=5",
+    "news.google.com/rss/articles/CBMiiwJBVV95cUxPWmN0cTdBVHlWeUFra0hHaVAwMGh0czBydU1Bc0o0TVZfbE9WSlJhM3hGZ2lIYldnc1RPTU4tMnZSWklTbldPcmFPTnRvX05KeFN6RWxiVldWeV9BVlI4UnhFVkQ1QUhNQ2lwUmxxUk0xcGVsY1poaHdiSUgwM0laMFJJNEg0eGlUN0gtMUtwc3lreG1IQ1AyRFRXZUZtcmc2TkVVMG1rQXoyUVFuRHc5am5XUk9lbkxCbW5RVG5EOUVYQ0czeTF5VjU4OERlN190Q3R3VzhFYW9iVVM0NVhXYTBjazNub2p3N2NaaUZVYVoyOHYwTE1KVmdLTzkzQThIQjFJZHc5WnVwejA?oc=5",
+    "news.google.com/rss/articles/CBMitwFBVV95cUxQN2hpV0lXX0JtRTVUajBzZWVHd0d5OUQ3SHVuZFY2MXNHS3lLY0tCZXBPZEZnZkJ2ZXZvc2JHd1VrOEJJSzlwc0pzSE4xdmxUSnFUTFNiS1BTLTV5dGREUF9VbjliOFVrZ3pDWlJrNTAyQjUzNE1JUUF5eEVJc2QxVFJYQWdFM0l3Y2VYR1c3bnJ0alZmeHhSanNGYzZmQU1KaGctOFdSZURlb2xSSHBNbS1PRUNtUkk?oc=5",
+    "news.google.com/rss/articles/CBMiuwFBVV95cUxQN2hoUEhMS0Rkc29aZGpxY2U2bUZucTlTQUhZY2I2UUJINkFxWTh1WUNvYTEtWm13UkstNDJXZG1hMFdZaXpIUGYxa09BY3c5QXUwT3REdWF4VTM4eDZXR3pKbjRLQlc2LWQzaUhFWi00WlJwbEpWSlNVR2tHazFtb3l1eW15WHpRWmplNjhnQnFpMWIyVDBfNHAxcW13U2xqR2d4bktqYlRtNkdOYkJJNFVrUjh5RnJWM0c4?oc=5",
+    "title:singapore charges megaspeed over alleged illegal transfers of nvidia ai chips"
+   ],
+   "strength": 4
   }
  ],
  "undated": {
