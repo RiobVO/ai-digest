@@ -2,14 +2,6 @@
  "sent": [],
  "rejected": [
   {
-   "at": "2026-12-27T10:18:18.489124+00:00",
-   "keys": [
-    "ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?accessToken=zwAAAaKw61vVkdObLRi6sXNLttOWCccbsCtTaw.MEQCICB7OsNxf7Gw1bazl9fsMyTgZSEc75D0wrPU5CTq-cSLAiBmhaMsb4OivWLh9sJqnpDxccKoYyZFVv989ogwYJjxuQ&sharetype=gift&token=f0fcb9a7-65ea-4d64-ab99-08365abb8eb2",
-    "title:industry experts cyber response groups like crowdstrike are facing extreme workloads as banks battle ai driven attacks some banks are red teaming using artex tabby kinder financial times"
-   ],
-   "strength": 0
-  },
-  {
    "at": "2026-12-27T14:18:16.320031+00:00",
    "keys": [
     "news.google.com/rss/articles/CBMiggJBVV95cUxQeldfTzNjWGlvNW4xVTdseGhkZ2hUTW9TUUhaR0FacE15UGJFR3Jxd0dkcGV4ZVhhR0tfWDJkYmotaFdIYWI3NGlpbWp0SlVQYVppSlBQd0VJckh5aTFJRUtjM3lhMVk4eWV2UURHaDRPRUhZc290UElKb04wdWsyVnhHNDY3alpsUDFsOVVfc21JODkyQWhMeGQ2WmRGdnpLWVF5X0x3LW5IbXltRnNrc1dCTVVmaVJCSVlnbVFaZVFsaEJiMC03RG11cGR1MVp5WlA5TU45a1hQRUVPc1BZckJPLVBLamtfeTZWYTVGS0lHeWJPbWZQOVVmQVF4VWxobEE?oc=5",
@@ -97,6 +89,14 @@
     "title:singapore charges megaspeed over alleged illegal transfers of nvidia ai chips"
    ],
    "strength": 8
+  },
+  {
+   "at": "2026-12-28T10:18:18.809206+00:00",
+   "keys": [
+    "news.ycombinator.com/item?id=51083345",
+    "title:i m exhausted"
+   ],
+   "strength": 4
   }
  ],
  "undated": {
