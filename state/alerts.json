@@ -91,12 +91,20 @@
    "strength": 8
   },
   {
-   "at": "2026-12-28T12:18:13.121186+00:00",
+   "at": "2026-12-28T13:18:17.720950+00:00",
    "keys": [
     "news.ycombinator.com/item?id=51083345",
     "title:i m exhausted"
    ],
-   "strength": 8
+   "strength": 11
+  },
+  {
+   "at": "2026-12-28T13:18:17.720950+00:00",
+   "keys": [
+    "nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+    "title:u s has launched military strike on cuba"
+   ],
+   "strength": 4
   }
  ],
  "undated": {
