@@ -2,14 +2,6 @@
  "sent": [],
  "rejected": [
   {
-   "at": "2026-12-27T15:18:17.736031+00:00",
-   "keys": [
-    "deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-    "title:dedicated cryptanalysis safeguards for gemini"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-27T17:18:26.508634+00:00",
    "keys": [
     "news.google.com/rss/articles/CBMi3AFBVV95cUxQX3VFN3BPVHNEbG96a2pUZDNjdHEzdlA3dzNIY1g0Q0RWaDJsYzFicTlxUGhBcGs0S0VKWFc0N1BfVWZHWlJINEc5UlVFM3Qwb0xBcWlFZHUzWC1QVnVTOVdOSzJzSEIxYUdDekMzNWRQOE5zV25yU01wR292VGNvM0ZieG1UYzhtaGVzd1FZZ3NpOW5aSDdCMGVWRHJMOC1jQWl0TU5IYm5jWVA0VkljOHVocWZhVm96ZmRDQXktb3o0eE1rRkR4V21qMzBhTThoU1E4YWJxRllXYTJ2?oc=5",
@@ -95,6 +87,14 @@
     "title:u s has launched military strike on cuba"
    ],
    "strength": 4
+  },
+  {
+   "at": "2026-12-28T15:18:35.066938+00:00",
+   "keys": [
+    "title:anthropic is stealing researchers work worldwide and banning their accounts",
+    "twitter.com/centendwiz/status/2137249654743941211"
+   ],
+   "strength": 3
   }
  ],
  "undated": {
