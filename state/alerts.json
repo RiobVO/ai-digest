@@ -217,6 +217,14 @@
     "title:transparency in ai tools is critically important says crowdstrike s michael sentonas"
    ],
    "strength": 1
+  },
+  {
+   "at": "2026-12-29T23:18:14.420740+00:00",
+   "keys": [
+    "title:a 26 year old glibc bug that gives you root without a password",
+    "wakefield.co/research/glibc-local-privilege-escalation"
+   ],
+   "strength": 4
   }
  ],
  "undated": {
