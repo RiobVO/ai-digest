@@ -14,16 +14,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-28T05:18:21.872078+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMibkFVX3lxTFBTdnc4amV3bkN0MG90SVUtVG5RYXJxcDg4bHktekQzUFNkMWpiWjM1U3ZXZ1BhT1h0d0ZzaHlVcDRJNGx1LTJLMFFuYzBMWUl1ME4xSk52amxUbmMtelotVEhMYnFUek1xWUdLWTFR?oc=5",
-    "news.google.com/rss/articles/CBMickFVX3lxTE1SQjFlRnFfRG1jS0U0SXpyWDFXeFJxbXd1STR2dWo3Qzc0NEJWZUVocWNRdngxNnI2VE9DbXJZNWdVSVp1RlhJaHdoMzRKWUlGWXJ5eVZrWlVLOTRSYnhrSFhrZk8xM2NRWnBUazdfZTVDdw?oc=5",
-    "news.google.com/rss/articles/CBMiugFBVV95cUxPN3M0YlZWdWhPZEV4LVc5TUUxaC12THVZY3Y1c3lYS1dIaThpeXp4X2g0MHZ5S2JwZ0lrZ0t3dzI1NW81UEl1ZVBQSkxfOEE5WDc2MFFLUml1dVU4VlFXcm9ucmNWODRHQ0JqOHJWb0g1LTNVU0RvTm1iRUJpUHJlZDJqdUw1aVdhS3VySlJyVk9DR1l4bHRFWXRfY1BoWEZpOXVwSFcwbWVvRUptQ3JoVzRpeHl1bElBOUE?oc=5",
-    "title:china submits draft ai bill to top legislature for first review xinhua reports"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-28T08:18:15.722414+00:00",
    "keys": [
     "title:anthropic engineer confirms putting a trojan in claude desktop",
@@ -153,6 +143,14 @@
     "news.google.com/rss/articles/CBMimgFBVV95cUxPMGdYV1NScGJDOHZKZ3RPY0kzd1lYWjVKVnJnSzBtMnNvdTV1d1FjOWhwbjNTWGR2Q2JsSERKVVh4TTJiekRsNDNYLTA1Y2lPSzVDZlNfR1hLQ1F6WnRJR1NidEJtQ3pFNURudzFhc2RPWS1Ia3N3QmE1THhPck1XakZHcHdKWlY0MTcwTFJBNnFiWXhZNzk2Skxn?oc=5",
     "news.google.com/rss/articles/CBMimgFBVV95cUxQZHNrLTRZWFBHY0ZDeFIyZU52QlAydWxQOG5TUHZmNlpFQTcxMHMtNEZ1RzhjSmlxbW1ISTNWdjlxSVllNkQ2MklzS2RiZVBYT2JNV1dYZ1hiOHRMb3ZhbVF3YlJ2OVVTMmxQSDdEX0lNcGRtd2hTRjd4aDJjaUVoSGJQZjV2NDBleW9FSUpwd244SVByQTNJR0VB?oc=5",
     "title:new alabama house committee to review ai data center bills"
+   ],
+   "strength": 3
+  },
+  {
+   "at": "2026-12-29T06:18:18.860630+00:00",
+   "keys": [
+    "support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "title:anthropic removes a claude desktop fraud prevention test that profiled devices on 10 of personal accounts says its ios and android apps had a similar test claude support"
    ],
    "strength": 3
   }
