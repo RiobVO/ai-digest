@@ -23,24 +23,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-28T18:18:21.970996+00:00",
-   "keys": [
-    "title:anthropic is stealing researchers work and banning their accounts",
-    "twitter.com/centendwiz/status/2137249654743941211"
-   ],
-   "strength": 11
-  },
-  {
-   "at": "2026-12-28T19:18:16.591209+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMimAFBVV95cUxOdmlnR0VEWWhzSlM5WVhtWnpzWE9Sd0lWcUp6NkJjU3ZJdERnU0EtcWNEa3ZkV0ZiRkdDbEJjTmpiak83dWYtWG45Sld2M2xNWElCd1c3QkU1NmNDT2loN21rZndvbmNZRl9MLXhhcVl4VFBfbEV4Uk1rNjRpR21pT3NNcGdxdE1pamg1MGFpOUtJamQydVZENQ?oc=5",
-    "news.google.com/rss/articles/CBMiqgFBVV95cUxPLWw3YldiSkcyZURtR2RJUjV0OGU1M01pYmFxd3VUVVR1UlF1Vjk2aDYyeXRmQ2U5LVFiNFdXMEVSV3AwT0Exam9zZXMtZHVoSU9JN0pWaTZ4aVBfZFFOY2U3NVQ2eTRfUERTYVRtNE9HZVMtMDlRUjE4NkNoa093UkFSdEgyTmVqZDA3OXgyaUhsM0JaS3QwcWRUUk1xUEhNMC1qYmFIZDV2dw?oc=5",
-    "news.google.com/rss/articles/CBMitwFBVV95cUxNNTIxRmc2Y0VFbTdLZkdOVi1yYld1LUZSYm5vLU1xbW45aGlWTTU2OEljZ1NMalVWZmFqNzZ6NmI1UnBJQWp4WFZYRXdMOWtvQ3RSRFRNcDU0QldmRXJOUU5XcllHMkxQaU1BQlB2OUdBUGczdFl1ZjJ4VGJPdUxvcGl3YWdoanZLUVNXRUxqV3ZvYXlJMTZvUndPOFV6dnI5VGV2anM4WEpEazBQTS12a2RWRG1FU0U?oc=5",
-    "title:prediction this will be the top performing ai semiconductor stock in 2027"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-28T21:18:13.582056+00:00",
    "keys": [
     "github.com/fournarin/claymation",
@@ -171,20 +153,36 @@
   {
    "at": "2026-12-29T17:18:22.580462+00:00",
    "keys": [
-    "title:i m starting to feel like i need a lawyer present when talking to claude",
-    "twitter.com/dennisivy11/status/2137618379943084101"
-   ],
-   "strength": 3
-  },
-  {
-   "at": "2026-12-29T17:18:22.580462+00:00",
-   "keys": [
     "news.google.com/rss/articles/CBMiiwFBVV95cUxNTHpVei1oLUVtU24xZUZGN0hIenF0TzBvWlRvWmFhbXAxOUNha1JhNFZYaTlyQUR2aHZ2R1R2VlFpd2taMHZObVZKUzE1eUc4R3JqNXYzMDdsYnhoYWNzQ1BsU183aGN0SURCR3o3X3o2Q3J0NjNfTGhxUzJrNFgzWjYzM1lfeGIzamU0?oc=5",
     "news.google.com/rss/articles/CBMipwFBVV95cUxNcHJVN3RXek1YMVRxemduUG11djU0QlNQRUE4dzRnalI4VlJJT0ljSV81REhTT0V4SkdEd3dSQzVKZVRoSzU0Vm9JbU04bUJWYUY2YW5mWThfS2hDUGRKbFd4UnplN1NaalRGWnM4cWxmdFpXMEJoOWdySGpkdG1RdzNTTTFLNjU0Z0RxclR2NncwMU9sRldSUjJWNGVFeUVLcUhFMlhQY9IBrAFBVV95cUxONUk0dUQwYkxmcXhMTlAyU0hjX1Mwd09ZMUV2VkE5a1cyWGZjZlNLSEpYb2ZMVWtPUWlDOTJLelJjUTFmWEVkUDNkT0VDbk0ydHJpajNOclZhM1RrU0lWOThYaUx3OGpRaFBQRm00UFdvcU9uR1FYcUxZcXRtSHNVRW9pQTlVNHBtcWZ0VzVyeENMZElITjdrdXNTckNXTWZCSTB0QVYzU2NubDl0?oc=5",
     "news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
     "title:google says attacker stole code of gemini ai models in cyber breach"
    ],
    "strength": 3
+  },
+  {
+   "at": "2026-12-29T19:18:18.947922+00:00",
+   "keys": [
+    "title:i m starting to feel like i need a lawyer present when talking to claude",
+    "twitter.com/dennisivy11/status/2137618379943084101"
+   ],
+   "strength": 6
+  },
+  {
+   "at": "2026-12-29T19:18:18.947922+00:00",
+   "keys": [
+    "blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+    "title:60 of our biggest announcements in 2026"
+   ],
+   "strength": 1
+  },
+  {
+   "at": "2026-12-29T19:18:18.947922+00:00",
+   "keys": [
+    "blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+    "title:the latest ai news we announced in december 2026"
+   ],
+   "strength": 1
   }
  ],
  "undated": {
