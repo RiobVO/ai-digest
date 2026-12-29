@@ -14,14 +14,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-28T16:18:34.848718+00:00",
-   "keys": [
-    "blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
-    "title:6 ways to stick to your 2027 resolutions with search"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-28T17:18:12.562121+00:00",
    "keys": [
     "somebodygpt.com",
@@ -156,6 +148,14 @@
     "title:anthropic removes claude feature that silently scanned your devices"
    ],
    "strength": 4
+  },
+  {
+   "at": "2026-12-29T16:18:38.506567+00:00",
+   "keys": [
+    "blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+    "title:google says an attacker used a flaw involving an employee credential to steal copies of code from gemini 4 hydrogen and carbon models in a testing environment google"
+   ],
+   "strength": 5
   }
  ],
  "undated": {
