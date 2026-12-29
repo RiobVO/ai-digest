@@ -14,21 +14,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-28T01:18:18.066788+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMibEFVX3lxTE1VUUlvTjhBUUZ6U2cyV3dQQU13cUl2WkV0VkRmTGVCYWR6eHhqY0N0VVhabTYxdkIwZWVoXzV2Vl9lWk5uWmYwSlkzdTBfN085YUhDSC0xUThpSlVZUWhEOVNHaGNldWxzLXpWdg?oc=5",
-    "news.google.com/rss/articles/CBMibEFVX3lxTE9vdXBZblBHQ25HejZxNWNpc3VYX2VpV1FqamRCOHFnYlFRRVRYSVFWS2Qwb0M1UUlZRGlMeHRPWWpkR1B2ckZvR21FQll4M3ZXSG4wMmluMVdVLWZfTW1WN01pME45ZE5ZdFk2NA?oc=5",
-    "news.google.com/rss/articles/CBMic0FVX3lxTE1va2IxM1BLWjlNREU4a0xZYkdxcnUyYldLZmdkTjN3TElYWVFOWlBXZGxydlhQV2xtOWZpM2Njb0xLMWQtcWV4NEJHanh4OEpQQnI5VDZEWkNtSWJFbWNVdm5uVjhYN2VfQUQ3UG9KeDNvWkk?oc=5",
-    "news.google.com/rss/articles/CBMicEFVX3lxTE5PN0xKZnp3YXJkbEUzZHhuMFI1RDhHanBjdDZWVWVqUEZRak9acTdVVU1Bb0FRZzhkMHlMTTRNdEZyWHoxeDFadWdNWlF6UjZvM1R0ZXdGaUhyMFNPcUszbXFWN3J6QWNvV3JNZS12VUc?oc=5",
-    "news.google.com/rss/articles/CBMickFVX3lxTE5EUWwzOXczSC1rRzR3eDdRRkh5ZVlRZEtuOHNpcTI1YXZTcFYtUUJheHNuY1NYMExIZm1PY2xKc0Q1TDM1YlNtOHpyS1lmcG1hNnJJbWUzOXRFNThPMGtxOW9pQXA3bTVXcTAzc0p3UTJrQQ?oc=5",
-    "news.google.com/rss/articles/CBMidEFVX3lxTE5KeWxiMEgzWHdSZlFtdUptNVNRblhKX0hLSjJvTnpfUDVIV3JpaXdkRGc0X2FxeUc0SEYwNk9CVlBTNTBtMzZTM3p6WDRYdjI4eF90WEx5VXA1SFA1Ti12YVBvQ2xMLU5BLTlheGd5ZnZfVElt?oc=5",
-    "news.google.com/rss/articles/CBMifkFVX3lxTE9Rd1g0NjZIVVFGbjVDSkNnbldUZXF0Zzd1X3hXNnA4M3EzNmctRmZVaXk3Z3lpR01wN0hiQ29zZXJpMDJEQzd0MzZEekktZTBTd1ZsR2RlbWxNdkF5anJNbGQ0SUN3VFZneThsaWRVVHMyclBrN2c5N1Jwa1BzQQ?oc=5",
-    "news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
-    "title:trump won t sign china ai chip bill but will let it become law"
-   ],
-   "strength": 8
-  },
-  {
    "at": "2026-12-28T05:18:21.872078+00:00",
    "keys": [
     "news.google.com/rss/articles/CBMibkFVX3lxTFBTdnc4amV3bkN0MG90SVUtVG5RYXJxcDg4bHktekQzUFNkMWpiWjM1U3ZXZ1BhT1h0d0ZzaHlVcDRJNGx1LTJLMFFuYzBMWUl1ME4xSk52amxUbmMtelotVEhMYnFUek1xWUdLWTFR?oc=5",
@@ -122,26 +107,34 @@
   {
    "at": "2026-12-28T23:18:37.515912+00:00",
    "keys": [
-    "github.com/LayoutXML/Umber-Finch-check",
-    "title:check if claude s trojan ran on your device"
-   ],
-   "strength": 4
-  },
-  {
-   "at": "2026-12-28T23:18:37.515912+00:00",
-   "keys": [
     "lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan",
     "title:linux man pages are no longer maintained due to lack of funding"
    ],
    "strength": 4
   },
   {
-   "at": "2026-12-29T00:18:15.096991+00:00",
+   "at": "2026-12-29T01:18:37.126390+00:00",
    "keys": [
     "de-claude.net",
     "title:time to declaude"
    ],
-   "strength": 9
+   "strength": 11
+  },
+  {
+   "at": "2026-12-29T01:18:37.126390+00:00",
+   "keys": [
+    "github.com/LayoutXML/Umber-Finch-check",
+    "title:check if claude s trojan ran on your device"
+   ],
+   "strength": 6
+  },
+  {
+   "at": "2026-12-29T01:18:37.126390+00:00",
+   "keys": [
+    "edison-land.github.io/fraude?lang=en",
+    "title:fraude anthropic wall of shame"
+   ],
+   "strength": 3
   }
  ],
  "undated": {
