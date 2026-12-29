@@ -183,6 +183,24 @@
     "title:the latest ai news we announced in december 2026"
    ],
    "strength": 1
+  },
+  {
+   "at": "2026-12-29T20:18:34.801378+00:00",
+   "keys": [
+    "news.google.com/rss/articles/CBMipwFBVV95cUxOY05IZVY2TndqNXhwTVZ5cHpHWTFpQm05MmZsSnVWUVVHVFN3VTlob1RTd0RGYVVyMjgxMVFFTlRKcmQzR1cxZWw1LVRpeE5xdGNob2IxUV9CUWNVNkxRX2tHSnE4RENWTXNMUEJfbkhwRnpNNDIzZTRHUzFsOXRndk1naHBmeHlIdmNhVURqT0ZCVlFKbUd5UGVtSUxTOFpBVXN6MTJZOA?oc=5",
+    "news.google.com/rss/articles/CBMirgFBVV95cUxOcGtzVlJSZXhXQ05ORVVuNE5HemE0bWFOUmdESlRqVTZ5QTRHTWI5bTNOcENvNUhpUDNPdGRQZFJDeXl3MkFfM1VteUptZ04zbF9Na05qbXdLM0pfMXZxTHhlUk8tb3hoMVRUbGRVRVpwUlFwWDE4TjF2eHJtSEdYemFKZFF5WTBnQnNVZXA2YjFNM3hwOHdyQUtiNHRUV19RR0NZMXdMOW5SV1AwLUE?oc=5",
+    "news.google.com/rss/articles/CBMiwAFBVV95cUxQbDI3M0lNa2FJQ01PcFZVVkNDWkl3eFV6M3dHbm9FbzFWaDVZS2wxT0FSUzY1UXl1TmNrNVI2WXpvbDZuTzZ1d3lhZUUyTGswRWU5dWo4SFRxNEV1dGhFalluN2h1ZmdET2RkcHZxOGdhWEZWTUp1NzJIbGVYREV6aTRFbW55ZnZ3VDJjUWFzSXRKOW1kcEdoazQybnlLTng3aFJ2cTJfTFlqYkZzLVZwbjdLZm56MG1rTmpBbEtyWl8?oc=5",
+    "title:prediction this artificial intelligence ai memory stock will beat micron in 2027"
+   ],
+   "strength": 3
+  },
+  {
+   "at": "2026-12-29T20:18:34.801378+00:00",
+   "keys": [
+    "github.com/simeronAI/marlin",
+    "title:marlin 4b 2 6 gb model beating mistral 24b and gemma 12b at 115t s"
+   ],
+   "strength": 3
   }
  ],
  "undated": {
