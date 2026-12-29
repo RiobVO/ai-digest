@@ -23,14 +23,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-28T21:18:13.582056+00:00",
-   "keys": [
-    "github.com/fournarin/claymation",
-    "title:claymation with three js"
-   ],
-   "strength": 4
-  },
-  {
    "at": "2026-12-28T23:18:37.515912+00:00",
    "keys": [
     "lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan",
@@ -201,6 +193,22 @@
     "title:marlin 4b 2 6 gb model beating mistral 24b and gemma 12b at 115t s"
    ],
    "strength": 3
+  },
+  {
+   "at": "2026-12-29T21:18:21.627710+00:00",
+   "keys": [
+    "osano.ai/words/anthropic-is-evil",
+    "title:anthropic the terrible horrible no good bad company"
+   ],
+   "strength": 4
+  },
+  {
+   "at": "2026-12-29T21:18:21.627710+00:00",
+   "keys": [
+    "380kv.eu",
+    "title:europe s electricity live"
+   ],
+   "strength": 4
   }
  ],
  "undated": {
