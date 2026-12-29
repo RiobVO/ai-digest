@@ -14,22 +14,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-28T13:18:17.720950+00:00",
-   "keys": [
-    "news.ycombinator.com/item?id=51083345",
-    "title:i m exhausted"
-   ],
-   "strength": 11
-  },
-  {
-   "at": "2026-12-28T13:18:17.720950+00:00",
-   "keys": [
-    "nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-    "title:u s has launched military strike on cuba"
-   ],
-   "strength": 4
-  },
-  {
    "at": "2026-12-28T16:18:34.848718+00:00",
    "keys": [
     "blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
