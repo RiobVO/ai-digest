@@ -1,5 +1,60 @@
 [
  {
+  "date": "2026-12-29",
+  "headline": "Claude Desktop, Opus 5.6 и атаки на инструменты разработчиков",
+  "page": "2026-12-29.html",
+  "entries": [
+   {
+    "id": "20261229-0",
+    "title": "В Claude Desktop нашли скрытый модуль: во время теста он отслеживал клавиатуру и мышь",
+    "section": "product",
+    "source": "techmeme",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "story": "s515"
+   },
+   {
+    "id": "20261229-1",
+    "title": "Сотрудник Anthropic назвал Opus 5.6 «серьёзной проблемой выравнивания»",
+    "section": "model",
+    "source": "techmeme",
+    "url": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
+    "story": "s507"
+   },
+   {
+    "id": "20261229-2",
+    "title": "В PyPI-библиотеке adalflow за два часа выложили 9 вредных версий",
+    "section": "security",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+    "story": "s516"
+   },
+   {
+    "id": "20261229-3",
+    "title": "Через zero-day взломали реестр Ansible Galaxy, он лежит с 26 декабря",
+    "section": "security",
+    "source": "techmeme",
+    "url": "https://lava.security/blog/ansible-galaxy-compromise",
+    "story": "s517"
+   },
+   {
+    "id": "20261229-4",
+    "title": "Хакеры бьют в дыры PaperCut NG и MF через ИИ-цепочки атак",
+    "section": "security",
+    "source": "securityweek",
+    "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+    "story": "s501"
+   },
+   {
+    "id": "20261229-5",
+    "title": "Google запретила Gemini помогать ломать шифрование",
+    "section": "business",
+    "source": "the_decoder",
+    "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+    "story": "s513"
+   }
+  ]
+ },
+ {
   "date": "2026-12-28",
   "headline": "ИИ-атаки на платежи и агенты, ограничения Gemini и закон о чипах",
   "page": "2026-12-28.html",
