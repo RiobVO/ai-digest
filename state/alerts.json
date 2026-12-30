@@ -23,30 +23,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-29T01:18:37.126390+00:00",
-   "keys": [
-    "de-claude.net",
-    "title:time to declaude"
-   ],
-   "strength": 11
-  },
-  {
-   "at": "2026-12-29T01:18:37.126390+00:00",
-   "keys": [
-    "github.com/LayoutXML/Umber-Finch-check",
-    "title:check if claude s trojan ran on your device"
-   ],
-   "strength": 6
-  },
-  {
-   "at": "2026-12-29T01:18:37.126390+00:00",
-   "keys": [
-    "edison-land.github.io/fraude?lang=en",
-    "title:fraude anthropic wall of shame"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-29T02:18:26.971352+00:00",
    "keys": [
     "bloomberg.com/news/articles/2026-12-28/japan-s-ai-trade-shifts-toward-small-cap-software-cyber-firms",
