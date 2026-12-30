@@ -23,14 +23,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-29T06:18:18.860630+00:00",
-   "keys": [
-    "support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-    "title:anthropic removes a claude desktop fraud prevention test that profiled devices on 10 of personal accounts says its ios and android apps had a similar test claude support"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-29T09:18:16.029327+00:00",
    "keys": [
     "emeraldbook.org/news/dec-2526-2",
