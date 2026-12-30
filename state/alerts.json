@@ -23,14 +23,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-28T23:18:37.515912+00:00",
-   "keys": [
-    "lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan",
-    "title:linux man pages are no longer maintained due to lack of funding"
-   ],
-   "strength": 4
-  },
-  {
    "at": "2026-12-29T01:18:37.126390+00:00",
    "keys": [
     "de-claude.net",
@@ -197,14 +189,6 @@
   {
    "at": "2026-12-29T21:18:21.627710+00:00",
    "keys": [
-    "osano.ai/words/anthropic-is-evil",
-    "title:anthropic the terrible horrible no good bad company"
-   ],
-   "strength": 4
-  },
-  {
-   "at": "2026-12-29T21:18:21.627710+00:00",
-   "keys": [
     "380kv.eu",
     "title:europe s electricity live"
    ],
@@ -219,12 +203,20 @@
    "strength": 1
   },
   {
-   "at": "2026-12-29T23:18:14.420740+00:00",
+   "at": "2026-12-30T00:18:12.631282+00:00",
+   "keys": [
+    "osano.ai/words/anthropic-is-evil",
+    "title:why anthropic is a bad company"
+   ],
+   "strength": 6
+  },
+  {
+   "at": "2026-12-30T00:18:12.631282+00:00",
    "keys": [
     "title:a 26 year old glibc bug that gives you root without a password",
     "wakefield.co/research/glibc-local-privilege-escalation"
    ],
-   "strength": 4
+   "strength": 6
   }
  ],
  "undated": {
