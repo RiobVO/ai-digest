@@ -1,5 +1,60 @@
 [
  {
+  "date": "2026-12-30",
+  "headline": "Кража кода Gemini и скандалы вокруг Anthropic",
+  "page": "2026-12-30.html",
+  "entries": [
+   {
+    "id": "20261230-0",
+    "title": "Хакер украл код моделей Gemini 4 Hydrogen и Carbon из тестовой среды Google",
+    "section": "security",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "story": "s518"
+   },
+   {
+    "id": "20261230-1",
+    "title": "Anthropic удалила скрытый модуль Umber Finch из Claude Desktop и сотрёт собранные данные",
+    "section": "product",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+    "story": "s515"
+   },
+   {
+    "id": "20261230-2",
+    "title": "Anthropic по умолчанию стала хранить данные API Opus 5.6 на 30 дней",
+    "section": "business",
+    "source": "techmeme",
+    "url": "https://www.theinformation.com/articles/anthropics-new-data-policy-opus-model-sparks-backlash",
+    "story": "s519"
+   },
+   {
+    "id": "20261230-3",
+    "title": "Ansible Galaxy взломали через zero-day и вшили код для кражи GitHub-токенов",
+    "section": "security",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+    "story": "s517"
+   },
+   {
+    "id": "20261230-4",
+    "title": "Взломщик украл данные клиентов Citrix Endpoint Management и попросил сменить все креды",
+    "section": "security",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+    "story": "s520"
+   },
+   {
+    "id": "20261230-5",
+    "title": "Глава ИИ-направления Meta извинился за слова о людях на закрытой встрече",
+    "section": "business",
+    "source": "verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "story": "s521"
+   }
+  ]
+ },
+ {
   "date": "2026-12-29",
   "headline": "Claude Desktop, Opus 5.6 и атаки на инструменты разработчиков",
   "page": "2026-12-29.html",
