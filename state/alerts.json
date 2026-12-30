@@ -23,34 +23,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-29T16:18:38.506567+00:00",
-   "keys": [
-    "blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-    "title:google says an attacker used a flaw involving an employee credential to steal copies of code from gemini 4 hydrogen and carbon models in a testing environment google"
-   ],
-   "strength": 5
-  },
-  {
-   "at": "2026-12-29T17:18:22.580462+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMicEFVX3lxTFBqQ0hhT3oxZzNwblVSZm1MOFkyYWkxUFhCOTNiX0IwSldkbnpxR1JVSW1lRDdWcTdZYlg3d0Q3Z3FrV0NIV0h5b1dpMFRnemRuSERxaHFhUTNpLW1XQU5LdzFrTS1PT080SFV2Vm01dEg?oc=5",
-    "news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
-    "news.google.com/rss/articles/CBMiqAFBVV95cUxQaVF4bTdaYm53Z1JOVVpEMnNIbVozWnF4Y3VWOVI4Q1FHX0dQb09hSEZRNnUxQ2JrUkZIQTVwSEtLdkx1bmZoSG9QdWNYcGV4UFd1T1RlSjBOMXNYbDBmaVVLel9GWmNpVGlyM0dlN1JmYmgzYmhjOWEwZHR0Q0ZxOE9Td0k4NkhWZzFNT1BXRFJfTElIeDFfM1dSZjZFLWZleGpiYWJpazU?oc=5",
-    "title:us house panel sets february hearing with leading ai executives"
-   ],
-   "strength": 3
-  },
-  {
-   "at": "2026-12-29T17:18:22.580462+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMiiwFBVV95cUxNTHpVei1oLUVtU24xZUZGN0hIenF0TzBvWlRvWmFhbXAxOUNha1JhNFZYaTlyQUR2aHZ2R1R2VlFpd2taMHZObVZKUzE1eUc4R3JqNXYzMDdsYnhoYWNzQ1BsU183aGN0SURCR3o3X3o2Q3J0NjNfTGhxUzJrNFgzWjYzM1lfeGIzamU0?oc=5",
-    "news.google.com/rss/articles/CBMipwFBVV95cUxNcHJVN3RXek1YMVRxemduUG11djU0QlNQRUE4dzRnalI4VlJJT0ljSV81REhTT0V4SkdEd3dSQzVKZVRoSzU0Vm9JbU04bUJWYUY2YW5mWThfS2hDUGRKbFd4UnplN1NaalRGWnM4cWxmdFpXMEJoOWdySGpkdG1RdzNTTTFLNjU0Z0RxclR2NncwMU9sRldSUjJWNGVFeUVLcUhFMlhQY9IBrAFBVV95cUxONUk0dUQwYkxmcXhMTlAyU0hjX1Mwd09ZMUV2VkE5a1cyWGZjZlNLSEpYb2ZMVWtPUWlDOTJLelJjUTFmWEVkUDNkT0VDbk0ydHJpajNOclZhM1RrU0lWOThYaUx3OGpRaFBQRm00UFdvcU9uR1FYcUxZcXRtSHNVRW9pQTlVNHBtcWZ0VzVyeENMZElITjdrdXNTckNXTWZCSTB0QVYzU2NubDl0?oc=5",
-    "news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-    "title:google says attacker stole code of gemini ai models in cyber breach"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-29T19:18:18.947922+00:00",
    "keys": [
     "title:i m starting to feel like i need a lawyer present when talking to claude",
