@@ -23,30 +23,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-29T19:18:18.947922+00:00",
-   "keys": [
-    "title:i m starting to feel like i need a lawyer present when talking to claude",
-    "twitter.com/dennisivy11/status/2137618379943084101"
-   ],
-   "strength": 6
-  },
-  {
-   "at": "2026-12-29T19:18:18.947922+00:00",
-   "keys": [
-    "blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
-    "title:60 of our biggest announcements in 2026"
-   ],
-   "strength": 1
-  },
-  {
-   "at": "2026-12-29T19:18:18.947922+00:00",
-   "keys": [
-    "blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
-    "title:the latest ai news we announced in december 2026"
-   ],
-   "strength": 1
-  },
-  {
    "at": "2026-12-29T20:18:34.801378+00:00",
    "keys": [
     "news.google.com/rss/articles/CBMipwFBVV95cUxOY05IZVY2TndqNXhwTVZ5cHpHWTFpQm05MmZsSnVWUVVHVFN3VTlob1RTd0RGYVVyMjgxMVFFTlRKcmQzR1cxZWw1LVRpeE5xdGNob2IxUV9CUWNVNkxRX2tHSnE4RENWTXNMUEJfbkhwRnpNNDIzZTRHUzFsOXRndk1naHBmeHlIdmNhVURqT0ZCVlFKbUd5UGVtSUxTOFpBVXN6MTJZOA?oc=5",
@@ -131,6 +107,14 @@
     "title:ladybird is now available for windows"
    ],
    "strength": 4
+  },
+  {
+   "at": "2026-12-30T20:18:13.805746+00:00",
+   "keys": [
+    "jonathanlhuang.com/llms",
+    "title:how llms work an intuitive and visual guide"
+   ],
+   "strength": 3
   }
  ],
  "undated": {
