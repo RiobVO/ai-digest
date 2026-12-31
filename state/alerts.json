@@ -19,6 +19,15 @@
     "blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
     "title:google says an attacker used a flaw involving an employee credential to steal copies of code from gemini 4 hydrogen and carbon models in a testing environment google"
    ]
+  },
+  {
+   "at": "2026-12-31T20:18:16.995050+00:00",
+   "day": "2027-01-01",
+   "title": "ChatGPT для Mac шлёт OpenAI незакоммиченный код, даже с отключёнными настройками",
+   "keys": [
+    "mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "title:security company mooth chatgpt s mac app sent openai uncommitted code and untracked files from git repos even when users disabled model training and analytics clark holton mooth"
+   ]
   }
  ],
  "rejected": [
