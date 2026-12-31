@@ -116,6 +116,22 @@
     "title:claude sift beacon evidence"
    ],
    "strength": 13
+  },
+  {
+   "at": "2026-12-31T22:18:14.490929+00:00",
+   "keys": [
+    "awfulaitools.com/blog",
+    "title:most frontier labs are tracking you and you cannot stop them"
+   ],
+   "strength": 4
+  },
+  {
+   "at": "2026-12-31T22:18:14.490929+00:00",
+   "keys": [
+    "river.ai/river-1-base",
+    "title:xai co founder igor babuschkin s river ai releases river 1 base an open weight model with 2 66t total and 52 8b active parameters and a 1m token context window river ai"
+   ],
+   "strength": 3
   }
  ],
  "undated": {
