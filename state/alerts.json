@@ -23,22 +23,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-30T08:18:37.924526+00:00",
-   "keys": [
-    "cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-    "title:backlash over claude desktop fraud prevention tech tests anthropic s safety pitch crowdstrike ceo george kurtz said trust earned in drips lost in buckets shikhar gupta cnbc"
-   ],
-   "strength": 0
-  },
-  {
-   "at": "2026-12-30T08:18:37.924526+00:00",
-   "keys": [
-    "title:claude opus 5 6 silently sabotaged project over its own ethical judgments",
-    "twitter.com/GeorgeLubaretsi/status/2138044288638337072"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-30T11:18:33.143537+00:00",
    "keys": [
     "news.google.com/rss/articles/CBMid0FVX3lxTE9kbHU4UnpQa2NlaEx1VURoS3p3V19nbURJNE96cGJvUk5RM1JGZ1NSN2N1WWtaVmdDM21Xc3dXZk1sd0I0RU5ORy1XSlVLOXFTbFNJX3Z3XzhFOVZCQjA4OHdIU2NTcWVQancwTmpkRmh4UzFfR3o4?oc=5",
