@@ -1,5 +1,60 @@
 [
  {
+  "date": "2026-12-31",
+  "headline": "Взлом кода Gemini 4, слабые шифры, Anthropic и данные Claude",
+  "page": "2026-12-31.html",
+  "entries": [
+   {
+    "id": "20261231-0",
+    "title": "Хакер вынес код моделей Gemini 4 Hydrogen и Carbon из тестовой среды Google",
+    "section": "security",
+    "source": "verge",
+    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "story": "s518"
+   },
+   {
+    "id": "20261231-1",
+    "title": "АНБ назвало шифры, которые находки ИИ делают уязвимыми, и торопит с переходом",
+    "section": "security",
+    "source": "techmeme",
+    "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/",
+    "story": "s522"
+   },
+   {
+    "id": "20261231-2",
+    "title": "Anthropic отключила скрытый модуль Umber Finch в Claude Desktop",
+    "section": "product",
+    "source": "bloomberg_tech",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/anthropic-pulls-hidden-tracking-code-after-user-backlash",
+    "story": "s515"
+   },
+   {
+    "id": "20261231-3",
+    "title": "Тысячи Citrix NetScaler проверяли на обход входа, патч уже вышел",
+    "section": "security",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+    "story": "s523"
+   },
+   {
+    "id": "20261231-4",
+    "title": "Anthropic по умолчанию хранит промпты Opus 5.6 для бизнеса 30 дней",
+    "section": "business",
+    "source": "the_decoder",
+    "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+    "story": "s519"
+   },
+   {
+    "id": "20261231-5",
+    "title": "Глава ИИ-направления Meta Alexandr Wang извинился за слова о людях",
+    "section": "business",
+    "source": "scmp_tech",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3379757/meta-ai-chief-wang-apologises-language-after-humans-are-so-stupid-leak",
+    "story": "s521"
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "headline": "Кража кода Gemini и скандалы вокруг Anthropic",
   "page": "2026-12-30.html",
