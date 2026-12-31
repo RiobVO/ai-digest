@@ -1,17 +1,6 @@
 {
  "sent": [
   {
-   "at": "2026-12-28T22:18:15.703543+00:00",
-   "day": "2026-12-29",
-   "title": "Трамп не подпишет законопроект о чипах ИИ для Китая, но и не остановит его",
-   "keys": [
-    "news.google.com/rss/articles/CBMiigFBVV95cUxOUUZKU3NQTi1Md01zN0tkVThqdzVLNGczdGtnVzUzNzZMZTk5cENTU29vSU1MMDFXMTdnYk9MWGdfLWVvOHpqM0E3NTV0LXhjUm5URGplRHZGQ3pKMV84ckJPRmI4amFtclEzSlpkU3R4cFN1TEZnTHRGSmQ5eXVxZVBqZTFaaDlZZ3c?oc=5",
-    "news.google.com/rss/articles/CBMilgFBVV95cUxQUVpaNWVLZGZZcnBWMUpIVzNScnR0Q2pieElwMVgzMl83OFNiTWh2WENQVTJVQmFfay01VGpRbjdjZldFMTRjUm9DZ09SNVZ3MGl3WFZZUkZpXzVfRkdlMFZkZmludEZwWW0tT2ZNRU5IUjl2ZlU5Y0V3MnRTYnlXR0M2Y2N6Y3ZHZVFtM01pSTBUdk0wa2c?oc=5",
-    "news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
-    "title:trump will not sign china ai chip bill but will let it become law"
-   ]
-  },
-  {
    "at": "2026-12-29T17:18:22.580462+00:00",
    "day": "2026-12-29",
    "title": "Google: взломщик украл копии кода моделей Gemini 4 Hydrogen и Carbon",
@@ -28,45 +17,18 @@
     "mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
     "title:security company mooth chatgpt s mac app sent openai uncommitted code and untracked files from git repos even when users disabled model training and analytics clark holton mooth"
    ]
+  },
+  {
+   "at": "2026-12-31T23:18:32.789701+00:00",
+   "day": "2027-01-01",
+   "title": "SpaceX Super Intelligence выпустила Grok 5 в бете для кода и инженерных задач",
+   "keys": [
+    "spacexsi.com/news/grok-5",
+    "title:spacexsi launches grok 5 beta for coding engineering and knowledge work claiming it beats all public models on some tesla and spacex engineering benchmarks spacex super intelligence"
+   ]
   }
  ],
  "rejected": [
-  {
-   "at": "2026-12-30T22:18:16.525898+00:00",
-   "keys": [
-    "jonathanlhuang.com/llms",
-    "title:how llms work an intuitive and visual guide"
-   ],
-   "strength": 5
-  },
-  {
-   "at": "2026-12-30T22:18:16.525898+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMijAFBVV95cUxPNENOUzQwbU56ZHBKbjVxMnJPUy1mdmYzdGxiOVhud2VLcEtOdExudzI0MFFxbmhPQXBTVjlUSm1DelFsMHJjWkx6czNlS25nNmw3d0prLWFQeDZKSllKTV9pRi1tb2RwWncxYVZiM1BnbGdOc0tWTU1sVlNYai0tcmtjaUVsWlFXeTdNTQ?oc=5",
-    "news.google.com/rss/articles/CBMijgFBVV95cUxQdTNMblBYV3U1Z2hhTFlGT3AyM0V4eGR1REJwSEdQRmZHZTZJQmNDTGNEcjVfWHhKT2szOUJDVnh3MlVuUVNxbzFlSjFVeS03UVdKOFh4NXRLbHB6VWVGUGE4T2pXYzJrTUdJM1pmV3ZNZDdwY0VFYVFDcFNjd2kxWHFDRm9CemZmRk9RVlNn?oc=5",
-    "news.google.com/rss/articles/CBMisAFBVV95cUxQbk0zamg5cUo2Z0ZrblMzQkpRQ2piV0pGeWhBQVMxcDN1OWhTeElmaG0tMVBjYlhrbVZqNVZQRnJEbFVnYVhYcFMzQ1ZzT1ZkbWFGdmFCRDVyanlRYjJJMkN1UG85ZkhBM1VLMHQ5QmJtdGxGczBaV09PRTBHOTh5aWpWaHR0ZEpNcVk1ZTRsSGxGWjRxMVAwMmxvUHBSZXBKRkVBQVBVZ09IXzd3TGE0Zg?oc=5",
-    "title:not nvidia not amd this is the ai computing stock i m eyeing in 2027"
-   ],
-   "strength": 3
-  },
-  {
-   "at": "2026-12-30T22:18:16.525898+00:00",
-   "keys": [
-    "github.com/xraymemory/shrooms.md",
-    "title:shrooms md recreational drugs for your agent"
-   ],
-   "strength": 3
-  },
-  {
-   "at": "2026-12-30T23:18:12.639438+00:00",
-   "keys": [
-    "news.google.com/rss/articles/CBMi0gFBVV95cUxPSmVabXExMGNVQ0drVjhEc24xV0oxRVpGTHlfajcwM2k0cUFkM3Y5WG9yU2NzYlNPVDRJcVE3bm5fTGNLOWpGaUtWcnFRR0ZCOXQ4RDJRQ2J2eXA2a3JWVC1uSUFxUC1rMms2WWNlSU9HVzNEeVlhNGlMZ3ZBYmRQNHZOQ3NWclpvZWJtaU5WNkM4U1o2TWwxU2xqYjVmbjktT3B5UWlPQ3dtLWIydmgxb0tlTF8tX2RQRHJqd2FSbFV6bFRSTnBvVjA5SWM1SkU3S0E?oc=5",
-    "news.google.com/rss/articles/CBMimAFBVV95cUxQYnliNFphWnFNVXJJQlZpdHIwQmlQSlhEM0VTQjdZR3VJNGZNVTRnR0k5Q0JpRTNuTkJIenkweUdxbGxMWmhrTmpUWnVOZTExdlVISjJIY3NaLUFpN29rZ0dpY1pQNEgtbktTQi1Pc0ZOSkNadUxjcnpqdFRrWGlhcDRWQ0tKRi1pMFZ5LTBTdlJ6S19BdnFpYg?oc=5",
-    "news.google.com/rss/articles/CBMiswFBVV95cUxOR2w2bWdiZnQzdmtnNUFCUXBhUVRHSjJNcFdmSVFBdlo4OXJOZ1JXWm9FbjlZczZqX0N5NjEwcm93amx3Z1lHR1FGZ2lHSDBWZ0NPOXNWalk5WExRRmNjcUEzQTJnVW8yTTlkNi1YZ3dUaGV5RjltSjFYZk52dEZGbmZGdl94Qzk3WUFtSkFIWS1oemFYS3MyX3RFSGM2eWxfWTAyeG5NZnBfTkowMER4SGJpOA?oc=5",
-    "title:nvidia vs spacex here s the better artificial intelligence ai stock to buy with 1 000 right now"
-   ],
-   "strength": 3
-  },
   {
    "at": "2026-12-31T04:18:17.574978+00:00",
    "keys": [
