@@ -32,22 +32,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-30T21:18:13.394796+00:00",
-   "keys": [
-    "ladybird.org/posts/windows-alpha",
-    "title:ladybird is now available for windows"
-   ],
-   "strength": 6
-  },
-  {
-   "at": "2026-12-30T21:18:13.394796+00:00",
-   "keys": [
-    "nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-    "title:spacex covertly used anthropic ai to train grok"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2026-12-30T22:18:16.525898+00:00",
    "keys": [
     "jonathanlhuang.com/llms",
@@ -102,14 +86,6 @@
   {
    "at": "2026-12-31T14:18:17.470523+00:00",
    "keys": [
-    "github.com/DavidBellamy/claude-sift-beacon-evidence",
-    "title:claude sift beacon evidence"
-   ],
-   "strength": 7
-  },
-  {
-   "at": "2026-12-31T14:18:17.470523+00:00",
-   "keys": [
     "tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
     "title:sri lankan academy trains hundreds to flood britain with ai generated hate"
    ],
@@ -132,6 +108,14 @@
     "title:is nvidia still the best ai stock to own"
    ],
    "strength": 3
+  },
+  {
+   "at": "2026-12-31T21:18:14.498302+00:00",
+   "keys": [
+    "github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "title:claude sift beacon evidence"
+   ],
+   "strength": 13
   }
  ],
  "undated": {
