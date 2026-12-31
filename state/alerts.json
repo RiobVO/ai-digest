@@ -91,12 +91,20 @@
    "strength": 3
   },
   {
-   "at": "2026-12-31T13:18:33.270822+00:00",
+   "at": "2026-12-31T14:18:17.470523+00:00",
    "keys": [
     "github.com/DavidBellamy/claude-sift-beacon-evidence",
     "title:claude sift beacon evidence"
    ],
-   "strength": 5
+   "strength": 7
+  },
+  {
+   "at": "2026-12-31T14:18:17.470523+00:00",
+   "keys": [
+    "tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+    "title:sri lankan academy trains hundreds to flood britain with ai generated hate"
+   ],
+   "strength": 3
   }
  ],
  "undated": {
