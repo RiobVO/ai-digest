@@ -30,14 +30,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-31T04:18:17.574978+00:00",
-   "keys": [
-    "csrc.nist.gov/projects/crypto-transitions",
-    "title:nist cryptographic algorithm transitions"
-   ],
-   "strength": 4
-  },
-  {
    "at": "2026-12-31T06:18:15.385940+00:00",
    "keys": [
     "reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another",
