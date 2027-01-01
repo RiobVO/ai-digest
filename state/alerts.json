@@ -21,22 +21,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-31T22:18:14.490929+00:00",
-   "keys": [
-    "awfulaitools.com/blog",
-    "title:most frontier labs are tracking you and you cannot stop them"
-   ],
-   "strength": 4
-  },
-  {
-   "at": "2026-12-31T22:18:14.490929+00:00",
-   "keys": [
-    "river.ai/river-1-base",
-    "title:xai co founder igor babuschkin s river ai releases river 1 base an open weight model with 2 66t total and 52 8b active parameters and a 1m token context window river ai"
-   ],
-   "strength": 3
-  },
-  {
    "at": "2027-01-01T19:18:09.807597+00:00",
    "keys": [
     "thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
@@ -51,6 +35,16 @@
     "title:trellis 3"
    ],
    "strength": 4
+  },
+  {
+   "at": "2027-01-01T23:18:15.706463+00:00",
+   "keys": [
+    "news.google.com/rss/articles/CBMi9AFBVV95cUxNS1B2R3dpYkdlSndkN2JYbDBfQ3IxT0hWckpHeUZfWlU5d2FpWGRSVFljY0xiV2RscWpDVm90Mk1jbmRsdmwyNnVycjU4bExzMldJZFVVMEZqcnlFamU1Z0J1ZkY2N1hDZjRuX0p0WERkWHIxV29mZ0o4VWxYQkpCWVRScksxMFVqOF9YY3lFYWtXWHlRYl9QdGcyYTFUSXZSMTA5TWpxMW5nQnhPVHRrR1I1WXYwZy1UekY1dll4elBIMFplV2JFMnZHYlI3ejFNNFVTdkF1R3dHbzAtdHQxcmhnb0ZHNnZGY3B5U2s4SmJ0ZVZO?oc=5",
+    "news.google.com/rss/articles/CBMi_wFBVV95cUxOUWMtYm1NTndGS0dIVU14WGZ2dFBWakpQaUl2QXdKaWdiM1VmWDdmMTR5SUd0aVRDdWR0aXRBWGx4c3A2MGR3YzBhX0tOYjRKWjhnNTRkVHFaYVZzMEQ2TFItWWJKVGdWS1lEd0FBOTZqZld3V3lLSUN5ZXdMcXNqeEZHRWg4Q09tcEpOUzJzT3ZXcDRvZWh6RmhBR0xPUGNfZ2NvaWo0Z193aDAweFZqMWJ3MmtMY0sxb1EwQVIzNmhDd2pNQi1RNVFQTHNVYkxGNlRqQWJkWm1rcld1Z3pfaFlBVTFzM1FUNDgyRXBlUXlwV09va2o5VkR2MzZFLUU?oc=5",
+    "news.google.com/rss/articles/CBMiygFBVV95cUxQWWxKN29haXRlRDRXZEUtaFl3ZGhDYURTclIyaklOOXV5X09ZQ3JfSU1GN0xRUGlJMUx0Rzc5cG9IcVlrYjlQcnhqOVJPd0F0TTZvNU5BT3FDc1ZfaE9XclRHcmdJMUZzSjNUR00wVF9EYzZid3I0bnVQSmd1bnNkQm0tQXFuVDdINlZyVzg5ekFUS2dwQ3R4eGhBZkxXYXBaemxrcTdhR1VabFhSQk5HSnVYQUlDeUNiSlI3VlVyd09aZ0VIeHVrYnFn?oc=5",
+    "title:china calls for strict controls on ai to curb extreme risks in new draft law"
+   ],
+   "strength": 3
   }
  ],
  "undated": {
