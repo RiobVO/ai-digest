@@ -21,14 +21,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-31T21:18:14.498302+00:00",
-   "keys": [
-    "github.com/DavidBellamy/claude-sift-beacon-evidence",
-    "title:claude sift beacon evidence"
-   ],
-   "strength": 13
-  },
-  {
    "at": "2026-12-31T22:18:14.490929+00:00",
    "keys": [
     "awfulaitools.com/blog",
