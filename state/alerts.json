@@ -21,14 +21,6 @@
  ],
  "rejected": [
   {
-   "at": "2026-12-31T18:18:12.208859+00:00",
-   "keys": [
-    "mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-    "title:chatgpt desktop uploads local code with training and analytics off"
-   ],
-   "strength": 8
-  },
-  {
    "at": "2026-12-31T19:18:15.253965+00:00",
    "keys": [
     "news.google.com/rss/articles/CBMib0FVX3lxTE1DNlNFNXhfdG13Y0lNWGtFVVlEczRIenJrZ3ZFZzhyWGp3OUJ2RHNYaHFaNXZXVDJ3dmFtV1M4TENfY3ktMnd1WW93QXlCSlItRWVPS2Y1allfT1AzeDg4UUhsNEp3Nnl5V0VJcTVEaw?oc=5",
@@ -59,6 +51,14 @@
    "keys": [
     "river.ai/river-1-base",
     "title:xai co founder igor babuschkin s river ai releases river 1 base an open weight model with 2 66t total and 52 8b active parameters and a 1m token context window river ai"
+   ],
+   "strength": 3
+  },
+  {
+   "at": "2027-01-01T19:18:09.807597+00:00",
+   "keys": [
+    "thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+    "title:silicon valley s obsession with ai looks a lot like religion 2024"
    ],
    "strength": 3
   }
