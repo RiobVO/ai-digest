@@ -716,5 +716,6 @@
 {"at": "2027-01-01T05:18:18Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
 {"at": "2027-01-01T06:19:11Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {"the_decoder": "ConnectTimeout"}, "sources": {}, "events": {}},
 {"at": "2027-01-01T07:18:19Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
-{"at": "2027-01-01T08:18:34Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}}
+{"at": "2027-01-01T08:18:34Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}},
+{"at": "2027-01-01T09:18:18Z", "kind": "alert", "outcome": "ok", "calls": [], "failed": {}, "sources": {}, "events": {}}
 ]
