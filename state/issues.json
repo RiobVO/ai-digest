@@ -1,5 +1,60 @@
 [
  {
+  "date": "2027-01-01",
+  "headline": "Атаки на ИИ-лаборатории и госсервисы Франции, Grok 5 и Claude Desktop",
+  "page": "2027-01-01.html",
+  "entries": [
+   {
+    "id": "20270101-0",
+    "title": "Anthropic подтвердила неудачную атаку, похожую на кражу кода Gemini 4",
+    "section": "security",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+    "story": "s518"
+   },
+   {
+    "id": "20270101-1",
+    "title": "Франция отключила госсайты после взломов: премьер говорит о беспрецедентной волне",
+    "section": "security",
+    "source": "the_record",
+    "url": "https://therecord.media/france-cyberattacks-website-offline",
+    "story": "s524"
+   },
+   {
+    "id": "20270101-2",
+    "title": "SpaceXSI выпустила Grok 5 в бете для кода и инженерных задач",
+    "section": "model",
+    "source": "techmeme",
+    "url": "https://spacexsi.com/news/grok-5",
+    "story": "s525"
+   },
+   {
+    "id": "20270101-3",
+    "title": "Anthropic заменила шпионский модуль Umber Finch в Claude Desktop на Glistening Summit",
+    "section": "product",
+    "source": "hn",
+    "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+    "story": "s515"
+   },
+   {
+    "id": "20270101-4",
+    "title": "Пять агентств США, включая АНБ, назвали шифры, которые надо менять первыми",
+    "section": "security",
+    "source": "securityweek",
+    "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+    "story": "s522"
+   },
+   {
+    "id": "20270101-5",
+    "title": "ChatGPT для Mac отправлял в OpenAI незакоммиченный код из Git-репозиториев",
+    "section": "product",
+    "source": "techmeme",
+    "url": "https://x.com/thsottiaux",
+    "story": "s526"
+   }
+  ]
+ },
+ {
   "date": "2026-12-31",
   "headline": "Взлом кода Gemini 4, слабые шифры, Anthropic и данные Claude",
   "page": "2026-12-31.html",
