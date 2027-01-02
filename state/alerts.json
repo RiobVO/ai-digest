@@ -30,14 +30,6 @@
  ],
  "rejected": [
   {
-   "at": "2027-01-01T21:18:14.033153+00:00",
-   "keys": [
-    "microsoft.github.io/TRELLIS.3",
-    "title:trellis 3"
-   ],
-   "strength": 4
-  },
-  {
    "at": "2027-01-01T23:18:15.706463+00:00",
    "keys": [
     "news.google.com/rss/articles/CBMi9AFBVV95cUxNS1B2R3dpYkdlSndkN2JYbDBfQ3IxT0hWckpHeUZfWlU5d2FpWGRSVFljY0xiV2RscWpDVm90Mk1jbmRsdmwyNnVycjU4bExzMldJZFVVMEZqcnlFamU1Z0J1ZkY2N1hDZjRuX0p0WERkWHIxV29mZ0o4VWxYQkpCWVRScksxMFVqOF9YY3lFYWtXWHlRYl9QdGcyYTFUSXZSMTA5TWpxMW5nQnhPVHRrR1I1WXYwZy1UekY1dll4elBIMFplV2JFMnZHYlI3ejFNNFVTdkF1R3dHbzAtdHQxcmhnb0ZHNnZGY3B5U2s4SmJ0ZVZO?oc=5",
@@ -64,6 +56,14 @@
     "title:pa in depth pennsylvania health systems explore growing role of ai"
    ],
    "strength": 3
+  },
+  {
+   "at": "2027-01-02T21:18:36.662900+00:00",
+   "keys": [
+    "elbowsapp.ca",
+    "title:elbowsapp built for the canada nothing is encrypted and nothing is deleted"
+   ],
+   "strength": 4
   }
  ],
  "undated": {
