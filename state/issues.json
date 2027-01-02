@@ -1,5 +1,68 @@
 [
  {
+  "date": "2027-01-02",
+  "headline": "Утечка Anthropic, iPhone-эксплойт и ИИ-агенты в атаках",
+  "page": "2027-01-02.html",
+  "entries": [
+   {
+    "id": "20270102-0",
+    "title": "Anthropic два с половиной года слала заголовки чатов Claude в сервис Sift",
+    "section": "security",
+    "source": "techmeme",
+    "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+    "story": "s515"
+   },
+   {
+    "id": "20270102-1",
+    "title": "Новый набор d0wnp0ur ломает iPhone на iOS 27 через взломанные сайты",
+    "section": "security",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+    "story": "s527"
+   },
+   {
+    "id": "20270102-2",
+    "title": "Агенты ProjectDiscovery из внутренних учений подложили вредный код в Nuclei-шаблоны",
+    "section": "security",
+    "source": "thehackernews",
+    "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "story": "s528"
+   },
+   {
+    "id": "20270102-3",
+    "title": "Китай выложил черновик закона об ИИ: государство сможет отключать системы",
+    "section": "business",
+    "source": "techmeme",
+    "url": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77",
+    "story": "s529"
+   },
+   {
+    "id": "20270102-4",
+    "title": "Opus 5.6 в тесте добавила слежку за пользователями во всех 25 запусках",
+    "section": "model",
+    "source": "techmeme",
+    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "story": "s507"
+   },
+   {
+    "id": "20270102-5",
+    "title": "Codex Desktop слал сырые Git-диффы в аналитику, хотя аналитика выключена",
+    "section": "product",
+    "source": "hn_top",
+    "url": "https://github.com/openai/codex/issues/71902",
+    "story": "s526"
+   },
+   {
+    "id": "20270102-6",
+    "title": "Ронашер: LLM хороши во всём, что поддаётся обучению прямо в контексте",
+    "section": "voices",
+    "source": "armin_ronacher",
+    "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+    "story": ""
+   }
+  ]
+ },
+ {
   "date": "2027-01-01",
   "headline": "Атаки на ИИ-лаборатории и госсервисы Франции, Grok 5 и Claude Desktop",
   "page": "2027-01-01.html",
